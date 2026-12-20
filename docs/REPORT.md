@@ -11,6 +11,7 @@
 | Apple Watch Series 12 simulator, watchOS 27.2 | `bash scripts/watch-test.sh` | 4 pages in 2 languages open and keep running |
 | Privacy, licence and texts | `bash scripts/audit.sh` | 9 of 9 |
 | Release archive, unsigned | `bash scripts/archive-check.sh` | `build/Alcyone.xcarchive`, checks passed |
+| Release archive, signed, and upload | `bash scripts/ship-testflight.sh` | build 1.0.0 (1) is in TestFlight |
 
 ## Test cycles
 
@@ -28,7 +29,7 @@
 - **Live Activity.** All three failures came shortly after the simulator had booted. One run straight after a boot passed, so the cause is not proven. Check it on a real iPhone.
 - **Not tested:** real devices, alarm sounds on a device, the iPhone to watch sync, systems older than 27.2 (the look without Liquid Glass compiles but was not seen), the Watch complications on a watch face.
 - **Translations** have matching placeholders and no gaps in any language, but no native speaker has read them.
-- **TestFlight.** Not uploaded. `ASC_KEY_ID`, `ASC_ISSUER_ID` and `ASC_KEY_PATH` are not set, and the archive is not signed.
+- **App Review.** Not submitted. The listing is complete except for the screen recording from a real iPhone ([script](appstore/recording-script.md)). Attach it, correct the first line of the review notes and publish the privacy answer before submitting.
 
 ## Languages
 
@@ -36,13 +37,12 @@ English, Greek, Belarusian, Bulgarian, Bosnian, Catalan, Czech, Danish, German, 
 
 The app uses the first of the device's languages that it has. If it has none, it uses English, or Greek if chosen in Settings. The UI tests opened the app in ten of them, and in Japanese to check the fallback.
 
-## Upload to TestFlight
+## App Store Connect
 
-Create the app in App Store Connect with the bundle ID `uk.co.meltemiapps.alcyone`, then run one of these. The upload script has not been run yet.
+Apple ID 6849876372. Version 1.0.0 is a draft with build 1 attached, texts and screenshots in English and Greek, free in 174 countries or regions (not China mainland, Mac or Vision Pro), categories Reference and Weather, rated 4+, privacy answer "Data Not Collected". The texts are in `docs/appstore/`.
+
+The next upload needs a higher build number:
 
 ```
-TEAM_ID=ABCDE12345 bash scripts/ship-testflight.sh
-TEAM_ID=ABCDE12345 ASC_KEY_ID=… ASC_ISSUER_ID=… ASC_KEY_PATH=/path/AuthKey.p8 bash scripts/ship-testflight.sh
+BUMP=1 bash scripts/ship-testflight.sh
 ```
-
-Signing needs the certificates and provisioning profiles that macOS keeps on the internal drive.
