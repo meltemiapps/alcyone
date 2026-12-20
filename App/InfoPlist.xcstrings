@@ -1,0 +1,221 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "NSLocationWhenInUseUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone reads your position once to choose the nearest place. It is rounded to about a kilometre and stays on this device unless you turn on the forecast."
+          }
+        },
+        "el": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Η Alcyone διαβάζει μία φορά τη θέση σας για να διαλέξει τον κοντινότερο τόπο. Στρογγυλεύεται περίπου στο χιλιόμετρο και μένει σε αυτή τη συσκευή, εκτός αν ενεργοποιήσετε την πρόγνωση."
+          }
+        },
+        "be": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone адзін раз счытвае ваша месцазнаходжанне, каб выбраць бліжэйшае месца. Яно акругляецца прыкладна да кіламетра і застаецца на гэтай прыладзе, калі вы не ўключыце прагноз."
+          }
+        },
+        "bg": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone прочита местоположението ви веднъж, за да избере най-близкото място. То се закръгля до около километър и остава на това устройство, освен ако не включите прогнозата."
+          }
+        },
+        "bs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone jednom čita vaš položaj kako bi odabrala najbliže mjesto. Zaokružuje se na otprilike kilometar i ostaje na ovom uređaju, osim ako uključite prognozu."
+          }
+        },
+        "ca": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone llegeix la vostra posició una vegada per triar el lloc més proper. S’arrodoneix a un quilòmetre aproximadament i es queda en aquest dispositiu, tret que activeu la previsió."
+          }
+        },
+        "cs": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone přečte vaši polohu jednou, aby vybrala nejbližší místo. Zaokrouhlí ji asi na kilometr a nechá v tomto zařízení, pokud nezapnete předpověď."
+          }
+        },
+        "da": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone læser din position én gang for at vælge det nærmeste sted. Den afrundes til cirka en kilometer og bliver på denne enhed, medmindre du slår vejrudsigten til."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone liest Ihren Standort einmal, um den nächstgelegenen Ort zu wählen. Er wird auf etwa einen Kilometer gerundet und bleibt auf diesem Gerät, außer Sie schalten die Vorhersage ein."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone lee tu posición una vez para elegir el lugar más cercano. Se redondea a un kilómetro aproximadamente y se queda en este dispositivo, salvo que actives el pronóstico."
+          }
+        },
+        "et": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone loeb su asukohta üks kord, et valida lähim koht. See ümardatakse umbes kilomeetrini ja jääb sellesse seadmesse, kui sa ennustust sisse ei lülita."
+          }
+        },
+        "fi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone lukee sijaintisi kerran valitakseen lähimmän paikan. Se pyöristetään noin kilometriin ja pysyy tällä laitteella, ellet ota ennustetta käyttöön."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone lit votre position une seule fois pour choisir le lieu le plus proche. Elle est arrondie à un kilomètre environ et reste sur cet appareil, sauf si vous activez les prévisions."
+          }
+        },
+        "ga": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Léann Alcyone do shuíomh uair amháin chun an áit is gaire a roghnú. Slánaítear go thart ar chiliméadar é agus fanann sé ar an ngléas seo mura gcasann tú air an réamhaisnéis."
+          }
+        },
+        "hr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone jednom čita vaš položaj kako bi odabrala najbliže mjesto. Zaokružuje se na otprilike kilometar i ostaje na ovom uređaju, osim ako uključite prognozu."
+          }
+        },
+        "hu": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Az Alcyone egyszer olvassa be a helyzetét, hogy kiválassza a legközelebbi helyet. Nagyjából egy kilométerre kerekíti, és ezen az eszközön marad, hacsak be nem kapcsolja az előrejelzést."
+          }
+        },
+        "is": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone les staðsetningu þína einu sinni til að velja næsta stað. Hún er námunduð að um einum kílómetra og helst á þessu tæki nema þú kveikir á spánni."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone legge la tua posizione una volta per scegliere il luogo più vicino. Viene arrotondata a circa un chilometro e resta su questo dispositivo, a meno che tu non attivi le previsioni."
+          }
+        },
+        "lt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone vieną kartą nuskaito jūsų vietą, kad parinktų artimiausią. Ji suapvalinama maždaug iki kilometro ir lieka šiame įrenginyje, nebent įjungsite prognozę."
+          }
+        },
+        "lv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone vienreiz nolasa jūsu atrašanās vietu, lai izvēlētos tuvāko vietu. To noapaļo aptuveni līdz kilometram, un tā paliek šajā ierīcē, ja vien neieslēdzat prognozi."
+          }
+        },
+        "mk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone еднаш ја чита вашата положба за да го избере најблиското место. Се заокружува на околу километар и останува на овој уред, освен ако не ја вклучите прогнозата."
+          }
+        },
+        "mt": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone taqra l-post tiegħek darba biex tagħżel l-eqreb post. Jitqarreb għal madwar kilometru u jibqa' fuq dan l-apparat sakemm ma tixgħelx it-tbassir."
+          }
+        },
+        "nb": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone leser posisjonen din én gang for å velge det nærmeste stedet. Den avrundes til omtrent en kilometer og blir på denne enheten, med mindre du slår på værvarselet."
+          }
+        },
+        "nl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone leest je positie één keer om de dichtstbijzijnde plaats te kiezen. Die wordt afgerond op ongeveer een kilometer en blijft op dit apparaat, tenzij je de verwachting aanzet."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone odczytuje twoje położenie raz, aby wybrać najbliższe miejsce. Jest ono zaokrąglane do około kilometra i zostaje na tym urządzeniu, chyba że włączysz prognozę."
+          }
+        },
+        "pt-PT": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A Alcyone lê a sua posição uma vez para escolher o lugar mais próximo. É arredondada a cerca de um quilómetro e fica neste dispositivo, a menos que ative a previsão."
+          }
+        },
+        "ro": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone vă citește poziția o singură dată pentru a alege cel mai apropiat loc. Este rotunjită la aproximativ un kilometru și rămâne pe acest dispozitiv, dacă nu porniți prognoza."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone один раз читает ваше местоположение, чтобы выбрать ближайшее место. Оно округляется примерно до километра и остаётся на этом устройстве, если вы не включите прогноз."
+          }
+        },
+        "sk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone prečíta vašu polohu raz, aby vybrala najbližšie miesto. Zaokrúhli ju asi na kilometer a nechá v tomto zariadení, ak nezapnete predpoveď."
+          }
+        },
+        "sl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone enkrat prebere vaš položaj, da izbere najbližji kraj. Zaokroži se na približno kilometer in ostane v tej napravi, razen če vklopite napoved."
+          }
+        },
+        "sq": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone e lexon vendndodhjen tuaj një herë për të zgjedhur vendin më të afërt. Rrumbullakoset në rreth një kilometër dhe qëndron në këtë pajisje, përveçse kur ndizni parashikimin."
+          }
+        },
+        "sr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone једном чита ваш положај да би изабрала најближе место. Заокружује се на око километар и остаје на овом уређају, осим ако укључите прогнозу."
+          }
+        },
+        "sv": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone läser din position en gång för att välja närmaste plats. Den avrundas till ungefär en kilometer och stannar på den här enheten om du inte slår på prognosen."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone en yakın yeri seçmek için konumunuzu bir kez okur. Konum yaklaşık bir kilometreye yuvarlanır ve tahmini açmadığınız sürece bu aygıtta kalır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alcyone один раз зчитує ваше розташування, щоб вибрати найближче місце. Воно заокруглюється приблизно до кілометра й залишається на цьому пристрої, якщо ви не ввімкнете прогноз."
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

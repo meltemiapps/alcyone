@@ -1,0 +1,131 @@
+%lld bofori
+Lisää hälytys
+Hälytys
+Hälytykset
+Hälytykset tulevat ilmoituksina. Äänetön tila ja Keskity voivat vaientaa ne.
+Alcyone ei kerää mitään.
+Alkyonen päivät
+Alcyone on vapaa ohjelma. Saat käyttää, tutkia, jakaa ja muuttaa sitä GNU General Public License -lisenssin version 3 tai uudemman mukaan.
+Alkyone odottaa yhä. Pysy poissa suojattomilta rannoilta ja avovedeltä.
+Alkyonen päivä
+Hiljaisiin tunteihin osuva hälytys odottaa niiden loppuun.
+Vähintään 60 % avointa taivasta
+Meren äärellä tuuli painaa pisteissä enemmän.
+Tyyni päivä ennusteessa
+Tyyneyspisteet
+Kumoa
+Tarkista tämä appi nyt
+Katso päivän olosuhteet
+Valitse paikka
+Sulje
+Melkein, mutta jotain puuttuu vielä. Valitse suojaisa, aurinkoinen paikka.
+Olosuhteet
+Maa tai paikka
+Laskee päivät Alkyonen päiviin ja niiden aikana.
+Tiedot: MET Norway, CC BY 4.0
+Päivä %lld/%lld
+Päiviä ennen: %lld
+Päiviä jäljellä: %lld
+Poista hälytys
+Syötä itse
+Syötä päivän olosuhteet iPhone-laitteellasi.
+Syötä, mitä näet ulkona, tai ota ennuste käyttöön. Pisteet lasketaan tällä laitteella.
+Jokainen Alkyonen päivä
+Ensimmäinen Alkyonen päivä
+Seuraa lukitulla näytöllä
+Alkaen
+GPLv3-lisenssi on mukana
+Haptiikka
+Täällä päivät seuraavat tarua ja aurinkoa, eivät paikallista ilmastoa.
+Ylin
+Ylin vähintään %@, alin vähintään %@
+Miten tyyntä tänään on?
+Miten lähellä tämä päivä on Alkyonen päivää.
+Jos laitteen kieli puuttuu
+Ateenassa tällaisia tyyniä ja leutoja päiviä on noin 13 talvessa, 15. joulukuuta ja 15. helmikuuta välillä.
+Kuningaskalastaja
+Kieli
+Viimeinen Alkyonen päivä
+Anna kuningaskalastajan kertoa, milloin Alkyonen päivät alkavat.
+Lisenssi: GPLv3
+Heikko tuuli, avoin taivas ja leuto ilma. Hyvä päivä rannalle tai kävelylle.
+Sijainti on pois käytöstä tässä apissa. Ota se käyttöön Asetukset-apissa tai valitse paikka alta.
+Alin
+Melkein tyyntä
+Vaatii ennusteen. Suunnitelma uusitaan aina, kun avaat apin.
+Seuraava hälytys
+Ei tilejä, ei mainoksia, ei analytiikkaa eikä seurantaa. Paikkasi, hälytyksesi ja muistiinpanosi pysyvät laitteillasi.
+Tunnettua seurantakoodia ei löytynyt
+Ateenan pohjoispuolella appi laskee lämpötilarajoja leveysasteen mukaan. Se on oma arviomme.
+Ilmoitukset ovat pois päältä, joten hälytykset eivät voi soida.
+Aluksi pois päältä. Kun se on päällä, laite kysyy suoraan palvelusta MET Norway ja lähettää paikan noin kilometrin tarkkuudella. MET Norway näkee myös IP-osoitteesi, kuten mikä tahansa verkkosivusto.
+Avaa Asetukset
+Paikka
+Ilmanpaine
+Yksityisyys
+Yksityisyysluettelon mukaan ei seurantaa eikä kerättyjä tietoja
+Hiljaiset tunnit
+Luetaan kerran, pyöristetään noin kilometriin ja säilytetään tällä laitteella.
+Poista lukitulta näytöltä
+Sama kuin laitteessa
+Sama kuin apissa
+Tallenna
+Aseta hälytykset iPhone-laitteellasi.
+Asetukset
+Äänetön
+Taivas
+Ääni
+Lähteet
+Tarinat
+Järjestelmän ääni
+Kertoo seuraavien Alkyonen päivien ajankohdan paikassasi.
+Lämpötila
+Se kausi on nyt käynnissä.
+Alkyonen päivät lähestyvät
+Alkyonen päivät ovat täällä
+Appi käyttää internetiä vain, jos otat ennusteen käyttöön. Silloin se kysyy suoraan palvelusta MET Norway.
+Ennuste ei tullut perille.
+Taru kuuluu Kreikan merille. Tyyniä talvipäiviä on muillakin Välimeren rannoilla, mutta ei aina samoina päivinä.
+Rajat ovat vuoden 2025 tutkimuksesta, joka kattoi 54 talvea Ateenassa.
+Aika
+Tänään
+Päivän olosuhteet
+Perinne laskee seitsemän päivää ennen seisausta ja seitsemän sen jälkeen.
+Yritä uudelleen
+Epävakaista
+Asti
+Käytä sijaintiani
+Lämpö
+Aallot
+Sääennuste
+Mikä on Alkyonen päivä
+Milloin
+Milloin ovat Alkyonen päivät?
+Tuuli
+Tuuli enintään 2 boforia
+Talvipäivänseisaus
+Muutoksia ei voitu tallentaa.
+Sijaintiasi ei löytynyt. Valitse paikka alta.
+---
+Alkyone ja Keyks
+Alkyone, tuulten vartijan Aioloksen tytär, rakasti Keyksiä, Trakhiin kuningasta. Mies lähti merelle kysymään neuvoa oraakkelilta, ja myrsky upotti hänen laivansa.
+Uni näytti Alkyonelle miehen kuoleman. Hän juoksi rantaan, näki tämän aalloissa ja heittäytyi tätä kohti. Jumalat säälivät heitä ja muuttivat molemmat kuningaskalastajiksi.
+Neljätoista tyyntä päivää
+Runoilija Simonides ja myöhemmin Aristoteles kirjoittivat, että meri tyyntyy seitsemäksi päiväksi ennen talvipäivänseisausta ja seitsemäksi sen jälkeen, kun kuningaskalastaja pesii.
+Ovidius kertoi syyn: Aiolos pidättelee tuuliaan, jotta tyttären pesä voi kellua turvassa. Yhä vielä ”alkyoniset päivät” tarkoittavat rauhan aikaa.
+Mitä sää kertoo
+Talvella Kreikan ylle asettuu joskus korkeapaine. Tuuli tyyntyy, taivas selkenee ja iltapäivät muuttuvat leudoiksi, usein yhdestä kolmeen päivään.
+Vuosina 1970–2024 Ateenassa oli noin 13 tällaista päivää talvessa. Jotkin talvet toivat paljon vähemmän, ja eniten niitä oli tammikuussa. Niillä ei ole vakiopäivää.
+Kuningaskalastaja
+Kuningaskalastaja, Alcedo atthis, on noin 17 senttimetriä pitkä. Se tähyää matalalta oksalta ja sukeltaa sitten pienten kalojen perään.
+Todellisuudessa se pesii keväällä joentörmään kaivetussa käytävässä, ei talvisella merellä. Kylminä kuukausina monet siirtyvät jokisuille ja suojaisille rannikoille.
+Alkyone taivaalla
+Alkyone on myös Plejadien, Härän tähtijoukon, kirkkain tähti. Se on saanut nimensä toiselta Alkyonelta, Atlaan tyttäreltä.
+Alkyonen päivinä Plejadit ovat korkealla Euroopan iltataivaalla. Ne näkee ilman kaukoputkea, jopa monista kaupungeista.
+Minne mennä
+Valitse etelään avautuva lahti, satama tai vanha teatteri, joka on suojassa pohjoistuulelta. Kreikassa hyviä ovat Attika, Argolis, Etelä-Kreeta ja Rodos.
+Kuningaskalastajia kannattaa etsiä varhain aamulla hiljaisilta jokisuilta, laguuneista ja kanavista. Pysy kaukana, ole liikkumatta äläkä koskaan lähesty pesää.
+Hyviä tapoja
+Tarkista virallinen ennuste ennen lähtöä. Tyyni aamu voi muuttua iltapäivällä tuuliseksi, ja meri pysyy kylmänä, vaikka aurinko lämmittäisi.
+Ota mukaan lämmin vaate ja vettä ja palaa ennen varhaista auringonlaskua. Älä ui tai purjehdi yksin, ja jätä ranta sellaiseksi kuin sen löysit.
+Alcyone lukee sijaintisi kerran valitakseen lähimmän paikan. Se pyöristetään noin kilometriin ja pysyy tällä laitteella, ellet ota ennustetta käyttöön.

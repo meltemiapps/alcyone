@@ -1,0 +1,131 @@
+%lld Beaufort
+Tilføj en alarm
+Alarm
+Alarmer
+Alarmer kommer som notifikationer. Lydløs og Fokus kan gøre dem tavse.
+Alcyone indsamler intet.
+Halkyoniske dage
+Alcyone er fri software. Du må bruge, studere, dele og ændre den under GNU General Public License, version 3 eller nyere.
+Alkyone venter endnu. Hold dig væk fra udsatte kyster og åbent vand.
+En halkyonisk dag
+En alarm i de stille timer venter, til de er forbi.
+Mindst 60 % åben himmel
+Ved havet tæller vinden mere i pointtallet.
+Rolig dag i udsigten
+Ropoint
+Annuller
+Kontrollér appen nu
+Se dagens forhold
+Vælg et sted
+Luk
+Næsten, men noget mangler endnu. Vælg et solrigt sted i læ.
+Forhold
+Land eller sted
+Tæller dagene til og gennem de halkyoniske dage.
+Data fra MET Norway, CC BY 4.0
+Dag %lld af %lld
+Dage før: %lld
+Dage tilbage: %lld
+Slet alarm
+Indtast selv
+Indtast dagens forhold på din iPhone.
+Indtast, hvad du ser udenfor, eller slå vejrudsigten til. Pointtallet beregnes på denne enhed.
+Hver halkyonisk dag
+Første halkyoniske dag
+Følg på låseskærmen
+Fra
+GPLv3-licens medfølger
+Haptik
+Her følger datoerne sagnet og Solen, ikke det lokale klima.
+Højeste
+Højeste mindst %@, laveste mindst %@
+Hvor roligt er det i dag?
+Hvor tæt dagen i dag er på en halkyonisk dag.
+Hvis enhedens sprog mangler
+I Athen kommer rolige, milde dage som disse omkring 13 gange pr. vinter, mellem 15. december og 15. februar.
+Isfugl
+Sprog
+Sidste halkyoniske dag
+Lad isfuglen fortælle dig, hvornår de halkyoniske dage begynder.
+Licens: GPLv3
+Let vind, åben himmel og mild luft. En god dag til kysten eller en gåtur.
+Lokalitet er slået fra for appen. Slå den til i appen Indstillinger, eller vælg et sted nedenfor.
+Laveste
+Næsten roligt
+Kræver vejrudsigten. Planen fornyes, hver gang du åbner appen.
+Næste alarm
+Ingen konti, ingen reklamer, ingen analyse og ingen sporing. Dit sted, dine alarmer og noter bliver på dine enheder.
+Ingen kendt sporingskode fundet
+Nord for Athen sænker appen temperaturgrænserne med breddegraden. Det er vores eget skøn.
+Notifikationer er slået fra, så alarmer kan ikke ringe.
+Slået fra til at begynde med. Når det er slået til, spørger enheden MET Norway direkte og sender stedet afrundet til cirka en kilometer. MET Norway ser også din IP-adresse, ligesom ethvert websted.
+Åbn Indstillinger
+Sted
+Lufttryk
+Privatliv
+Privatlivsmanifestet angiver ingen sporing og ingen indsamlede data
+Stille timer
+Læses én gang, afrundes til cirka en kilometer og gemmes på denne enhed.
+Fjern fra låseskærmen
+Samme som enheden
+Samme som appen
+Gem
+Indstil alarmer på din iPhone.
+Indstillinger
+Lydløs
+Himmel
+Lyd
+Kilder
+Fortællinger
+Systemlyd
+Fortæller dig datoerne for de næste halkyoniske dage på dit sted.
+Temperatur
+Den sæson er i gang nu.
+De halkyoniske dage nærmer sig
+De halkyoniske dage er her
+Appen bruger kun internettet, hvis du slår vejrudsigten til. Så spørger den MET Norway direkte.
+Vejrudsigten nåede ikke frem.
+Sagnet hører til de græske have. Rolige vinterdage besøger også andre middelhavskyster, men ikke på faste datoer.
+Grænserne kommer fra en undersøgelse fra 2025 af 54 vintre i Athen.
+Tid
+I dag
+Dagens forhold
+Traditionen tæller syv dage før solhverv og syv dage efter.
+Prøv igen
+Ustadigt
+Til
+Brug min lokalitet
+Varme
+Bølger
+Vejrudsigt
+Hvad der tæller som en halkyonisk dag
+Hvornår
+Hvornår er de halkyoniske dage?
+Vind
+Vind op til 2 Beaufort
+Vintersolhverv
+Dine ændringer kunne ikke gemmes.
+Din lokalitet blev ikke fundet. Vælg et sted nedenfor.
+---
+Alkyone og Keyx
+Alkyone, datter af Aiolos, vindenes vogter, elskede Keyx, konge af Trachis. Han sejlede ud for at spørge et orakel, og en storm sænkede hans skib.
+En drøm viste hende hans død. Hun løb til kysten, fandt ham i bølgerne og kastede sig mod ham. Guderne fik medlidenhed og gjorde dem begge til isfugle.
+Fjorten rolige dage
+Digteren Simonides og senere Aristoteles skrev, at havet bliver roligt syv dage før vintersolhverv og syv dage efter, mens isfuglen ruger.
+Ovid gav grunden: Aiolos holder sine vinde tilbage, så hans datters rede kan flyde trygt. Endnu i dag taler man om “halkyoniske dage” som en fredelig tid.
+Hvad vejret siger
+Om vinteren lægger et højtryk sig af og til over Grækenland. Vinden lægger sig, himlen klarer op, og eftermiddagene bliver milde, ofte i en til tre dage.
+Mellem 1970 og 2024 havde Athen omkring 13 sådanne dage pr. vinter. Nogle vintre bragte langt færre, og januar havde flest. De følger ingen fast dato.
+Isfuglen
+Isfuglen, Alcedo atthis, er omkring 17 centimeter lang. Den spejder fra en lav gren og dykker så efter små fisk.
+I virkeligheden yngler den om foråret i en tunnel i en flodbred, ikke på vinterhavet. I de kolde måneder søger mange til flodmundinger og kyster i læ.
+Alkyone på himlen
+Alkyone er også den klareste stjerne i Plejaderne, en stjernehob i Tyren. Den har navn efter en anden Alkyone, datter af Atlas.
+I de halkyoniske dage står Plejaderne højt på aftenhimlen over Europa. De kan ses uden teleskop, selv fra mange byer.
+Hvor du kan tage hen
+Vælg en bugt mod syd, en havn eller et gammelt teater i læ for nordenvinden. I Grækenland kan du tænke på Attika, Argolis, det sydlige Kreta og Rhodos.
+Hvis du vil se isfugle, så prøv stille flodmundinger, laguner og kanaler tidligt om morgenen. Hold afstand, stå stille, og gå aldrig tæt på en rede.
+Gode vaner
+Se den officielle vejrudsigt, før du rejser. En rolig morgen kan blive blæsende om eftermiddagen, og havet er koldt, selv når Solen varmer.
+Tag varmt tøj og vand med, og vend hjem før den tidlige solnedgang. Bad eller sejl ikke alene, og efterlad kysten, som du fandt den.
+Alcyone læser din position én gang for at vælge det nærmeste sted. Den afrundes til cirka en kilometer og bliver på denne enhed, medmindre du slår vejrudsigten til.

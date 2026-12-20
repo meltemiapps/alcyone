@@ -1,0 +1,131 @@
+%lld Beaufort
+Ébresztő hozzáadása
+Ébresztő
+Ébresztők
+Az ébresztők értesítésként érkeznek. A néma mód és a Fókusz elnémíthatja őket.
+Az Alcyone semmit sem gyűjt.
+Jégmadárnapok
+Az Alcyone szabad szoftver. Használhatja, tanulmányozhatja, megoszthatja és módosíthatja a GNU General Public License 3. vagy újabb változata szerint.
+Alküoné még vár. Kerülje a szélnek kitett partokat és a nyílt vizet.
+Jégmadárnap
+A csendes órákra eső ébresztő megvárja a végüket.
+Legalább 60% tiszta ég
+A tengernél a szél többet számít a pontszámban.
+Nyugodt nap az előrejelzésben
+Nyugalmi pontszám
+Mégsem
+Az app ellenőrzése most
+A mai körülmények megnézése
+Válasszon helyet
+Bezárás
+Majdnem, de valami még hiányzik. Válasszon szélvédett, napos helyet.
+Körülmények
+Ország vagy hely
+Számolja a napokat a jégmadárnapokig és azok alatt.
+Adatok: MET Norway, CC BY 4.0
+%lld. nap, összesen %lld
+Nappal előtte: %lld
+Hátralévő napok: %lld
+Ébresztő törlése
+Megadás kézzel
+Adja meg a mai körülményeket az iPhone készüléken.
+Írja be, mit lát odakint, vagy kapcsolja be az előrejelzést. A pontszám ezen az eszközön készül.
+Minden jégmadárnap
+Első jégmadárnap
+Követés a zárolási képernyőn
+Ettől
+A GPLv3 licenc mellékelve
+Haptika
+Itt a dátumok a legendát és a Napot követik, nem a helyi éghajlatot.
+Legmagasabb
+Legmagasabb legalább %@, legalacsonyabb legalább %@
+Mennyire nyugodt a mai nap?
+Milyen közel áll a mai nap egy jégmadárnaphoz.
+Ha hiányzik az eszköz nyelve
+Athénban ilyen nyugodt, enyhe nap telente körülbelül 13 fordul elő, december 15. és február 15. között.
+Jégmadár
+Nyelv
+Utolsó jégmadárnap
+Hagyja, hogy a jégmadár szóljon, amikor kezdődnek a jégmadárnapok.
+Licenc: GPLv3
+Gyenge szél, tiszta ég és enyhe levegő. Jó nap a tengerparthoz vagy egy sétához.
+A helymeghatározás ki van kapcsolva ennél az appnál. Kapcsolja be a Beállítások appban, vagy válasszon helyet lent.
+Legalacsonyabb
+Majdnem nyugodt
+Előrejelzés kell hozzá. A terv az app minden megnyitásakor megújul.
+Következő ébresztő
+Nincs fiók, reklám, elemzés és követés. A helye, az ébresztői és a jegyzetei az eszközein maradnak.
+Nem található ismert követőkód
+Athéntól északra az app a szélességgel csökkenti a hőmérsékleti határokat. Ez a saját becslésünk.
+Az értesítések ki vannak kapcsolva, ezért az ébresztők nem szólalnak meg.
+Kezdetben ki van kapcsolva. Bekapcsolva az eszköz közvetlenül a MET Norway szolgálatot kérdezi, és a nagyjából egy kilométerre kerekített helyet küldi el. A MET Norway az IP-címét is látja, mint bármely webhely.
+Beállítások megnyitása
+Hely
+Légnyomás
+Adatvédelem
+Az adatvédelmi jegyzék szerint nincs követés és nincs adatgyűjtés
+Csendes órák
+Egyszer olvassa be, nagyjából egy kilométerre kerekíti, és ezen az eszközön tartja.
+Eltávolítás a zárolási képernyőről
+Mint az eszközé
+Mint az appban
+Mentés
+Állítson be ébresztőket az iPhone készüléken.
+Beállítások
+Néma
+Égbolt
+Hang
+Források
+Történetek
+Rendszerhang
+Megmondja a következő jégmadárnapok dátumát az Ön helyén.
+Hőmérséklet
+Ez az időszak most tart.
+Közelednek a jégmadárnapok
+Itt vannak a jégmadárnapok
+Az app csak akkor használ internetet, ha bekapcsolja az előrejelzést. Ekkor közvetlenül a MET Norway szolgálatot kérdezi.
+Az előrejelzés nem érkezett meg.
+A legenda a görög tengerekhez tartozik. Nyugodt téli napok más földközi-tengeri partokon is akadnak, de nem állandó dátumokon.
+A határértékek egy 2025-ös tanulmányból származnak, amely 54 athéni telet vizsgált.
+Idő
+Ma
+Mai körülmények
+A hagyomány hét napot számol a napforduló előtt és hetet utána.
+Újra
+Változékony
+Eddig
+Saját helyzetem használata
+Enyheség
+Hullámok
+Időjárás-előrejelzés
+Mi számít jégmadárnapnak
+Mikor
+Mikor vannak a jégmadárnapok?
+Szél
+Legfeljebb 2 Beaufort erősségű szél
+Téli napforduló
+A módosításokat nem sikerült menteni.
+Nem található a helyzete. Válasszon helyet lent.
+---
+Alküoné és Kéüx
+Alküoné, a szelek őrének, Aiolosznak a lánya, szerette Kéüxöt, Trakhisz királyát. A férfi tengerre szállt, hogy jóslatot kérjen, és egy vihar elsüllyesztette a hajóját.
+Egy álom megmutatta neki férje halálát. A partra futott, meglátta őt a hullámokban, és felé vetette magát. Az istenek megszánták őket, és mindkettőjüket jégmadárrá változtatták.
+Tizennégy nyugodt nap
+Szimónidész, a költő, majd Arisztotelész is azt írta, hogy a tenger a téli napforduló előtt hét napra, utána újabb hét napra elcsendesedik, amíg a jégmadár fészkel.
+Ovidius megadta az okát: Aiolosz visszatartja a szeleket, hogy lánya fészke biztonságban ússzon. A „jégmadárnapok” ma is a béke idejét jelentik.
+Mit mond az időjárás
+Télen néha magas légnyomás telepszik Görögország fölé. A szél eláll, az ég kitisztul, a délutánok enyhék lesznek, gyakran egy-három napig.
+1970 és 2024 között Athénban telente körülbelül 13 ilyen nap volt. Néhány tél jóval kevesebbet hozott, a legtöbb januárra esett. Nincs állandó dátumuk.
+A jégmadár
+A jégmadár, Alcedo atthis, körülbelül 17 centiméter hosszú. Egy alacsony ágról figyel, majd apró halakért bukik a vízbe.
+Valójában tavasszal fészkel, folyóparti üregben, nem a téli tengeren. A hideg hónapokban sok madár folyótorkolatokhoz és védett partokra húzódik.
+Alküoné az égen
+Alküoné a Fiastyúk, a Bika csillaghalmazának legfényesebb csillaga is. Egy másik Alküonéról, Atlasz lányáról kapta a nevét.
+A jégmadárnapok idején a Fiastyúk magasan áll Európa esti egén. Távcső nélkül is látszik, még sok városból is.
+Hová érdemes menni
+Válasszon délre néző öblöt, kikötőt vagy az északi széltől védett ókori színházat. Görögországban jó hely Attika, Argolisz, Dél-Kréta és Rodosz.
+Jégmadarat kora reggel keressen csendes folyótorkolatoknál, lagúnáknál és csatornáknál. Tartson távolságot, maradjon mozdulatlan, és soha ne menjen fészek közelébe.
+Jó szokások
+Indulás előtt nézze meg a hivatalos előrejelzést. A nyugodt reggel délutánra szelessé válhat, és a tenger akkor is hideg, amikor a Nap melegít.
+Vigyen meleg ruhát és vizet, és érjen vissza a korai naplemente előtt. Ne ússzon és ne hajózzon egyedül, és úgy hagyja ott a partot, ahogyan találta.
+Az Alcyone egyszer olvassa be a helyzetét, hogy kiválassza a legközelebbi helyet. Nagyjából egy kilométerre kerekíti, és ezen az eszközön marad, hacsak be nem kapcsolja az előrejelzést.

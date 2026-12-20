@@ -1,0 +1,131 @@
+%lld vindstig
+Bæta við vekjara
+Vekjari
+Vekjarar
+Vekjarar berast sem tilkynningar. Hljóðlaus stilling og Einbeiting geta þaggað niður í þeim.
+Alcyone safnar engu.
+Alkýónudagar
+Alcyone er frjáls hugbúnaður. Þú mátt nota hann, skoða, deila honum og breyta samkvæmt GNU General Public License, útgáfu 3 eða nýrri.
+Alkýóna bíður enn. Haltu þig frá óvörðum ströndum og opnu hafi.
+Alkýónudagur
+Vekjari á kyrrðartíma bíður þar til honum lýkur.
+Að minnsta kosti 60% heiðskírt
+Við sjóinn vegur vindur meira í einkunninni.
+Kyrr dagur í spánni
+Kyrrðareinkunn
+Hætta við
+Athuga þetta app núna
+Skoða aðstæður dagsins
+Veldu stað
+Loka
+Næstum því, en eitthvað vantar enn. Veldu skjólgóðan og sólríkan stað.
+Aðstæður
+Land eða staður
+Telur dagana fram að Alkýónudögum og á meðan þeir standa.
+Gögn frá MET Norway, CC BY 4.0
+Dagur %lld af %lld
+Dagar á undan: %lld
+Dagar eftir: %lld
+Eyða vekjara
+Slá inn handvirkt
+Sláðu inn aðstæður dagsins á iPhone.
+Sláðu inn það sem þú sérð úti eða kveiktu á spánni. Einkunnin er reiknuð á þessu tæki.
+Hver Alkýónudagur
+Fyrsti Alkýónudagur
+Fylgjast með á lásskjánum
+Frá
+GPLv3-leyfið fylgir með
+Snertisvörun
+Hér fylgja dagsetningarnar þjóðsögunni og sólinni, ekki veðurfari staðarins.
+Hæst
+Hæst að minnsta kosti %@, lægst að minnsta kosti %@
+Hversu kyrrt er í dag?
+Hversu nálægt dagurinn í dag er Alkýónudegi.
+Ef tungumál tækisins vantar
+Í Aþenu koma um 13 svona kyrrir og mildir dagar á vetri, frá 15. desember til 15. febrúar.
+Bláþyrill
+Tungumál
+Síðasti Alkýónudagur
+Láttu bláþyrilinn segja þér hvenær Alkýónudagar hefjast.
+Leyfi: GPLv3
+Hægur vindur, bjartur himinn og milt loft. Góður dagur fyrir ströndina eða göngutúr.
+Slökkt er á staðsetningu fyrir þetta app. Kveiktu á henni í Stillingum eða veldu stað hér fyrir neðan.
+Lægst
+Næstum kyrrt
+Þarfnast spárinnar. Áætlunin endurnýjast í hvert sinn sem þú opnar appið.
+Næsti vekjari
+Engir reikningar, engar auglýsingar, engin greining og engin rakning. Staður, vekjarar og minnispunktar haldast á tækjunum þínum.
+Enginn þekktur rakningarkóði fannst
+Norðan við Aþenu lækkar appið hitamörkin eftir breiddargráðu. Það er okkar eigið mat.
+Slökkt er á tilkynningum og því geta vekjarar ekki hringt.
+Slökkt í upphafi. Þegar kveikt er á þessu spyr tækið MET Norway beint og sendir staðinn með um eins kílómetra nákvæmni. MET Norway sér einnig IP-tölu þína, eins og hvaða vefur sem er.
+Opna Stillingar
+Staður
+Loftþrýstingur
+Persónuvernd
+Persónuverndarskráin segir enga rakningu og engin söfnuð gögn
+Kyrrðartími
+Lesin einu sinni, námunduð að um einum kílómetra og geymd á þessu tæki.
+Fjarlægja af lásskjánum
+Eins og tækið
+Eins og appið
+Vista
+Stilltu vekjara á iPhone.
+Stillingar
+Hljóðlaust
+Himinn
+Hljóð
+Heimildir
+Sögur
+Kerfishljóð
+Segir þér hvenær næstu Alkýónudagar eru á þínum stað.
+Hitastig
+Það tímabil stendur yfir núna.
+Alkýónudagar nálgast
+Alkýónudagar eru komnir
+Appið notar internetið aðeins ef þú kveikir á spánni. Þá spyr það MET Norway beint.
+Spáin barst ekki.
+Þjóðsagan tilheyrir grísku höfunum. Kyrrir vetrardagar koma líka við aðrar strendur Miðjarðarhafs, en ekki á föstum dögum.
+Mörkin koma úr rannsókn frá 2025 á 54 vetrum í Aþenu.
+Tími
+Í dag
+Aðstæður dagsins
+Hefðin telur sjö daga fyrir sólstöður og sjö eftir þær.
+Reyna aftur
+Óstöðugt
+Til
+Nota staðsetningu mína
+Hlýja
+Öldur
+Veðurspá
+Hvað telst Alkýónudagur
+Hvenær
+Hvenær eru Alkýónudagar?
+Vindur
+Vindur í mesta lagi 2 vindstig
+Vetrarsólstöður
+Ekki tókst að vista breytingarnar.
+Staðsetning þín fannst ekki. Veldu stað hér fyrir neðan.
+---
+Alkýóna og Keyx
+Alkýóna, dóttir Eólosar sem gætti vindanna, unni Keyx, konungi í Trakis. Hann sigldi til að leita ráða hjá véfrétt og stormur sökkti skipi hans.
+Draumur sýndi henni dauða hans. Hún hljóp niður í fjöru, fann hann í öldunum og kastaði sér til hans. Guðirnir aumkuðust yfir þau og breyttu báðum í bláþyrla.
+Fjórtán kyrrir dagar
+Skáldið Símonídes og síðar Aristóteles skrifuðu að hafið kyrrist sjö daga fyrir vetrarsólstöður og sjö daga eftir þær, meðan bláþyrillinn liggur á.
+Ovidius gaf skýringuna: Eólos heldur aftur af vindunum svo hreiður dóttur hans geti flotið óhult. Enn í dag merkja „Alkýónudagar“ friðartíma.
+Það sem veðrið segir
+Á veturna sest háþrýstisvæði stundum yfir Grikkland. Vindinn lægir, himinninn verður bjartur og síðdegin mild, oft í einn til þrjá daga.
+Frá 1970 til 2024 fékk Aþena um 13 slíka daga á vetri. Sumir vetur færðu mun færri og flestir komu í janúar. Þeir eiga sér enga fasta dagsetningu.
+Bláþyrillinn
+Bláþyrillinn, Alcedo atthis, er um 17 sentimetrar að lengd. Hann fylgist með af lágri grein og stingur sér svo eftir smáfiski.
+Í raun verpir hann á vorin, í göngum í árbakka, ekki á vetrarhafinu. Í köldu mánuðunum færa margir sig að árósum og skjólgóðum ströndum.
+Alkýóna á himni
+Alkýóna er líka bjartasta stjarnan í Sjöstirninu, þyrpingu í Nautinu. Hún heitir eftir annarri Alkýónu, dóttur Atlasar.
+Á Alkýónudögum er Sjöstirnið hátt á kvöldhimni Evrópu. Það sést án sjónauka, jafnvel úr mörgum borgum.
+Hvert á að fara
+Veldu vík sem snýr í suður, höfn eða fornt leikhús í skjóli fyrir norðanvindi. Í Grikklandi koma Attíka, Argólís, Suður-Krít og Ródos til greina.
+Leitaðu að bláþyrlum snemma morguns við kyrra árósa, lón og skurði. Haltu fjarlægð, vertu kyrr og farðu aldrei nálægt hreiðri.
+Góðar venjur
+Skoðaðu opinberu spána áður en þú leggur af stað. Kyrr morgunn getur orðið vindasamur síðdegis og sjórinn er áfram kaldur þótt sólin hlýi.
+Taktu með hlýja flík og vatn og komdu til baka fyrir snemmbúið sólsetur. Ekki synda eða sigla án félagsskapar og skildu við ströndina eins og þú fannst hana.
+Alcyone les staðsetningu þína einu sinni til að velja næsta stað. Hún er námunduð að um einum kílómetra og helst á þessu tæki nema þú kveikir á spánni.

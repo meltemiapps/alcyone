@@ -1,0 +1,131 @@
+%lld në shkallën Beaufort
+Shto një alarm
+Alarm
+Alarmet
+Alarmet vijnë si njoftime. Modaliteti i heshtur dhe Përqendrimi mund t'ua heqin zërin.
+Alcyone nuk mbledh asgjë.
+Ditët alkionike
+Alcyone është softuer i lirë. Mund ta përdorni, studioni, shpërndani dhe ndryshoni sipas GNU General Public License, versioni 3 ose më i ri.
+Alkiona ende pret. Qëndroni larg brigjeve të hapura dhe detit të hapur.
+Ditë alkionike
+Alarmi gjatë orëve të qeta pret deri sa të mbarojnë.
+Të paktën 60% qiell i hapur
+Pranë detit era ka më shumë peshë në rezultat.
+Ditë e qetë në parashikim
+Rezultati i qetësisë
+Anulo
+Kontrollo këtë aplikacion tani
+Shiko kushtet e sotme
+Zgjidhni një vend
+Mbyll
+Pothuajse, por diçka mungon ende. Zgjidhni një vend të mbrojtur e me diell.
+Kushtet
+Shtet ose vend
+Numëron ditët deri te ditët alkionike dhe gjatë tyre.
+Të dhëna nga MET Norway, CC BY 4.0
+Dita %lld nga %lld
+Ditë përpara: %lld
+Ditë të mbetura: %lld
+Fshi alarmin
+Fut me dorë
+Futni kushtet e sotme në iPhone.
+Futni atë që shihni jashtë ose ndizni parashikimin. Rezultati llogaritet në këtë pajisje.
+Çdo ditë alkionike
+Dita e parë alkionike
+Ndiq në ekranin e kyçur
+Nga
+Licenca GPLv3 është e përfshirë
+Dridhjet
+Këtu datat ndjekin legjendën dhe Diellin, jo klimën vendore.
+Maksimumi
+Maksimumi të paktën %@, minimumi të paktën %@
+Sa e qetë është sot?
+Sa afër është dita e sotme me një ditë alkionike.
+Nëse mungon gjuha e pajisjes
+Në Athinë ditë të tilla të qeta e të buta vijnë rreth 13 herë në dimër, nga 15 dhjetori deri më 15 shkurt.
+Bilbilishti
+Gjuha
+Dita e fundit alkionike
+Lëreni bilbilishtin t'ju tregojë kur fillojnë ditët alkionike.
+Licenca: GPLv3
+Erë e lehtë, qiell i hapur dhe ajër i butë. Ditë e mirë për bregun ose për një shëtitje.
+Vendndodhja është e fikur për këtë aplikacion. Ndizeni te Cilësimet ose zgjidhni një vend më poshtë.
+Minimumi
+Pothuajse qetësi
+Kërkon parashikimin. Plani rifreskohet sa herë që hapni aplikacionin.
+Alarmi i ardhshëm
+Pa llogari, pa reklama, pa analiza dhe pa gjurmim. Vendi, alarmet dhe shënimet qëndrojnë në pajisjet tuaja.
+Nuk u gjet asnjë kod i njohur gjurmimi
+Në veri të Athinës aplikacioni i ul kufijtë e temperaturës sipas gjerësisë gjeografike. Është vlerësimi ynë.
+Njoftimet janë të fikura, prandaj alarmet nuk mund të bien.
+E fikur në fillim. Kur është e ndezur, kjo pajisje pyet drejtpërdrejt MET Norway dhe dërgon vendin të rrumbullakosur në rreth një kilometër. MET Norway sheh edhe adresën tuaj IP, si çdo uebsajt.
+Hap Cilësimet
+Vendi
+Trysnia
+Privatësia
+Manifesti i privatësisë deklaron se nuk ka gjurmim dhe asnjë të dhënë të mbledhur
+Orët e qeta
+Lexohet një herë, rrumbullakoset në rreth një kilometër dhe mbahet në këtë pajisje.
+Hiq nga ekrani i kyçur
+Si pajisja
+Si aplikacioni
+Ruaj
+Vendosni alarmet në iPhone.
+Cilësimet
+Pa zë
+Qielli
+Tingulli
+Burimet
+Rrëfimet
+Tingulli i sistemit
+Ju tregon datat e ditëve të ardhshme alkionike në vendin tuaj.
+Temperatura
+Ajo stinë po zhvillohet tani.
+Ditët alkionike po afrohen
+Ditët alkionike erdhën
+Aplikacioni përdor internetin vetëm nëse ndizni parashikimin. Atëherë pyet drejtpërdrejt MET Norway.
+Parashikimi nuk mbërriti.
+Legjenda u përket deteve greke. Ditë të qeta dimri ka edhe në brigje të tjera të Mesdheut, por jo në data të caktuara.
+Kufijtë vijnë nga një studim i vitit 2025 për 54 dimra në Athinë.
+Ora
+Sot
+Kushtet e sotme
+Tradita numëron shtatë ditë para solsticit dhe shtatë pas tij.
+Provo përsëri
+E paqëndrueshme
+Deri
+Përdor vendndodhjen time
+Ngrohtësia
+Dallgët
+Parashikimi i motit
+Çfarë quhet ditë alkionike
+Kur
+Kur janë ditët alkionike?
+Era
+Erë deri në 2 në shkallën Beaufort
+Solstici i dimrit
+Ndryshimet nuk u ruajtën dot.
+Vendndodhja juaj nuk u gjet. Zgjidhni një vend më poshtë.
+---
+Alkiona dhe Keiksi
+Alkiona, bija e Eolit, rojtarit të erërave, e donte Keiksin, mbretin e Trakisit. Ai lundroi për të pyetur një orakull dhe një stuhi ia fundosi anijen.
+Një ëndërr ia tregoi vdekjen e tij. Ajo vrapoi në breg, e gjeti në dallgë dhe u hodh drejt tij. Perënditë i mëshiruan dhe i kthyen të dy në bilbilishtë.
+Katërmbëdhjetë ditë të qeta
+Poeti Simonidi dhe më vonë Aristoteli shkruan se deti qetësohet shtatë ditë para solsticit të dimrit dhe shtatë ditë pas tij, ndërsa bilbilishti ndërton folenë.
+Ovidi dha arsyen: Eoli i mban erërat që foleja e së bijës të lundrojë e sigurt. Edhe sot “ditët alkionike” do të thotë një kohë paqeje.
+Çfarë thotë moti
+Në dimër, trysnia e lartë ndonjëherë vendoset mbi Greqi. Era bie, qielli kthjellohet dhe pasditet bëhen të buta, shpesh për një deri në tri ditë.
+Nga 1970 deri në 2024 Athina pati rreth 13 ditë të tilla në dimër. Disa dimra sollën shumë më pak dhe janari pati më të shumtat. Nuk kanë datë të caktuar.
+Bilbilishti
+Bilbilishti, Alcedo atthis, është rreth 17 centimetra i gjatë. Vëzhgon nga një degë e ulët dhe pastaj zhytet për peshq të vegjël.
+Në të vërtetë folezon në pranverë, në një tunel në breg lumi, jo në detin e dimrit. Në muajt e ftohtë shumë prej tyre shkojnë te grykëderdhjet dhe brigjet e mbrojtura.
+Alkiona në qiell
+Alkiona është edhe ylli më i ndritshëm i Plejadave, një grumbull në Dem. Mban emrin e një Alkione tjetër, bijë e Atlasit.
+Në ditët alkionike Plejadat qëndrojnë lart në qiellin e mbrëmjes së Evropës. I shihni pa teleskop, edhe nga shumë qytete.
+Ku të shkoni
+Zgjidhni një gji nga jugu, një port ose një teatër të lashtë të mbrojtur nga era e veriut. Në Greqi mendoni për Atikën, Argolidën, Kretën e jugut dhe Rodosin.
+Për bilbilishtë, provoni herët në mëngjes grykëderdhje të qeta, laguna dhe kanale. Rrini larg, mos lëvizni dhe mos iu afroni kurrë një foleje.
+Zakone të mira
+Shikoni parashikimin zyrtar para se të niseni. Një mëngjes i qetë mund të bëhet me erë pasdite dhe deti mbetet i ftohtë edhe kur Dielli ngroh.
+Merrni një veshje të ngrohtë e ujë dhe kthehuni para perëndimit të hershëm. Mos notoni e mos lundroni vetëm dhe lëreni bregun ashtu siç e gjetët.
+Alcyone e lexon vendndodhjen tuaj një herë për të zgjedhur vendin më të afërt. Rrumbullakoset në rreth një kilometër dhe qëndron në këtë pajisje, përveçse kur ndizni parashikimin.

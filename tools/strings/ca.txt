@@ -1,0 +1,131 @@
+%lld Beaufort
+Afegeix una alarma
+Alarma
+Alarmes
+Les alarmes arriben com a notificacions. El mode silenci i els modes de concentració les poden silenciar.
+Alcyone no recull res.
+Dies de l’alció
+Alcyone és programari lliure. Podeu usar-lo, estudiar-lo, compartir-lo i modificar-lo segons la GNU General Public License, versió 3 o posterior.
+Alcíone encara espera. Allunyeu-vos de les costes exposades i del mar obert.
+Un dia de l’alció
+Una alarma dins les hores de silenci espera que s’acabin.
+Almenys un 60% de cel obert
+Vora el mar, el vent compta més en la puntuació.
+Dia de calma a la previsió
+Índex de calma
+Cancel·la
+Comprova aquesta app ara
+Consulta les condicions d’avui
+Tria un lloc
+Tanca
+Gairebé, però encara falta alguna cosa. Trieu un lloc arrecerat i assolellat.
+Condicions
+País o lloc
+Compta els dies que falten per als dies de l’alció i els que passen.
+Dades de MET Norway, CC BY 4.0
+Dia %lld de %lld
+Dies abans: %lld
+Dies que falten: %lld
+Elimina l’alarma
+Introdueix a mà
+Introduïu les condicions d’avui a l’iPhone.
+Introduïu el que veieu a fora o activeu la previsió. La puntuació es calcula en aquest dispositiu.
+Cada dia de l’alció
+Primer dia de l’alció
+Segueix a la pantalla bloquejada
+Des de
+Llicència GPLv3 inclosa
+Resposta hàptica
+Aquí les dates segueixen la llegenda i el Sol, no el clima local.
+Màxima
+Màxima d’almenys %@, mínima d’almenys %@
+Quina calma fa avui?
+Com s’assembla avui a un dia de l’alció.
+Si falta la llengua del dispositiu
+A Atenes, dies tranquils i suaus com aquests arriben unes 13 vegades cada hivern, entre el 15 de desembre i el 15 de febrer.
+Blauet
+Llengua
+Últim dia de l’alció
+Deixeu que el blauet us digui quan comencen els dies de l’alció.
+Llicència: GPLv3
+Vent fluix, cel obert i aire suau. Un bon dia per a la costa o un passeig.
+La localització està desactivada per a aquesta app. Podeu activar-la a l’app Configuració o triar un lloc a sota.
+Mínima
+Gairebé en calma
+Necessita la previsió. El pla es renova cada vegada que obriu l’app.
+Pròxima alarma
+Sense comptes, anuncis, anàlisis ni seguiment. El lloc, les alarmes i les notes es queden als vostres dispositius.
+No s’ha trobat cap codi de seguiment conegut
+Al nord d’Atenes l’app abaixa els límits de temperatura segons la latitud. És una estimació nostra.
+Les notificacions estan desactivades i les alarmes no poden sonar.
+Desactivat al principi. Quan s’activa, aquest dispositiu consulta directament MET Norway i envia el lloc arrodonit a un quilòmetre aproximadament. MET Norway també veu la vostra adreça IP, com qualsevol web.
+Obre Configuració
+Lloc
+Pressió
+Privacitat
+El manifest de privacitat declara que no hi ha seguiment ni dades recollides
+Hores de silenci
+Es llegeix una vegada, s’arrodoneix a un quilòmetre aproximadament i es desa en aquest dispositiu.
+Treu de la pantalla bloquejada
+Igual que el dispositiu
+Igual que l’app
+Desa
+Poseu alarmes a l’iPhone.
+Configuració
+Silenci
+Cel
+So
+Fonts
+Històries
+So del sistema
+Us diu les dates dels pròxims dies de l’alció al vostre lloc.
+Temperatura
+Aquesta temporada és oberta ara.
+S’acosten els dies de l’alció
+Han arribat els dies de l’alció
+L’app només usa internet si activeu la previsió. Llavors consulta directament MET Norway.
+La previsió no ha arribat.
+La llegenda pertany als mars grecs. Els dies de calma hivernal també visiten altres costes mediterrànies, però sense dates fixes.
+Els límits provenen d’un estudi de 2025 sobre 54 hiverns a Atenes.
+Hora
+Avui
+Condicions d’avui
+La tradició compta set dies abans del solstici i set després.
+Torna-ho a provar
+Inestable
+Fins a
+Usa la meva ubicació
+Calidesa
+Onades
+Previsió del temps
+Què compta com a dia de l’alció
+Quan
+Quan són els dies de l’alció?
+Vent
+Vent de fins a 2 Beaufort
+Solstici d’hivern
+No s’han pogut desar els canvis.
+No s’ha trobat la vostra ubicació. Trieu un lloc a sota.
+---
+Alcíone i Ceix
+Alcíone, filla d’Èol, guardià dels vents, estimava Ceix, rei de Traquis. Ell es va fer a la mar per consultar un oracle i una tempesta va enfonsar el seu vaixell.
+Un somni li va mostrar la seva mort. Va córrer a la riba, el va trobar entre les ones i es va llançar cap a ell. Els déus se’n van apiadar i els van convertir tots dos en blauets.
+Catorze dies de calma
+El poeta Simònides i després Aristòtil van escriure que el mar es calma set dies abans del solstici d’hivern i set dies després, mentre l’alció fa niu.
+Ovidi en va donar la raó: Èol reté els vents perquè el niu de la seva filla suri segur. Encara es parla dels «dies de l’alció» com un temps de pau.
+Què diu el temps
+A l’hivern, les altes pressions s’instal·len de vegades sobre Grècia. El vent cau, el cel s’obre i les tardes es tornen suaus, sovint d’un a tres dies.
+Entre 1970 i 2024 Atenes va tenir uns 13 dies així cada hivern. Alguns hiverns en van dur molts menys i el gener va tenir-ne més. No segueixen cap data fixa.
+El blauet
+El blauet comú, Alcedo atthis, fa uns 17 centímetres. Vigila des d’una branca baixa i es capbussa per agafar peixos petits.
+En realitat fa niu a la primavera, en un túnel a la riba d’un riu, no al mar d’hivern. Els mesos freds molts es mouen cap a estuaris i costes arrecerades.
+Alcíone al cel
+Alcíone és també l’estrella més brillant de les Plèiades, un cúmul de Taure. Pren el nom d’una altra Alcíone, filla d’Atles.
+Durant els dies de l’alció les Plèiades són altes al cel del vespre d’Europa. Es veuen sense telescopi, fins i tot des de moltes ciutats.
+On anar
+Trieu una badia orientada al sud, un port o un teatre antic arrecerat del vent del nord. A Grècia, penseu en l’Àtica, l’Argòlida, el sud de Creta i Rodes.
+Per veure blauets, proveu de bon matí estuaris tranquils, llacunes i canals. Mantingueu la distància, quedeu-vos quiets i no us acosteu mai a un niu.
+Bons costums
+Consulteu la previsió oficial abans de viatjar. Un matí tranquil pot tornar-se ventós a la tarda, i el mar continua fred encara que el Sol escalfi.
+Porteu roba d’abric i aigua, i torneu abans de la posta de sol, que arriba d’hora. No nedeu ni navegueu sols i deixeu la riba com l’heu trobada.
+Alcyone llegeix la vostra posició una vegada per triar el lloc més proper. S’arrodoneix a un quilòmetre aproximadament i es queda en aquest dispositiu, tret que activeu la previsió.

@@ -1,0 +1,131 @@
+%lld Beaufort
+Voeg een wekker toe
+Wekker
+Wekkers
+Wekkers komen als meldingen. De stille modus en Focus kunnen ze dempen.
+Alcyone verzamelt niets.
+Halcyonische dagen
+Alcyone is vrije software. Je mag het gebruiken, bestuderen, delen en wijzigen onder de GNU General Public License, versie 3 of later.
+Alcyone wacht nog. Blijf weg van onbeschutte kusten en open water.
+Een halcyonische dag
+Een wekker binnen de stille uren wacht tot ze voorbij zijn.
+Minstens 60% open lucht
+Aan zee telt wind zwaarder mee in de score.
+Kalme dag in de verwachting
+Kalmtescore
+Annuleer
+Controleer deze app nu
+Bekijk de omstandigheden van vandaag
+Kies een plaats
+Sluit
+Bijna, maar er ontbreekt nog iets. Kies een beschutte, zonnige plek.
+Omstandigheden
+Land of plaats
+Telt de dagen tot en tijdens de halcyonische dagen.
+Gegevens van MET Norway, CC BY 4.0
+Dag %lld van %lld
+Dagen vooraf: %lld
+Nog te gaan, dagen: %lld
+Verwijder wekker
+Voer met de hand in
+Voer de omstandigheden van vandaag in op je iPhone.
+Voer in wat je buiten ziet of zet de verwachting aan. De score wordt op dit apparaat berekend.
+Elke halcyonische dag
+Eerste halcyonische dag
+Volg op het toegangsscherm
+Van
+GPLv3-licentie meegeleverd
+Haptische feedback
+Hier volgen de data de legende en de zon, niet het plaatselijke klimaat.
+Hoogste
+Hoogste minstens %@, laagste minstens %@
+Hoe kalm is het vandaag?
+Hoe dicht vandaag bij een halcyonische dag komt.
+Als de taal van het apparaat ontbreekt
+In Athene komen zulke kalme, zachte dagen ongeveer 13 keer per winter voor, tussen 15 december en 15 februari.
+IJsvogel
+Taal
+Laatste halcyonische dag
+Laat de ijsvogel je vertellen wanneer de halcyonische dagen beginnen.
+Licentie: GPLv3
+Lichte wind, open lucht en zacht weer. Een goede dag voor de kust of een wandeling.
+Locatie staat uit voor deze app. Zet die aan in de app Instellingen of kies hieronder een plaats.
+Laagste
+Bijna kalm
+Heeft de verwachting nodig. Het plan wordt vernieuwd telkens als je de app opent.
+Volgende wekker
+Geen accounts, geen reclame, geen statistieken en geen tracking. Je plaats, wekkers en notities blijven op je apparaten.
+Geen bekende trackingcode gevonden
+Ten noorden van Athene verlaagt de app de temperatuurgrenzen met de breedtegraad. Dat is onze eigen schatting.
+Meldingen staan uit, dus wekkers kunnen niet afgaan.
+Staat eerst uit. Als het aan staat, vraagt dit apparaat rechtstreeks MET Norway en stuurt het de plaats, afgerond op ongeveer een kilometer. MET Norway ziet ook je IP-adres, zoals elke website.
+Open Instellingen
+Plaats
+Luchtdruk
+Privacy
+Privacymanifest verklaart geen tracking en geen verzamelde gegevens
+Stille uren
+Eén keer gelezen, afgerond op ongeveer een kilometer en bewaard op dit apparaat.
+Verwijder van het toegangsscherm
+Zelfde als apparaat
+Zelfde als de app
+Bewaar
+Stel wekkers in op je iPhone.
+Instellingen
+Stil
+Lucht
+Geluid
+Bronnen
+Verhalen
+Systeemgeluid
+Vertelt je de data van de volgende halcyonische dagen op jouw plaats.
+Temperatuur
+Dat seizoen is nu open.
+De halcyonische dagen komen eraan
+De halcyonische dagen zijn er
+De app gebruikt internet alleen als je de verwachting aanzet. Dan vraagt hij rechtstreeks MET Norway.
+De verwachting is niet aangekomen.
+De legende hoort bij de Griekse zeeën. Kalme winterdagen komen ook aan andere Middellandse Zeekusten voor, maar niet op vaste data.
+De grenzen komen uit een studie uit 2025 van 54 winters in Athene.
+Tijd
+Vandaag
+Omstandigheden van vandaag
+De traditie telt zeven dagen voor de zonnewende en zeven erna.
+Probeer opnieuw
+Onrustig
+Tot
+Gebruik mijn locatie
+Warmte
+Golven
+Weersverwachting
+Wat telt als halcyonische dag
+Wanneer
+Wanneer zijn de halcyonische dagen?
+Wind
+Wind tot 2 Beaufort
+Winterzonnewende
+Je wijzigingen konden niet worden bewaard.
+Je locatie is niet gevonden. Kies hieronder een plaats.
+---
+Alcyone en Ceyx
+Alcyone, dochter van Aeolus, de bewaker van de winden, hield van Ceyx, koning van Trachis. Hij voer uit om een orakel te raadplegen en een storm bracht zijn schip tot zinken.
+Een droom toonde haar zijn dood. Ze rende naar de kust, vond hem in de golven en wierp zich naar hem toe. De goden kregen medelijden en maakten van beiden ijsvogels.
+Veertien kalme dagen
+De dichter Simonides en later Aristoteles schreven dat de zee kalm wordt gedurende zeven dagen voor de winterzonnewende en zeven dagen erna, terwijl de ijsvogel broedt.
+Ovidius gaf de reden: Aeolus houdt zijn winden in, zodat het nest van zijn dochter veilig drijft. Nog altijd staan ‘halcyonische dagen’ voor een tijd van vrede.
+Wat het weer zegt
+In de winter blijft hoge druk soms boven Griekenland liggen. De wind valt weg, de lucht klaart op en de middagen worden zacht, vaak een tot drie dagen lang.
+Tussen 1970 en 2024 had Athene ongeveer 13 zulke dagen per winter. Sommige winters brachten er veel minder en januari had de meeste. Ze hebben geen vaste datum.
+De ijsvogel
+De ijsvogel, Alcedo atthis, is ongeveer 17 centimeter lang. Hij kijkt uit vanaf een lage tak en duikt dan naar kleine vissen.
+In werkelijkheid broedt hij in de lente, in een tunnel in een rivieroever, niet op de winterse zee. In de koude maanden trekken veel vogels naar riviermondingen en beschutte kusten.
+Alcyone aan de hemel
+Alcyone is ook de helderste ster van de Plejaden, een sterrenhoop in de Stier. Ze is genoemd naar een andere Alcyone, een dochter van Atlas.
+Tijdens de halcyonische dagen staan de Plejaden hoog aan de avondhemel boven Europa. Je ziet ze zonder telescoop, zelfs vanuit veel steden.
+Waar naartoe
+Kies een baai op het zuiden, een haven of een oud theater, beschut tegen de noordenwind. Denk in Griekenland aan Attica, de Argolis, Zuid-Kreta en Rhodos.
+Voor ijsvogels probeer je vroeg in de ochtend stille riviermondingen, lagunes en kanalen. Houd afstand, blijf stil en ga nooit naar een nest toe.
+Goede gewoonten
+Bekijk de officiële verwachting voor je vertrekt. Een kalme ochtend kan ’s middags winderig worden, en de zee blijft koud, ook als de zon warm is.
+Neem warme kleding en water mee en ga terug voor de vroege zonsondergang. Zwem of vaar niet alleen en laat de kust achter zoals je die vond.
+Alcyone leest je positie één keer om de dichtstbijzijnde plaats te kiezen. Die wordt afgerond op ongeveer een kilometer en blijft op dit apparaat, tenzij je de verwachting aanzet.

@@ -1,0 +1,131 @@
+%lld Beaufort
+Pridať budík
+Budík
+Budíky
+Budíky prichádzajú ako hlásenia. Tichý režim a Sústredenie ich môžu stlmiť.
+Alcyone nič nezhromažďuje.
+Halkyonské dni
+Alcyone je slobodný softvér. Môžete ho používať, skúmať, zdieľať a meniť podľa GNU General Public License, verzie 3 alebo novšej.
+Alkyona ešte čaká. Vyhnite sa nechráneným brehom a otvorenej vode.
+Halkyonský deň
+Budík v čase pokoja počká, kým sa skončí.
+Aspoň 60 % jasnej oblohy
+Pri mori sa vietor v skóre počíta viac.
+Pokojný deň v predpovedi
+Skóre pokoja
+Zrušiť
+Skontrolovať túto aplikáciu
+Pozrieť dnešné podmienky
+Vyberte miesto
+Zavrieť
+Takmer, ale niečo ešte chýba. Vyberte si chránené, slnečné miesto.
+Podmienky
+Krajina alebo miesto
+Odpočítava dni do halkyonských dní a počas nich.
+Údaje od MET Norway, CC BY 4.0
+Deň %lld z %lld
+Dní vopred: %lld
+Zostáva dní: %lld
+Vymazať budík
+Zadať ručne
+Zadajte dnešné podmienky na svojom iPhone.
+Zadajte, čo vidíte vonku, alebo zapnite predpoveď. Skóre sa počíta v tomto zariadení.
+Každý halkyonský deň
+Prvý halkyonský deň
+Sledovať na zamknutej ploche
+Od
+Licencia GPLv3 je priložená
+Haptika
+Tu sa dátumy riadia povesťou a Slnkom, nie miestnym podnebím.
+Najvyššia
+Najvyššia aspoň %@, najnižšia aspoň %@
+Ako pokojne je dnes?
+Ako blízko má dnešok k halkyonskému dňu.
+Keď chýba jazyk zariadenia
+V Aténach prichádzajú takéto pokojné, mierne dni asi 13-krát za zimu, medzi 15. decembrom a 15. februárom.
+Rybárik
+Jazyk
+Posledný halkyonský deň
+Nech vám rybárik povie, kedy sa začínajú halkyonské dni.
+Licencia: GPLv3
+Slabý vietor, jasná obloha a mierny vzduch. Dobrý deň na pobrežie alebo na prechádzku.
+Poloha je pre túto aplikáciu vypnutá. Zapnite ju v aplikácii Nastavenia alebo vyberte miesto nižšie.
+Najnižšia
+Takmer pokoj
+Potrebuje predpoveď. Plán sa obnoví pri každom otvorení aplikácie.
+Ďalší budík
+Žiadne účty, žiadne reklamy, žiadna analytika a žiadne sledovanie. Miesto, budíky a poznámky zostávajú vo vašich zariadeniach.
+Nenašiel sa žiadny známy sledovací kód
+Severne od Atén aplikácia znižuje teplotné hranice podľa zemepisnej šírky. Je to náš vlastný odhad.
+Hlásenia sú vypnuté, takže budíky nemôžu zvoniť.
+Na začiatku vypnuté. Po zapnutí sa zariadenie pýta priamo MET Norway a posiela miesto zaokrúhlené asi na kilometer. MET Norway vidí aj vašu IP adresu, ako každý web.
+Otvoriť Nastavenia
+Miesto
+Tlak
+Súkromie
+Manifest súkromia uvádza žiadne sledovanie a žiadne zhromaždené údaje
+Čas pokoja
+Prečíta sa raz, zaokrúhli sa asi na kilometer a zostane v tomto zariadení.
+Odstrániť zo zamknutej plochy
+Rovnako ako zariadenie
+Rovnako ako aplikácia
+Uložiť
+Nastavte budíky na svojom iPhone.
+Nastavenia
+Ticho
+Obloha
+Zvuk
+Zdroje
+Príbehy
+Systémový zvuk
+Povie vám dátumy najbližších halkyonských dní vo vašom mieste.
+Teplota
+Toto obdobie práve trvá.
+Halkyonské dni sa blížia
+Halkyonské dni sú tu
+Aplikácia používa internet, len keď zapnete predpoveď. Vtedy sa pýta priamo MET Norway.
+Predpoveď neprišla.
+Povesť patrí gréckym moriam. Pokojné zimné dni prichádzajú aj na iné stredomorské pobrežia, ale nie v pevných dátumoch.
+Hranice pochádzajú zo štúdie z roku 2025 o 54 zimách v Aténach.
+Čas
+Dnes
+Dnešné podmienky
+Tradícia počíta sedem dní pred slnovratom a sedem po ňom.
+Skúsiť znova
+Premenlivo
+Do
+Použiť moju polohu
+Teplo
+Vlny
+Predpoveď počasia
+Čo sa počíta ako halkyonský deň
+Kedy
+Kedy sú halkyonské dni?
+Vietor
+Vietor do 2 Beaufort
+Zimný slnovrat
+Zmeny sa nepodarilo uložiť.
+Vaša poloha sa nenašla. Vyberte miesto nižšie.
+---
+Alkyona a Kéyx
+Alkyona, dcéra Aiola, strážcu vetrov, milovala Kéyka, kráľa Trachidy. Vyplával, aby sa poradil s veštiarňou, a búrka potopila jeho loď.
+Sen jej ukázal jeho smrť. Bežala na breh, našla ho vo vlnách a vrhla sa k nemu. Bohovia sa zľutovali a premenili oboch na rybáriky.
+Štrnásť pokojných dní
+Básnik Simonides a neskôr Aristoteles písali, že more sa utíši sedem dní pred zimným slnovratom a sedem dní po ňom, kým rybárik hniezdi.
+Ovídius uviedol dôvod: Aiolos zadržiava svoje vetry, aby hniezdo jeho dcéry mohlo bezpečne plávať. Dodnes sa „halkyonské dni“ hovorí času mieru.
+Čo hovorí počasie
+V zime sa nad Gréckom niekedy usadí tlaková výš. Vietor ustane, obloha sa vyjasní a popoludnia sú mierne, často na jeden až tri dni.
+V rokoch 1970 až 2024 mali Atény asi 13 takých dní za zimu. Niektoré zimy ich priniesli oveľa menej a najviac ich mal január. Nemajú pevný dátum.
+Rybárik
+Rybárik riečny, Alcedo atthis, meria asi 17 centimetrov. Číha na nízkej vetve a potom sa vrhá za malými rybami.
+V skutočnosti hniezdi na jar v nore v riečnom brehu, nie na zimnom mori. V chladných mesiacoch sa mnohé sťahujú k ústiam riek a na chránené pobrežia.
+Alkyona na oblohe
+Alkyona je aj najjasnejšia hviezda Plejád, hviezdokopy v Býkovi. Nesie meno inej Alkyony, dcéry Atlasa.
+Počas halkyonských dní stoja Plejády vysoko na večernej oblohe nad Európou. Vidno ich bez ďalekohľadu, aj z mnohých miest.
+Kam sa vybrať
+Vyberte si zátoku obrátenú na juh, prístav alebo staré divadlo chránené pred severným vetrom. V Grécku myslite na Attiku, Argolidu, južnú Krétu a Rodos.
+Za rybárikmi sa vyberte skoro ráno k tichým ústiam riek, lagúnam a kanálom. Držte si odstup, stojte pokojne a nikdy sa nepribližujte k hniezdu.
+Dobré zvyky
+Pred cestou si pozrite oficiálnu predpoveď. Pokojné ráno sa popoludní môže zmeniť na veterný deň a more zostáva studené, aj keď Slnko hreje.
+Vezmite si teplé oblečenie a vodu a vráťte sa pred skorým západom slnka. Nekúpte sa ani sa neplavte sami a breh nechajte taký, aký ste ho našli.
+Alcyone prečíta vašu polohu raz, aby vybrala najbližšie miesto. Zaokrúhli ju asi na kilometer a nechá v tomto zariadení, ak nezapnete predpoveď.

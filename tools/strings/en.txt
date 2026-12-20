@@ -1,0 +1,131 @@
+%lld Beaufort
+Add an alarm
+Alarm
+Alarms
+Alarms arrive as notifications. Silent mode and Focus can mute them.
+Alcyone collects nothing.
+Alcyone days
+Alcyone is free software. You may use, study, share and change it under the GNU General Public License, version 3 or later.
+Alcyone is still waiting. Keep away from exposed shores and open water.
+An Alcyone day
+An alarm inside quiet hours waits until they end.
+At least 60% open sky
+By the sea, wind counts for more in the score.
+Calm day in the forecast
+Calm score
+Cancel
+Check this app now
+Check today’s conditions
+Choose a place
+Close
+Close, but something is still missing. Choose a sheltered, sunny spot.
+Conditions
+Country or place
+Counts the days to and through the Alcyone days.
+Data from MET Norway, CC BY 4.0
+Day %lld of %lld
+Days before: %lld
+Days to go: %lld
+Delete alarm
+Enter by hand
+Enter today’s conditions on your iPhone.
+Enter what you see outside, or turn on the forecast. The score is worked out on this device.
+Every Alcyone day
+First Alcyone day
+Follow on Lock Screen
+From
+GPLv3 licence included
+Haptics
+Here the dates follow the legend and the Sun, not the local climate.
+Highest
+Highest at least %@, lowest at least %@
+How calm is it today?
+How close today is to an Alcyone day.
+If the device’s language is missing
+In Athens, calm and mild days like these come about 13 times a winter, between 15 December and 15 February.
+Kingfisher
+Language
+Last Alcyone day
+Let the kingfisher tell you when the Alcyone days begin.
+Licence: GPLv3
+Light wind, open sky and mild air. A good day for the coast or a walk.
+Location is off for this app. You can turn it on in the Settings app, or pick a place below.
+Lowest
+Nearly calm
+Needs the forecast. The plan is renewed each time you open the app.
+Next alarm
+No accounts, no adverts, no analytics and no tracking. Your place, alarms and notes stay on your devices.
+No known tracking code found
+North of Athens the app lowers the temperatures with latitude. That is our own estimate.
+Notifications are off, so alarms cannot ring.
+Off by default. When on, this device asks MET Norway directly, sending the place rounded to about a kilometre. MET Norway also sees your IP address, as with any website.
+Open Settings
+Place
+Pressure
+Privacy
+Privacy manifest declares no tracking and no collected data
+Quiet hours
+Read once, rounded to about a kilometre and kept on this device.
+Remove from Lock Screen
+Same as device
+Same as the app
+Save
+Set alarms on your iPhone.
+Settings
+Silent
+Sky
+Sound
+Sources
+Stories
+System sound
+Tells you the dates of the next Alcyone days at your place.
+Temperature
+That season is open now.
+The Alcyone days are coming
+The Alcyone days are here
+The app uses the internet only if you turn on the forecast. Then it asks MET Norway directly.
+The forecast did not arrive.
+The legend belongs to the Greek seas. Calm winter days also visit other Mediterranean shores, but not on fixed dates.
+The limits come from a 2025 study of 54 winters in Athens.
+Time
+Today
+Today’s conditions
+Tradition counts seven days before the solstice and seven after it.
+Try again
+Unsettled
+Until
+Use my location
+Warmth
+Waves
+Weather forecast
+What counts as an Alcyone day
+When
+When are the Alcyone days?
+Wind
+Wind up to 2 Beaufort
+Winter solstice
+Your changes could not be saved.
+Your location was not found. Pick a place below.
+---
+Alcyone and Ceyx
+Alcyone, daughter of Aeolus, keeper of the winds, loved Ceyx, king of Trachis. He sailed to ask an oracle for advice, and a storm sank his ship.
+A dream showed her his death. She ran to the shore, found him in the waves and threw herself towards him. The gods pitied them and made them both kingfishers.
+Fourteen calm days
+The poet Simonides and later Aristotle wrote that the sea grows calm for seven days before the winter solstice and seven days after it, while the halcyon nests.
+Ovid gave the reason: Aeolus holds back his winds so that his daughter’s nest can float safely. People still say “halcyon days” for a time of peace.
+What the weather says
+In winter, high pressure sometimes settles over Greece. The wind drops, the sky clears and the afternoons turn mild, often for one to three days.
+Between 1970 and 2024 Athens had about 13 such days a winter. Some winters brought far fewer, and January had the most. They follow no fixed date.
+The kingfisher
+The common kingfisher, Alcedo atthis, is about 17 centimetres long. It watches from a low branch, then dives for small fish.
+It really nests in spring, in a tunnel in a river bank, not on the winter sea. In the cold months many birds move to river mouths and sheltered coasts.
+Alcyone in the sky
+Alcyone is also the brightest star of the Pleiades, a cluster in Taurus. It takes its name from another Alcyone, a daughter of Atlas.
+During the Alcyone days the Pleiades stand high in the evening sky over Europe. You can see them without a telescope, even from many towns.
+Where to go
+Choose a south-facing bay, a harbour or an old theatre sheltered from the north wind. In Greece, look to Attica, the Argolid, southern Crete and Rhodes.
+For kingfishers, try quiet river mouths, lagoons and canals early in the morning. Stay back, keep still and never approach a nest.
+Good habits
+Check the official forecast before you travel. A calm morning can turn windy by afternoon, and the sea stays cold even when the Sun is warm.
+Take a warm layer and water, and be back before the early sunset. Do not swim or sail alone, and leave the shore as you found it.
+Alcyone reads your position once to choose the nearest place. It is rounded to about a kilometre and stays on this device unless you turn on the forecast.

@@ -1,0 +1,24 @@
+In the middle of winter the sea grows calm, and the kingfisher nests. The ancient Greeks called these the halcyon days, after Alcyone. This app tells you when they come, why they have that name, and how to enjoy them. It is free, open source and completely private.
+
+THE ALCYONE DAYS
+See the fifteen days around the winter solstice as a ring of beads, with the day you are on and the exact time of the solstice. Choose from 88 places in 47 countries, or use your own location. The dates follow the local time zone.
+
+HOW CALM IS TODAY?
+Enter the wind, sky, temperature and pressure and get a calm score from 0 to 100. The limits come from a 2025 study of 54 winters in Athens. You can also turn on a forecast from MET Norway. It is off until you ask for it.
+
+ALARMS
+Be told when the first day comes, on the solstice, on every Alcyone day, or when a calm day is in the forecast. Choose the hour, how many days before, quiet hours, and a kingfisher or wave sound. Alarms arrive as notifications, so silent mode and Focus can mute them.
+
+STORIES
+Alcyone and Ceyx, what Simonides and Aristotle wrote, the real kingfisher, the star Alcyone in the Pleiades, sheltered places to visit and safe habits by the sea.
+
+WIDGETS AND APPLE WATCH
+Widgets for the Home Screen and Lock Screen, a countdown on the Lock Screen and in the Dynamic Island, and an Apple Watch app with complications.
+
+35 LANGUAGES
+English, Greek and 33 more European languages. The app follows your device, or you can choose a language in Settings.
+
+PRIVATE AND OPEN
+No account, no analytics, no adverts, no tracking and no data collection. Alcyone is free software under the GNU GPL version 3.
+
+The legend belongs to the Greek seas. Calm weather has no fixed dates, so check the official forecast before you go out.

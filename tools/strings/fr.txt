@@ -1,0 +1,131 @@
+%lld Beaufort
+Ajouter une alarme
+Alarme
+Alarmes
+Les alarmes arrivent sous forme de notifications. Le mode Silence et la Concentration peuvent les couper.
+Alcyone ne collecte rien.
+Jours alcyoniens
+Alcyone est un logiciel libre. Vous pouvez l’utiliser, l’étudier, le partager et le modifier selon la GNU General Public License, version 3 ou ultérieure.
+Alcyone attend encore. Évitez les rivages exposés et le large.
+Un jour alcyonien
+Une alarme pendant les heures calmes attend leur fin.
+Au moins 60 % de ciel dégagé
+Au bord de la mer, le vent compte davantage dans la note.
+Jour calme dans les prévisions
+Note de calme
+Annuler
+Vérifier cette app maintenant
+Voir les conditions du jour
+Choisir un lieu
+Fermer
+Presque, mais il manque encore quelque chose. Choisissez un endroit abrité et ensoleillé.
+Conditions
+Pays ou lieu
+Compte les jours avant et pendant les jours alcyoniens.
+Données de MET Norway, CC BY 4.0
+Jour %lld sur %lld
+Jours avant : %lld
+Jours restants : %lld
+Supprimer l’alarme
+Saisir à la main
+Saisissez les conditions du jour sur votre iPhone.
+Saisissez ce que vous voyez dehors ou activez les prévisions. La note est calculée sur cet appareil.
+Chaque jour alcyonien
+Premier jour alcyonien
+Suivre sur l’écran verrouillé
+De
+Licence GPLv3 incluse
+Retour haptique
+Ici, les dates suivent la légende et le Soleil, pas le climat local.
+Maximale
+Maximale d’au moins %@, minimale d’au moins %@
+Quel calme fait-il aujourd’hui ?
+À quel point aujourd’hui ressemble à un jour alcyonien.
+Si la langue de l’appareil manque
+À Athènes, des jours calmes et doux comme ceux-ci reviennent environ 13 fois par hiver, entre le 15 décembre et le 15 février.
+Martin-pêcheur
+Langue
+Dernier jour alcyonien
+Laissez le martin-pêcheur vous dire quand commencent les jours alcyoniens.
+Licence : GPLv3
+Vent léger, ciel dégagé et air doux. Une bonne journée pour la côte ou une promenade.
+La localisation est désactivée pour cette app. Activez-la dans l’app Réglages ou choisissez un lieu ci-dessous.
+Minimale
+Presque calme
+Nécessite les prévisions. Le programme est renouvelé à chaque ouverture de l’app.
+Prochaine alarme
+Ni comptes, ni publicité, ni statistiques, ni suivi. Votre lieu, vos alarmes et vos notes restent sur vos appareils.
+Aucun code de suivi connu trouvé
+Au nord d’Athènes, l’app abaisse les seuils de température selon la latitude. C’est notre propre estimation.
+Les notifications sont désactivées, les alarmes ne peuvent donc pas sonner.
+Désactivé au départ. Une fois activé, cet appareil interroge directement MET Norway en envoyant le lieu arrondi à un kilomètre environ. MET Norway voit aussi votre adresse IP, comme tout site web.
+Ouvrir Réglages
+Lieu
+Pression
+Confidentialité
+Le manifeste de confidentialité déclare : aucun suivi, aucune donnée collectée
+Heures calmes
+Lue une seule fois, arrondie à un kilomètre environ et conservée sur cet appareil.
+Retirer de l’écran verrouillé
+Comme l’appareil
+Comme l’app
+Enregistrer
+Réglez les alarmes sur votre iPhone.
+Réglages
+Silencieux
+Ciel
+Son
+Sources
+Récits
+Son du système
+Vous donne les dates des prochains jours alcyoniens chez vous.
+Température
+Cette saison est ouverte.
+Les jours alcyoniens arrivent
+Les jours alcyoniens sont là
+L’app n’utilise Internet que si vous activez les prévisions. Elle interroge alors directement MET Norway.
+Les prévisions ne sont pas arrivées.
+La légende appartient aux mers grecques. Des jours d’hiver calmes visitent aussi d’autres rivages méditerranéens, mais sans date fixe.
+Les seuils viennent d’une étude de 2025 portant sur 54 hivers à Athènes.
+Heure
+Aujourd’hui
+Conditions du jour
+La tradition compte sept jours avant le solstice et sept jours après.
+Réessayer
+Instable
+À
+Utiliser ma position
+Douceur
+Vagues
+Prévisions météo
+Ce qui fait un jour alcyonien
+Quand
+Quand sont les jours alcyoniens ?
+Vent
+Vent jusqu’à 2 Beaufort
+Solstice d’hiver
+Vos modifications n’ont pas pu être enregistrées.
+Votre position est introuvable. Choisissez un lieu ci-dessous.
+---
+Alcyone et Céyx
+Alcyone, fille d’Éole, gardien des vents, aimait Céyx, roi de Trachis. Il prit la mer pour consulter un oracle, et une tempête coula son navire.
+Un rêve lui montra sa mort. Elle courut au rivage, le vit dans les vagues et se jeta vers lui. Les dieux, émus, les changèrent tous deux en martins-pêcheurs.
+Quatorze jours calmes
+Le poète Simonide, puis Aristote, écrivirent que la mer se calme sept jours avant le solstice d’hiver et sept jours après, pendant que l’alcyon niche.
+Ovide en donna la raison : Éole retient ses vents pour que le nid de sa fille flotte sans danger. On parle encore de « jours alcyoniens » pour un temps de paix.
+Ce que dit la météo
+En hiver, de hautes pressions s’installent parfois sur la Grèce. Le vent tombe, le ciel s’éclaircit et les après-midi s’adoucissent, souvent pour un à trois jours.
+Entre 1970 et 2024, Athènes a connu environ 13 de ces jours par hiver. Certains hivers en ont eu bien moins, et janvier en avait le plus. Ils n’ont pas de date fixe.
+Le martin-pêcheur
+Le martin-pêcheur d’Europe, Alcedo atthis, mesure environ 17 centimètres. Il guette sur une branche basse, puis plonge sur de petits poissons.
+En réalité, il niche au printemps, dans un tunnel creusé dans une berge, pas sur la mer d’hiver. Pendant les mois froids, beaucoup gagnent les estuaires et les côtes abritées.
+Alcyone dans le ciel
+Alcyone est aussi l’étoile la plus brillante des Pléiades, un amas du Taureau. Elle porte le nom d’une autre Alcyone, fille d’Atlas.
+Pendant les jours alcyoniens, les Pléiades sont hautes dans le ciel du soir en Europe. On les voit sans télescope, même depuis bien des villes.
+Où aller
+Choisissez une baie orientée au sud, un port ou un théâtre antique à l’abri du vent du nord. En Grèce, pensez à l’Attique, à l’Argolide, au sud de la Crète et à Rhodes.
+Pour les martins-pêcheurs, essayez tôt le matin les estuaires tranquilles, les lagunes et les canaux. Restez à distance, sans bouger, et n’approchez jamais d’un nid.
+Bonnes habitudes
+Consultez les prévisions officielles avant de partir. Un matin calme peut devenir venteux l’après-midi, et la mer reste froide même quand le Soleil chauffe.
+Emportez un vêtement chaud et de l’eau, et rentrez avant le coucher précoce du Soleil. Ne nagez pas et ne naviguez pas seul, et laissez le rivage comme vous l’avez trouvé.
+Alcyone lit votre position une seule fois pour choisir le lieu le plus proche. Elle est arrondie à un kilomètre environ et reste sur cet appareil, sauf si vous activez les prévisions.

@@ -1,0 +1,131 @@
+%lld palli
+Lisa äratus
+Äratus
+Äratused
+Äratused saabuvad teavitustena. Vaikne režiim ja Keskendumine võivad need vaigistada.
+Alcyone ei kogu midagi.
+Alkyone päevad
+Alcyone on vaba tarkvara. Võid seda kasutada, uurida, jagada ja muuta GNU General Public License versiooni 3 või uuema järgi.
+Alkyone ootab veel. Hoidu avatud randadest ja lahtisest veest.
+Alkyone päev
+Vaiksete tundide äratus ootab nende lõpuni.
+Vähemalt 60% avatud taevast
+Mere ääres loeb tuul hindes rohkem.
+Vaikne päev ennustuses
+Vaikuse hinne
+Tühista
+Kontrolli rakendust kohe
+Vaata tänaseid olusid
+Vali koht
+Sulge
+Peaaegu, kuid midagi on veel puudu. Vali tuulevarjuline päikeseline koht.
+Olud
+Riik või koht
+Loeb päevi Alkyone päevadeni ja nende ajal.
+Andmed: MET Norway, CC BY 4.0
+Päev %lld/%lld
+Päevi enne: %lld
+Päevi jäänud: %lld
+Kustuta äratus
+Sisesta käsitsi
+Sisesta tänased olud oma iPhone seadmes.
+Sisesta, mida õues näed, või lülita ennustus sisse. Hinne arvutatakse selles seadmes.
+Iga Alkyone päev
+Esimene Alkyone päev
+Jälgi lukustuskuval
+Alates
+GPLv3 litsents on kaasas
+Haptika
+Siin järgivad kuupäevad legendi ja Päikest, mitte kohalikku kliimat.
+Kõrgeim
+Kõrgeim vähemalt %@, madalaim vähemalt %@
+Kui vaikne on täna?
+Kui lähedal on tänane päev Alkyone päevale.
+Kui seadme keel puudub
+Ateenas on selliseid vaikseid ja pehmeid päevi umbes 13 talve kohta, 15. detsembrist 15. veebruarini.
+Jäälind
+Keel
+Viimane Alkyone päev
+Las jäälind ütleb sulle, millal Alkyone päevad algavad.
+Litsents: GPLv3
+Nõrk tuul, avatud taevas ja pehme õhk. Hea päev rannikule või jalutuskäiguks.
+Asukoht on selle rakenduse jaoks välja lülitatud. Lülita see rakenduses Seaded sisse või vali koht altpoolt.
+Madalaim
+Peaaegu vaikne
+Vajab ennustust. Kava uuendatakse iga kord, kui rakenduse avad.
+Järgmine äratus
+Ei kontosid, reklaami, analüütikat ega jälgimist. Sinu koht, äratused ja märkmed jäävad sinu seadmetesse.
+Tuntud jälgimiskoodi ei leitud
+Ateenast põhjas langetab rakendus temperatuuri piire laiuskraadi järgi. See on meie enda hinnang.
+Teavitused on välja lülitatud, seega äratused ei saa heliseda.
+Alguses väljas. Sisselülitatuna küsib seade otse teenuselt MET Norway ja saadab koha umbes kilomeetri täpsusega. MET Norway näeb ka sinu IP-aadressi nagu iga veebisait.
+Ava Seaded
+Koht
+Õhurõhk
+Privaatsus
+Privaatsusmanifesti järgi jälgimist ega andmete kogumist ei ole
+Vaiksed tunnid
+Loetakse üks kord, ümardatakse umbes kilomeetrini ja hoitakse selles seadmes.
+Eemalda lukustuskuvalt
+Nagu seadmes
+Nagu rakenduses
+Salvesta
+Sea äratused oma iPhone seadmes.
+Seaded
+Hääletu
+Taevas
+Heli
+Allikad
+Lood
+Süsteemi heli
+Ütleb sinu koha järgmiste Alkyone päevade kuupäevad.
+Temperatuur
+See hooaeg kestab praegu.
+Alkyone päevad lähenevad
+Alkyone päevad on käes
+Rakendus kasutab internetti ainult siis, kui lülitad ennustuse sisse. Siis küsib see otse teenuselt MET Norway.
+Ennustus ei jõudnud kohale.
+Legend kuulub Kreeka meredele. Vaikseid talvepäevi on ka teistel Vahemere randadel, kuid mitte kindlatel kuupäevadel.
+Piirid pärinevad 2025. aasta uuringust, mis hõlmas 54 talve Ateenas.
+Aeg
+Täna
+Tänased olud
+Pärimus loeb seitse päeva enne pööripäeva ja seitse pärast seda.
+Proovi uuesti
+Muutlik
+Kuni
+Kasuta minu asukohta
+Soojus
+Lained
+Ilmaennustus
+Mis on Alkyone päev
+Millal
+Millal on Alkyone päevad?
+Tuul
+Tuul kuni 2 palli
+Talvine pööripäev
+Muudatusi ei saanud salvestada.
+Sinu asukohta ei leitud. Vali koht altpoolt.
+---
+Alkyone ja Keyx
+Alkyone, tuulte valvuri Aiolose tütar, armastas Keyxi, Trachise kuningat. Mees purjetas oraaklilt nõu küsima ja torm uputas tema laeva.
+Unenägu näitas naisele mehe surma. Ta jooksis randa, leidis ta lainetest ja heitis end tema poole. Jumalad halastasid ja muutsid mõlemad jäälindudeks.
+Neliteist vaikset päeva
+Luuletaja Simonides ja hiljem Aristoteles kirjutasid, et meri vaibub seitsmeks päevaks enne talvist pööripäeva ja seitsmeks pärast seda, kui jäälind pesitseb.
+Ovidius ütles põhjuse: Aiolos hoiab tuuli tagasi, et tütre pesa saaks ohutult ujuda. Tänini tähendavad „Alkyone päevad” rahuaega.
+Mida ütleb ilm
+Talvel jääb Kreeka kohale mõnikord kõrgrõhkkond. Tuul vaibub, taevas selgineb ja pärastlõunad muutuvad pehmeks, sageli üheks kuni kolmeks päevaks.
+Aastatel 1970–2024 oli Ateenas umbes 13 sellist päeva talve kohta. Mõni talv tõi neid palju vähem ja kõige rohkem oli neid jaanuaris. Kindlat kuupäeva neil ei ole.
+Jäälind
+Jäälind, Alcedo atthis, on umbes 17 sentimeetrit pikk. Ta valvab madalal oksal ja sukeldub siis väikeste kalade järele.
+Tegelikult pesitseb ta kevadel jõekalda urus, mitte talvisel merel. Külmadel kuudel liiguvad paljud jõesuudmetesse ja varjulistele rannikutele.
+Alkyone taevas
+Alkyone on ka Sõela, Sõnni tähtkuju täheparve heledaim täht. See on saanud nime teise Alkyone, Atlase tütre järgi.
+Alkyone päevadel on Sõel kõrgel Euroopa õhtutaevas. Seda näeb teleskoobita, isegi paljudest linnadest.
+Kuhu minna
+Vali lõunasse avanev laht, sadam või vana teater, mis on põhjatuule eest kaitstud. Kreekas sobivad Atika, Argolis, Lõuna-Kreeta ja Rhodos.
+Jäälinde otsi varahommikul vaiksetest jõesuudmetest, laguunidest ja kanalitest. Hoia eemale, püsi liikumatult ja ära kunagi lähene pesale.
+Head harjumused
+Vaata enne reisi ametlikku ennustust. Vaikne hommik võib pärastlõunaks tuuliseks muutuda ja meri jääb külmaks ka siis, kui Päike soojendab.
+Võta kaasa soe riideese ja vett ning tule tagasi enne varajast loojangut. Ära uju ega purjeta üksi ja jäta rand selliseks, nagu sa selle leidsid.
+Alcyone loeb su asukohta üks kord, et valida lähim koht. See ümardatakse umbes kilomeetrini ja jääb sellesse seadmesse, kui sa ennustust sisse ei lülita.

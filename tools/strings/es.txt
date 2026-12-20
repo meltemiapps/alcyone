@@ -1,0 +1,131 @@
+%lld Beaufort
+Añadir una alarma
+Alarma
+Alarmas
+Las alarmas llegan como notificaciones. El modo silencio y los modos de concentración pueden silenciarlas.
+Alcyone no recopila nada.
+Días del alción
+Alcyone es software libre. Puedes usarlo, estudiarlo, compartirlo y modificarlo según la GNU General Public License, versión 3 o posterior.
+Alcíone sigue esperando. Aléjate de las costas expuestas y del mar abierto.
+Un día del alción
+Una alarma dentro de las horas de silencio espera a que terminen.
+Al menos un 60 % de cielo despejado
+Junto al mar, el viento cuenta más en la puntuación.
+Día de calma en el pronóstico
+Índice de calma
+Cancelar
+Comprobar esta app ahora
+Consultar las condiciones de hoy
+Elegir un lugar
+Cerrar
+Casi, pero aún falta algo. Elige un sitio resguardado y soleado.
+Condiciones
+País o lugar
+Cuenta los días que faltan para los días del alción y los que transcurren.
+Datos de MET Norway, CC BY 4.0
+Día %lld de %lld
+Días antes: %lld
+Días que faltan: %lld
+Eliminar alarma
+Introducir a mano
+Introduce las condiciones de hoy en tu iPhone.
+Introduce lo que ves fuera o activa el pronóstico. La puntuación se calcula en este dispositivo.
+Cada día del alción
+Primer día del alción
+Seguir en la pantalla de bloqueo
+Desde
+Licencia GPLv3 incluida
+Respuesta háptica
+Aquí las fechas siguen la leyenda y el Sol, no el clima local.
+Máxima
+Máxima de al menos %@, mínima de al menos %@
+¿Qué calma hay hoy?
+Cuánto se parece hoy a un día del alción.
+Si falta el idioma del dispositivo
+En Atenas, días tranquilos y suaves como estos llegan unas 13 veces cada invierno, entre el 15 de diciembre y el 15 de febrero.
+Martín pescador
+Idioma
+Último día del alción
+Deja que el martín pescador te diga cuándo empiezan los días del alción.
+Licencia: GPLv3
+Viento flojo, cielo despejado y aire suave. Un buen día para la costa o un paseo.
+La localización está desactivada para esta app. Puedes activarla en la app Ajustes o elegir un lugar abajo.
+Mínima
+Casi en calma
+Necesita el pronóstico. El plan se renueva cada vez que abres la app.
+Próxima alarma
+Sin cuentas, sin anuncios, sin análisis y sin rastreo. Tu lugar, tus alarmas y tus notas se quedan en tus dispositivos.
+No se ha encontrado código de rastreo conocido
+Al norte de Atenas la app baja los límites de temperatura según la latitud. Es una estimación nuestra.
+Las notificaciones están desactivadas, así que las alarmas no pueden sonar.
+Desactivado al principio. Al activarlo, este dispositivo consulta directamente a MET Norway y envía el lugar redondeado a un kilómetro aproximadamente. MET Norway también ve tu dirección IP, como cualquier sitio web.
+Abrir Ajustes
+Lugar
+Presión
+Privacidad
+El manifiesto de privacidad declara que no hay rastreo ni datos recopilados
+Horas de silencio
+Se lee una vez, se redondea a un kilómetro aproximadamente y se guarda en este dispositivo.
+Quitar de la pantalla de bloqueo
+Igual que el dispositivo
+Igual que la app
+Guardar
+Pon alarmas en tu iPhone.
+Ajustes
+Silencio
+Cielo
+Sonido
+Fuentes
+Historias
+Sonido del sistema
+Te dice las fechas de los próximos días del alción en tu lugar.
+Temperatura
+Esa temporada está abierta ahora.
+Se acercan los días del alción
+Han llegado los días del alción
+La app solo usa internet si activas el pronóstico. Entonces consulta directamente a MET Norway.
+El pronóstico no ha llegado.
+La leyenda pertenece a los mares griegos. Los días de calma invernal también visitan otras costas mediterráneas, pero sin fechas fijas.
+Los límites proceden de un estudio de 2025 sobre 54 inviernos en Atenas.
+Hora
+Hoy
+Condiciones de hoy
+La tradición cuenta siete días antes del solsticio y siete después.
+Reintentar
+Inestable
+Hasta
+Usar mi ubicación
+Calidez
+Olas
+Pronóstico del tiempo
+Qué cuenta como día del alción
+Cuándo
+¿Cuándo son los días del alción?
+Viento
+Viento de hasta 2 Beaufort
+Solsticio de invierno
+No se han podido guardar los cambios.
+No se ha encontrado tu ubicación. Elige un lugar abajo.
+---
+Alcíone y Ceix
+Alcíone, hija de Eolo, guardián de los vientos, amaba a Ceix, rey de Traquis. Él se hizo a la mar para consultar un oráculo y una tormenta hundió su barco.
+Un sueño le mostró su muerte. Corrió a la orilla, lo encontró entre las olas y se lanzó hacia él. Los dioses se apiadaron y los convirtieron a ambos en martines pescadores.
+Catorce días de calma
+El poeta Simónides y después Aristóteles escribieron que el mar se calma siete días antes del solsticio de invierno y siete días después, mientras anida el alción.
+Ovidio dio la razón: Eolo retiene sus vientos para que el nido de su hija flote seguro. Aún se habla de los «días del alción» como un tiempo de paz.
+Lo que dice el tiempo
+En invierno, las altas presiones se asientan a veces sobre Grecia. El viento cae, el cielo se despeja y las tardes se suavizan, a menudo durante uno a tres días.
+Entre 1970 y 2024 Atenas tuvo unos 13 días así cada invierno. Algunos inviernos trajeron muchos menos y enero tuvo la mayoría. No siguen una fecha fija.
+El martín pescador
+El martín pescador común, Alcedo atthis, mide unos 17 centímetros. Vigila desde una rama baja y se zambulle en busca de peces pequeños.
+En realidad anida en primavera, en un túnel en la orilla de un río, no sobre el mar invernal. En los meses fríos muchos se trasladan a estuarios y costas resguardadas.
+Alcíone en el cielo
+Alcíone es también la estrella más brillante de las Pléyades, un cúmulo de Tauro. Toma su nombre de otra Alcíone, hija de Atlas.
+Durante los días del alción, las Pléyades están altas en el cielo vespertino de Europa. Se ven sin telescopio, incluso desde muchas ciudades.
+Adónde ir
+Elige una bahía orientada al sur, un puerto o un teatro antiguo resguardado del viento del norte. En Grecia, piensa en el Ática, la Argólida, el sur de Creta y Rodas.
+Para ver martines pescadores, prueba temprano por la mañana en estuarios tranquilos, lagunas y canales. Mantén la distancia, quédate quieto y nunca te acerques a un nido.
+Buenas costumbres
+Consulta el pronóstico oficial antes de viajar. Una mañana tranquila puede volverse ventosa por la tarde, y el mar sigue frío aunque caliente el Sol.
+Lleva ropa de abrigo y agua, y vuelve antes de la temprana puesta de sol. No nades ni navegues a solas y deja la orilla como la encontraste.
+Alcyone lee tu posición una vez para elegir el lugar más cercano. Se redondea a un kilómetro aproximadamente y se queda en este dispositivo, salvo que actives el pronóstico.

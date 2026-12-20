@@ -1,0 +1,131 @@
+%lld balai pagal Bofortą
+Pridėti žadintuvą
+Žadintuvas
+Žadintuvai
+Žadintuvai ateina kaip pranešimai. Tylusis režimas ir Susikaupimas gali juos nutildyti.
+Alcyone nieko nerenka.
+Alkionės dienos
+Alcyone yra laisvoji programa. Ją galite naudoti, tirti, platinti ir keisti pagal GNU General Public License 3 arba naujesnę versiją.
+Alkionė vis dar laukia. Venkite atvirų krantų ir atviros jūros.
+Alkionės diena
+Žadintuvas tyliosiomis valandomis laukia, kol jos baigsis.
+Bent 60 % giedro dangaus
+Prie jūros vėjas vertinime svarbesnis.
+Rami diena prognozėje
+Ramybės balas
+Atšaukti
+Patikrinti šią programą dabar
+Pažiūrėti šiandienos sąlygas
+Pasirinkite vietą
+Uždaryti
+Beveik, bet kažko dar trūksta. Pasirinkite užuovėjoje esančią saulėtą vietą.
+Sąlygos
+Šalis arba vieta
+Skaičiuoja dienas iki Alkionės dienų ir jų metu.
+Duomenys: MET Norway, CC BY 4.0
+%lld diena iš %lld
+Prieš kiek dienų: %lld
+Liko dienų: %lld
+Ištrinti žadintuvą
+Įvesti ranka
+Įveskite šiandienos sąlygas savo iPhone.
+Įveskite, ką matote lauke, arba įjunkite prognozę. Balas skaičiuojamas šiame įrenginyje.
+Kiekviena Alkionės diena
+Pirmoji Alkionės diena
+Sekti užrakintame ekrane
+Nuo
+GPLv3 licencija pridėta
+Haptika
+Čia datos seka legendą ir Saulę, o ne vietos klimatą.
+Aukščiausia
+Aukščiausia bent %@, žemiausia bent %@
+Ar šiandien ramu?
+Kiek ši diena artima Alkionės dienai.
+Jei nėra įrenginio kalbos
+Atėnuose tokių ramių, švelnių dienų būna apie 13 per žiemą, tarp gruodžio 15 ir vasario 15 d.
+Tulžys
+Kalba
+Paskutinė Alkionės diena
+Tegul tulžys praneša, kada prasideda Alkionės dienos.
+Licencija: GPLv3
+Silpnas vėjas, giedras dangus ir švelnus oras. Gera diena pakrantei ar pasivaikščiojimui.
+Šiai programai vieta išjungta. Įjunkite ją programoje „Nustatymai“ arba pasirinkite vietą žemiau.
+Žemiausia
+Beveik ramu
+Reikia prognozės. Planas atnaujinamas kaskart atidarius programą.
+Kitas žadintuvas
+Jokių paskyrų, reklamos, analizės ir sekimo. Vieta, žadintuvai ir užrašai lieka jūsų įrenginiuose.
+Žinomo sekimo kodo nerasta
+Į šiaurę nuo Atėnų programa mažina temperatūros ribas pagal platumą. Tai mūsų pačių vertinimas.
+Pranešimai išjungti, todėl žadintuvai negali skambėti.
+Iš pradžių išjungta. Įjungus įrenginys tiesiogiai kreipiasi į MET Norway ir siunčia vietą, suapvalintą maždaug iki kilometro. MET Norway mato ir jūsų IP adresą, kaip ir bet kuri svetainė.
+Atidaryti Nustatymus
+Vieta
+Slėgis
+Privatumas
+Privatumo manifeste nurodyta: nėra sekimo ir nėra renkamų duomenų
+Tyliosios valandos
+Nuskaitoma vieną kartą, suapvalinama maždaug iki kilometro ir laikoma šiame įrenginyje.
+Pašalinti iš užrakinto ekrano
+Kaip įrenginyje
+Kaip programoje
+Išsaugoti
+Nustatykite žadintuvus savo iPhone.
+Nustatymai
+Be garso
+Dangus
+Garsas
+Šaltiniai
+Pasakojimai
+Sistemos garsas
+Pasako artimiausių Alkionės dienų datas jūsų vietoje.
+Temperatūra
+Šis laikotarpis dabar tęsiasi.
+Artėja Alkionės dienos
+Atėjo Alkionės dienos
+Programa naudoja internetą tik įjungus prognozę. Tada ji tiesiogiai kreipiasi į MET Norway.
+Prognozė neatėjo.
+Legenda priklauso Graikijos jūroms. Ramių žiemos dienų būna ir kitose Viduržemio jūros pakrantėse, bet ne pastoviomis datomis.
+Ribos paimtos iš 2025 m. tyrimo apie 54 žiemas Atėnuose.
+Laikas
+Šiandien
+Šiandienos sąlygos
+Tradicija skaičiuoja septynias dienas prieš saulėgrįžą ir septynias po jos.
+Bandyti dar kartą
+Permainingai
+Iki
+Naudoti mano vietą
+Šiluma
+Bangos
+Orų prognozė
+Kas laikoma Alkionės diena
+Kada
+Kada yra Alkionės dienos?
+Vėjas
+Vėjas iki 2 balų pagal Bofortą
+Žiemos saulėgrįža
+Pakeitimų išsaugoti nepavyko.
+Jūsų vieta nerasta. Pasirinkite vietą žemiau.
+---
+Alkionė ir Keikas
+Alkionė, vėjų sargo Eolo duktė, mylėjo Keiką, Trachinės karalių. Jis išplaukė pasitarti su orakulu, o audra nuskandino jo laivą.
+Sapnas parodė jai jo mirtį. Ji nubėgo į krantą, pamatė jį bangose ir puolė prie jo. Dievai pasigailėjo ir abu pavertė tulžiais.
+Keturiolika ramių dienų
+Poetas Simonidas, o vėliau ir Aristotelis rašė, kad jūra nurimsta septynias dienas prieš žiemos saulėgrįžą ir septynias po jos, kol tulžys peri.
+Ovidijus nurodė priežastį: Eolas sulaiko vėjus, kad dukters lizdas galėtų saugiai plūduriuoti. Ir šiandien „Alkionės dienos“ reiškia taikos metą.
+Ką sako orai
+Žiemą virš Graikijos kartais įsitvirtina aukštas slėgis. Vėjas nurimsta, dangus giedrėja, o popietės tampa švelnios, dažnai vienai–trims dienoms.
+1970–2024 m. Atėnuose būdavo apie 13 tokių dienų per žiemą. Kai kurios žiemos jų atnešė gerokai mažiau, o daugiausia jų buvo sausį. Pastovios datos jos neturi.
+Tulžys
+Paprastasis tulžys, Alcedo atthis, yra apie 17 centimetrų ilgio. Jis tyko ant žemos šakos, o paskui neria mažų žuvelių.
+Iš tikrųjų jis peri pavasarį, urve upės krante, o ne žiemos jūroje. Šaltaisiais mėnesiais daug paukščių persikelia prie upių žiočių ir į užuovėjos pakrantes.
+Alkionė danguje
+Alkionė yra ir šviesiausia Plejadžių, Tauro spiečiaus, žvaigždė. Ji pavadinta kitos Alkionės, Atlanto dukters, vardu.
+Alkionės dienomis Plejadės stovi aukštai Europos vakaro danguje. Jas matyti be teleskopo net iš daugelio miestų.
+Kur keliauti
+Pasirinkite į pietus atsivėrusią įlanką, uostą arba seną teatrą, apsaugotą nuo šiaurės vėjo. Graikijoje tiks Atika, Argolidė, pietų Kreta ir Rodas.
+Tulžių ieškokite anksti ryte prie ramių upių žiočių, lagūnų ir kanalų. Laikykitės atokiau, nejudėkite ir niekada nesiartinkite prie lizdo.
+Geri įpročiai
+Prieš kelionę pažiūrėkite oficialią prognozę. Ramus rytas popiet gali tapti vėjuotas, o jūra lieka šalta net tada, kai Saulė šildo.
+Pasiimkite šiltą drabužį ir vandens ir grįžkite prieš ankstyvą saulėlydį. Neplaukiokite ir neburiuokite vieni, o krantą palikite tokį, kokį radote.
+Alcyone vieną kartą nuskaito jūsų vietą, kad parinktų artimiausią. Ji suapvalinama maždaug iki kilometro ir lieka šiame įrenginyje, nebent įjungsite prognozę.

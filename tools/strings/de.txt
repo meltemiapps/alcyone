@@ -1,0 +1,131 @@
+%lld Beaufort
+Wecker hinzufügen
+Wecker
+Wecker
+Wecker kommen als Mitteilungen. Der Stummmodus und Fokus können sie stummschalten.
+Alcyone sammelt nichts.
+Halkyonische Tage
+Alcyone ist freie Software. Sie dürfen sie unter der GNU General Public License, Version 3 oder neuer, nutzen, untersuchen, teilen und ändern.
+Alkyone wartet noch. Meiden Sie ungeschützte Küsten und offenes Wasser.
+Ein halkyonischer Tag
+Ein Wecker in der Ruhezeit wartet, bis sie endet.
+Mindestens 60 % freier Himmel
+Am Meer zählt der Wind in der Wertung mehr.
+Ruhiger Tag in der Vorhersage
+Ruhewert
+Abbrechen
+Diese App jetzt prüfen
+Heutige Bedingungen prüfen
+Ort wählen
+Schließen
+Fast, aber etwas fehlt noch. Wählen Sie einen geschützten, sonnigen Platz.
+Bedingungen
+Land oder Ort
+Zählt die Tage bis zu den halkyonischen Tagen und durch sie hindurch.
+Daten von MET Norway, CC BY 4.0
+Tag %lld von %lld
+Tage vorher: %lld
+Noch Tage: %lld
+Wecker löschen
+Von Hand eingeben
+Geben Sie die heutigen Bedingungen auf Ihrem iPhone ein.
+Geben Sie ein, was Sie draußen sehen, oder schalten Sie die Vorhersage ein. Der Wert wird auf diesem Gerät berechnet.
+Jeder halkyonische Tag
+Erster halkyonischer Tag
+Im Sperrbildschirm verfolgen
+Von
+GPLv3-Lizenz enthalten
+Haptik
+Hier folgen die Daten der Sage und der Sonne, nicht dem örtlichen Klima.
+Höchstwert
+Höchstwert mindestens %@, Tiefstwert mindestens %@
+Wie ruhig ist es heute?
+Wie nah der heutige Tag einem halkyonischen Tag kommt.
+Wenn die Gerätesprache fehlt
+In Athen gibt es solche ruhigen, milden Tage etwa 13 Mal im Winter, zwischen dem 15. Dezember und dem 15. Februar.
+Eisvogel
+Sprache
+Letzter halkyonischer Tag
+Lassen Sie sich vom Eisvogel sagen, wann die halkyonischen Tage beginnen.
+Lizenz: GPLv3
+Leichter Wind, freier Himmel und milde Luft. Ein guter Tag für die Küste oder einen Spaziergang.
+Der Standort ist für diese App ausgeschaltet. Sie können ihn in der App „Einstellungen“ einschalten oder unten einen Ort wählen.
+Tiefstwert
+Fast ruhig
+Braucht die Vorhersage. Der Plan wird bei jedem Öffnen der App erneuert.
+Nächster Wecker
+Keine Konten, keine Werbung, keine Analyse und kein Tracking. Ihr Ort, Ihre Wecker und Notizen bleiben auf Ihren Geräten.
+Kein bekannter Tracking-Code gefunden
+Nördlich von Athen senkt die App die Temperaturgrenzen mit der geografischen Breite. Das ist unsere eigene Schätzung.
+Mitteilungen sind ausgeschaltet, daher können Wecker nicht klingeln.
+Anfangs ausgeschaltet. Wenn eingeschaltet, fragt dieses Gerät direkt bei MET Norway an und sendet den auf etwa einen Kilometer gerundeten Ort. MET Norway sieht auch Ihre IP-Adresse, wie jede Website.
+Einstellungen öffnen
+Ort
+Luftdruck
+Datenschutz
+Datenschutzmanifest erklärt: kein Tracking und keine erfassten Daten
+Ruhezeit
+Wird einmal gelesen, auf etwa einen Kilometer gerundet und auf diesem Gerät behalten.
+Vom Sperrbildschirm entfernen
+Wie das Gerät
+Wie die App
+Sichern
+Stellen Sie Wecker auf Ihrem iPhone.
+Einstellungen
+Stumm
+Himmel
+Ton
+Quellen
+Geschichten
+Systemton
+Nennt die Daten der nächsten halkyonischen Tage an Ihrem Ort.
+Temperatur
+Diese Zeit ist jetzt.
+Die halkyonischen Tage kommen
+Die halkyonischen Tage sind da
+Die App nutzt das Internet nur, wenn Sie die Vorhersage einschalten. Dann fragt sie direkt bei MET Norway an.
+Die Vorhersage ist nicht angekommen.
+Die Sage gehört zu den griechischen Meeren. Ruhige Wintertage gibt es auch an anderen Mittelmeerküsten, aber nicht an festen Tagen.
+Die Grenzwerte stammen aus einer Studie von 2025 über 54 Winter in Athen.
+Uhrzeit
+Heute
+Heutige Bedingungen
+Die Überlieferung zählt sieben Tage vor der Sonnenwende und sieben danach.
+Erneut versuchen
+Unbeständig
+Bis
+Meinen Standort verwenden
+Wärme
+Wellen
+Wettervorhersage
+Was als halkyonischer Tag zählt
+Wann
+Wann sind die halkyonischen Tage?
+Wind
+Wind bis 2 Beaufort
+Wintersonnenwende
+Ihre Änderungen konnten nicht gesichert werden.
+Ihr Standort wurde nicht gefunden. Wählen Sie unten einen Ort.
+---
+Alkyone und Keyx
+Alkyone, Tochter des Aiolos, des Hüters der Winde, liebte Keyx, den König von Trachis. Er segelte los, um ein Orakel zu befragen, und ein Sturm versenkte sein Schiff.
+Ein Traum zeigte ihr seinen Tod. Sie lief zum Ufer, fand ihn in den Wellen und warf sich ihm entgegen. Die Götter hatten Mitleid und machten beide zu Eisvögeln.
+Vierzehn ruhige Tage
+Der Dichter Simonides und später Aristoteles schrieben, dass das Meer sieben Tage vor der Wintersonnenwende und sieben Tage danach ruhig wird, während der Eisvogel brütet.
+Ovid nannte den Grund: Aiolos hält seine Winde zurück, damit das Nest seiner Tochter sicher schwimmt. Noch heute heißen friedliche Zeiten „halkyonische Tage“.
+Was das Wetter sagt
+Im Winter setzt sich manchmal hoher Luftdruck über Griechenland fest. Der Wind lässt nach, der Himmel klart auf und die Nachmittage werden mild, oft für ein bis drei Tage.
+Zwischen 1970 und 2024 hatte Athen etwa 13 solche Tage pro Winter. Manche Winter brachten weit weniger, der Januar hatte die meisten. Ein festes Datum gibt es nicht.
+Der Eisvogel
+Der Eisvogel, Alcedo atthis, ist etwa 17 Zentimeter lang. Er lauert auf einem niedrigen Ast und taucht dann nach kleinen Fischen.
+In Wirklichkeit brütet er im Frühling, in einer Röhre in der Uferböschung, nicht auf dem Wintermeer. In den kalten Monaten ziehen viele Vögel an Flussmündungen und geschützte Küsten.
+Alkyone am Himmel
+Alkyone heißt auch der hellste Stern der Plejaden, eines Sternhaufens im Stier. Er ist nach einer anderen Alkyone benannt, einer Tochter des Atlas.
+Während der halkyonischen Tage stehen die Plejaden abends hoch am Himmel über Europa. Man sieht sie ohne Fernrohr, selbst aus vielen Städten.
+Wohin es geht
+Wählen Sie eine nach Süden offene Bucht, einen Hafen oder ein altes Theater, geschützt vor dem Nordwind. In Griechenland bieten sich Attika, die Argolis, Südkreta und Rhodos an.
+Eisvögel finden Sie früh am Morgen an stillen Flussmündungen, Lagunen und Kanälen. Halten Sie Abstand, bleiben Sie still und nähern Sie sich nie einem Nest.
+Gute Gewohnheiten
+Prüfen Sie vor der Fahrt die amtliche Vorhersage. Ein ruhiger Morgen kann am Nachmittag windig werden, und das Meer bleibt kalt, auch wenn die Sonne wärmt.
+Nehmen Sie warme Kleidung und Wasser mit und kehren Sie vor dem frühen Sonnenuntergang zurück. Schwimmen oder segeln Sie nicht allein und hinterlassen Sie das Ufer, wie Sie es vorgefunden haben.
+Alcyone liest Ihren Standort einmal, um den nächstgelegenen Ort zu wählen. Er wird auf etwa einen Kilometer gerundet und bleibt auf diesem Gerät, außer Sie schalten die Vorhersage ein.

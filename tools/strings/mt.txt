@@ -1,0 +1,131 @@
+%lld fuq l-iskala Beaufort
+Żid allarm
+Allarm
+Allarmi
+L-allarmi jaslu bħala notifiki. Il-modalità siekta u l-Fokus jistgħu jsikktuhom.
+Alcyone ma tiġbor xejn.
+Jiem Alcyone
+Alcyone hija softwer ħieles. Tista' tużaha, tistudjaha, taqsamha u tbiddilha skont il-GNU General Public License, verżjoni 3 jew aktar ġdida.
+Alcyone għadha tistenna. Żomm 'il bogħod minn xtut esposti u mill-baħar miftuħ.
+Jum Alcyone
+Allarm fis-sigħat kwieti jistenna sakemm jispiċċaw.
+Mill-inqas 60% sema miftuħ
+Ħdejn il-baħar, ir-riħ jiżen aktar fil-punteġġ.
+Jum kalm fit-tbassir
+Punteġġ tal-kalma
+Ikkanċella
+Iċċekkja din l-app issa
+Ara l-kundizzjonijiet tal-lum
+Agħżel post
+Agħlaq
+Kważi, imma għad jonqos xi ħaġa. Agħżel post fil-kenn u fix-xemx.
+Kundizzjonijiet
+Pajjiż jew post
+Tgħodd il-jiem sa Jiem Alcyone u matulhom.
+Data minn MET Norway, CC BY 4.0
+Jum %lld minn %lld
+Jiem qabel: %lld
+Jiem li fadal: %lld
+Ħassar l-allarm
+Daħħal bl-idejn
+Daħħal il-kundizzjonijiet tal-lum fuq l-iPhone tiegħek.
+Daħħal dak li tara barra, jew ixgħel it-tbassir. Il-punteġġ jinħadem fuq dan l-apparat.
+Kull jum Alcyone
+L-ewwel jum Alcyone
+Segwi fuq l-iskrin imsakkar
+Minn
+Il-liċenzja GPLv3 hija inkluża
+Ħass
+Hawnhekk id-dati jimxu mal-leġġenda u max-Xemx, mhux mal-klima tal-post.
+L-ogħla
+L-ogħla mill-inqas %@, l-inqas mill-inqas %@
+Kemm hu kalm il-lum?
+Kemm hu qrib il-lum għal jum Alcyone.
+Jekk tonqos il-lingwa tal-apparat
+F'Ateni, jiem kalmi u ħfief bħal dawn jiġu madwar 13-il darba f'xitwa, bejn il-15 ta' Diċembru u l-15 ta' Frar.
+Għasfur ta' San Martin
+Lingwa
+L-aħħar jum Alcyone
+Ħalli l-għasfur ta' San Martin jgħidlek meta jibdew Jiem Alcyone.
+Liċenzja: GPLv3
+Riħ ħafif, sema miftuħ u arja ħelwa. Jum tajjeb għax-xatt jew għal mixja.
+Il-post huwa mitfi għal din l-app. Ixgħelu fis-Settings, jew agħżel post hawn taħt.
+L-inqas
+Kważi kalm
+Jeħtieġ it-tbassir. Il-pjan jiġġedded kull darba li tiftaħ l-app.
+L-allarm li jmiss
+L-ebda kont, l-ebda reklam, l-ebda analitika u l-ebda traċċar. Il-post, l-allarmi u n-noti tiegħek jibqgħu fuq l-apparati tiegħek.
+Ma nstab l-ebda kodiċi ta' traċċar magħruf
+Fit-tramuntana ta' Ateni, l-app tbaxxi l-limiti tat-temperatura skont il-latitudni. Din hija stima tagħna.
+In-notifiki huma mitfija, għalhekk l-allarmi ma jistgħux idoqqu.
+Mitfi fil-bidu. Meta jinxtegħel, dan l-apparat jistaqsi direttament lil MET Norway u jibgħat il-post imqarreb għal madwar kilometru. MET Norway tara wkoll l-indirizz IP tiegħek, bħal kull sit web.
+Iftaħ is-Settings
+Post
+Pressjoni
+Privatezza
+Il-manifest tal-privatezza jiddikjara l-ebda traċċar u l-ebda data miġbura
+Sigħat kwieti
+Jinqara darba, jitqarreb għal madwar kilometru u jinżamm fuq dan l-apparat.
+Neħħi mill-iskrin imsakkar
+Bħall-apparat
+Bħall-app
+Salva
+Issettja l-allarmi fuq l-iPhone tiegħek.
+Settings
+Sieket
+Sema
+Ħoss
+Sorsi
+Stejjer
+Ħoss tas-sistema
+Jgħidlek id-dati tal-Jiem Alcyone li jmiss fil-post tiegħek.
+Temperatura
+Dak l-istaġun għaddej issa.
+Jiem Alcyone qed joqorbu
+Waslu Jiem Alcyone
+L-app tuża l-internet biss jekk tixgħel it-tbassir. Imbagħad tistaqsi direttament lil MET Norway.
+It-tbassir ma wasalx.
+Il-leġġenda hija tal-ibħra Griegi. Jiem kalmi fix-xitwa jiġu wkoll fuq xtut oħra tal-Mediterran, imma mhux f'dati fissi.
+Il-limiti ġejjin minn studju tal-2025 dwar 54 xitwa f'Ateni.
+Ħin
+Illum
+Il-kundizzjonijiet tal-lum
+It-tradizzjoni tgħodd sebat ijiem qabel is-solstizju u sebgħa warajh.
+Erġa' pprova
+Mhux stabbli
+Sa
+Uża l-post tiegħi
+Sħana
+Mewġ
+Tbassir tat-temp
+X'jgħodd bħala jum Alcyone
+Meta
+Meta huma Jiem Alcyone?
+Riħ
+Riħ mhux aktar minn 2 fuq l-iskala Beaufort
+Solstizju tax-xitwa
+Il-bidliet tiegħek ma setgħux jiġu ssejvjati.
+Il-post tiegħek ma nstabx. Agħżel post hawn taħt.
+---
+Alcyone u Ceyx
+Alcyone, bint Aeolus, għassies l-irjieħ, kienet tħobb lil Ceyx, re ta' Trachis. Hu salpa biex jitlob parir lil oraklu, u maltempata għerrqitlu l-bastiment.
+Ħolma wrietha mewtu. Ġriet lejn ix-xatt, ratu fil-mewġ u ntefgħet lejh. L-allat tħassruhom u biddlu lit-tnejn f'għasafar ta' San Martin.
+Erbatax-il jum kalm
+Il-poeta Simonides, u aktar tard Aristotli, kitbu li l-baħar jikkalma sebat ijiem qabel is-solstizju tax-xitwa u sebat ijiem warajh, waqt li l-għasfur ibejjet.
+Ovidju ta r-raġuni: Aeolus iżomm l-irjieħ biex il-bejta ta' bintu tkun tista' żżomm f'wiċċ l-ilma. Sal-lum “Jiem Alcyone” tfisser żmien ta' paċi.
+X'jgħid it-temp
+Fix-xitwa, xi drabi toqgħod pressjoni għolja fuq il-Greċja. Ir-riħ jikkalma, is-sema jinfetaħ u wara nofsinhar isir ħelu, ħafna drabi għal jum sa tlett ijiem.
+Mill-1970 sal-2024 Ateni kellha madwar 13-il jum bħal dawn f'xitwa. Xi xtiewi ġabu ħafna inqas, u Jannar kellu l-aktar. M'għandhomx data fissa.
+L-għasfur ta' San Martin
+L-għasfur ta' San Martin, Alcedo atthis, huwa twil madwar 17-il ċentimetru. Jgħasses minn fergħa baxxa, imbagħad jogħdos għal ħut żgħir.
+Fil-verità jbejjet fir-rebbiegħa, f'mina f'xatt ta' xmara, mhux fuq il-baħar tax-xitwa. Fix-xhur kesħin ħafna minnhom imorru f'bokki tax-xmajjar u xtut fil-kenn.
+Alcyone fis-sema
+Alcyone hija wkoll l-aktar stilla tiddi fil-Plejadi, raggruppament fit-Taurus. Hija msemmija għal Alcyone oħra, bint Atlas.
+F'Jiem Alcyone il-Plejadi jkunu għoljin fis-sema ta' filgħaxija tal-Ewropa. Tarahom mingħajr teleskopju, anki minn ħafna bliet.
+Fejn tmur
+Agħżel bajja tħares lejn in-nofsinhar, port jew teatru antik fil-kenn mir-riħ tat-tramuntana. Fil-Greċja, aħseb fl-Attika, l-Argolida, Kreta t'isfel u Rodi.
+Għall-għasafar ta' San Martin, ipprova kmieni filgħodu bokki kwieti tax-xmajjar, laguni u kanali. Żomm 'il bogħod, toqgħodx tiċċaqlaq u qatt tersaq lejn bejta.
+Drawwiet tajbin
+Iċċekkja t-tbassir uffiċjali qabel titlaq. Filgħodu kalm jista' jsir mirjieħ wara nofsinhar, u l-baħar jibqa' kiesaħ anki meta x-Xemx issaħħan.
+Ħu miegħek ħwejjeġ sħan u ilma, u erġa' lura qabel inżul ix-xemx bikri. Tgħumx u tbaħħarx waħdek, u ħalli x-xatt kif sibtu.
+Alcyone taqra l-post tiegħek darba biex tagħżel l-eqreb post. Jitqarreb għal madwar kilometru u jibqa' fuq dan l-apparat sakemm ma tixgħelx it-tbassir.

@@ -1,0 +1,131 @@
+%lld balles pēc Boforta
+Pievienot modinātāju
+Modinātājs
+Modinātāji
+Modinātāji pienāk kā paziņojumi. Klusuma režīms un Fokuss var tos apklusināt.
+Alcyone neko nevāc.
+Alkiones dienas
+Alcyone ir brīva programmatūra. To drīkst lietot, pētīt, izplatīt un mainīt saskaņā ar GNU General Public License 3. vai jaunāku versiju.
+Alkione vēl gaida. Izvairieties no atklātiem krastiem un atklāta ūdens.
+Alkiones diena
+Modinātājs klusajās stundās gaida, līdz tās beidzas.
+Vismaz 60 % skaidru debesu
+Pie jūras vējš vērtējumā sver vairāk.
+Mierīga diena prognozē
+Miera vērtējums
+Atcelt
+Pārbaudīt šo lietotni tagad
+Skatīt šodienas apstākļus
+Izvēlieties vietu
+Aizvērt
+Gandrīz, bet kaut kā vēl trūkst. Izvēlieties aizvēja pusi un saulainu vietu.
+Apstākļi
+Valsts vai vieta
+Skaita dienas līdz Alkiones dienām un to laikā.
+Dati: MET Norway, CC BY 4.0
+%lld. diena no %lld
+Dienas pirms: %lld
+Atlikušas dienas: %lld
+Dzēst modinātāju
+Ievadīt pašam
+Ievadiet šodienas apstākļus savā iPhone.
+Ievadiet to, ko redzat ārā, vai ieslēdziet prognozi. Vērtējumu aprēķina šajā ierīcē.
+Katra Alkiones diena
+Pirmā Alkiones diena
+Sekot bloķētajā ekrānā
+No
+GPLv3 licence ir iekļauta
+Haptika
+Šeit datumi seko leģendai un Saulei, nevis vietējam klimatam.
+Augstākā
+Augstākā vismaz %@, zemākā vismaz %@
+Cik mierīgs ir šodien?
+Cik tuvu šodiena ir Alkiones dienai.
+Ja trūkst ierīces valodas
+Atēnās šādas mierīgas, maigas dienas ir apmēram 13 reizes ziemā, no 15. decembra līdz 15. februārim.
+Zivju dzenītis
+Valoda
+Pēdējā Alkiones diena
+Lai zivju dzenītis pasaka, kad sākas Alkiones dienas.
+Licence: GPLv3
+Vājš vējš, skaidras debesis un maigs gaiss. Laba diena piekrastei vai pastaigai.
+Atrašanās vieta šai lietotnei ir izslēgta. Ieslēdziet to lietotnē Iestatījumi vai izvēlieties vietu zemāk.
+Zemākā
+Gandrīz mierīgs
+Vajadzīga prognoze. Plāns atjaunojas katru reizi, kad atverat lietotni.
+Nākamais modinātājs
+Bez kontiem, reklāmām, analītikas un izsekošanas. Vieta, modinātāji un piezīmes paliek jūsu ierīcēs.
+Zināms izsekošanas kods nav atrasts
+Uz ziemeļiem no Atēnām lietotne samazina temperatūras robežas atbilstoši platuma grādiem. Tas ir mūsu pašu vērtējums.
+Paziņojumi ir izslēgti, tāpēc modinātāji nevar zvanīt.
+Sākumā izslēgta. Kad tā ir ieslēgta, ierīce tieši vaicā MET Norway un nosūta vietu, noapaļotu aptuveni līdz kilometram. MET Norway redz arī jūsu IP adresi, tāpat kā jebkura vietne.
+Atvērt Iestatījumus
+Vieta
+Spiediens
+Privātums
+Privātuma manifestā norādīts: nav izsekošanas un nav vāktu datu
+Klusās stundas
+Nolasa vienu reizi, noapaļo aptuveni līdz kilometram un glabā šajā ierīcē.
+Noņemt no bloķētā ekrāna
+Kā ierīcē
+Kā lietotnē
+Saglabāt
+Iestatiet modinātājus savā iPhone.
+Iestatījumi
+Bez skaņas
+Debesis
+Skaņa
+Avoti
+Stāsti
+Sistēmas skaņa
+Pasaka nākamo Alkiones dienu datumus jūsu vietā.
+Temperatūra
+Šis laiks pašlaik rit.
+Tuvojas Alkiones dienas
+Klāt ir Alkiones dienas
+Lietotne izmanto internetu tikai tad, ja ieslēdzat prognozi. Tad tā tieši vaicā MET Norway.
+Prognoze nepienāca.
+Leģenda pieder Grieķijas jūrām. Mierīgas ziemas dienas ir arī citos Vidusjūras krastos, bet ne noteiktos datumos.
+Robežas ņemtas no 2025. gada pētījuma par 54 ziemām Atēnās.
+Laiks
+Šodien
+Šodienas apstākļi
+Tradīcija skaita septiņas dienas pirms saulgriežiem un septiņas pēc tiem.
+Mēģināt vēlreiz
+Mainīgs
+Līdz
+Izmantot manu atrašanās vietu
+Siltums
+Viļņi
+Laika prognoze
+Kas ir Alkiones diena
+Kad
+Kad ir Alkiones dienas?
+Vējš
+Vējš līdz 2 ballēm pēc Boforta
+Ziemas saulgrieži
+Izmaiņas neizdevās saglabāt.
+Jūsu atrašanās vieta netika atrasta. Izvēlieties vietu zemāk.
+---
+Alkione un Keīks
+Alkione, vēju sarga Aiola meita, mīlēja Keīku, Trahīnas valdnieku. Viņš izbrauca jūrā lūgt padomu orākulam, un vētra nogremdēja viņa kuģi.
+Sapnis parādīja viņai viņa nāvi. Viņa skrēja uz krastu, ieraudzīja viņu viļņos un metās viņam pretī. Dievi apžēlojās un abus pārvērta par zivju dzenīšiem.
+Četrpadsmit mierīgas dienas
+Dzejnieks Simonīds un vēlāk Aristotelis rakstīja, ka jūra norimst septiņas dienas pirms ziemas saulgriežiem un septiņas dienas pēc tiem, kamēr zivju dzenītis ligzdo.
+Ovidijs nosauca iemeslu: Aiols attur vējus, lai meitas ligzda varētu droši peldēt. Vēl šodien “Alkiones dienas” nozīmē miera laiku.
+Ko saka laikapstākļi
+Ziemā virs Grieķijas dažkārt nostājas augsts spiediens. Vējš pierimst, debesis noskaidrojas un pēcpusdienas kļūst maigas, bieži uz vienu līdz trim dienām.
+No 1970. līdz 2024. gadam Atēnās bija apmēram 13 šādu dienu ziemā. Dažas ziemas to atnesa daudz mazāk, un visvairāk to bija janvārī. Noteikta datuma tām nav.
+Zivju dzenītis
+Zivju dzenītis, Alcedo atthis, ir apmēram 17 centimetrus garš. Tas vēro no zema zara un tad nirst pēc mazām zivīm.
+Patiesībā tas ligzdo pavasarī, alā upes krastā, nevis ziemas jūrā. Aukstajos mēnešos daudzi putni pārceļas uz upju grīvām un aizsargātiem krastiem.
+Alkione debesīs
+Alkione ir arī spožākā zvaigzne Plejādēs, kopā Vērša zvaigznājā. Tā nosaukta citas Alkiones, Atlanta meitas, vārdā.
+Alkiones dienās Plejādes stāv augstu Eiropas vakara debesīs. Tās redzamas bez teleskopa pat no daudzām pilsētām.
+Kurp doties
+Izvēlieties uz dienvidiem vērstu līci, ostu vai senu teātri, kas pasargāts no ziemeļu vēja. Grieķijā padomājiet par Atiku, Argolīdu, Krētas dienvidiem un Rodu.
+Zivju dzenīšus meklējiet agri no rīta pie klusām upju grīvām, lagūnām un kanāliem. Turieties atstatus, nekustieties un nekad netuvojieties ligzdai.
+Labi ieradumi
+Pirms ceļa apskatiet oficiālo prognozi. Mierīgs rīts pēcpusdienā var kļūt vējains, un jūra paliek auksta arī tad, kad Saule silda.
+Ņemiet līdzi siltu apģērbu un ūdeni un atgriezieties pirms agrā saulrieta. Nepeldieties un neburājiet vieni un atstājiet krastu tādu, kādu to atradāt.
+Alcyone vienreiz nolasa jūsu atrašanās vietu, lai izvēlētos tuvāko vietu. To noapaļo aptuveni līdz kilometram, un tā paliek šajā ierīcē, ja vien neieslēdzat prognozi.

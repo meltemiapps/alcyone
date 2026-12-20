@@ -1,0 +1,28 @@
+SCREEN RECORDING
+To be attached before submission: recorded on a physical iPhone with this build, starting from launch.
+
+1. PURPOSE AND AUDIENCE
+Alcyone is a free, open-source (GNU GPLv3) app about the halcyon days, the calm days around the winter solstice in Greek legend. It is for people who like Greek mythology, birds and winter walks by the sea. It shows the dates for a chosen place, scores how calm today is, sets reminders, and tells the legend, its history and the facts about the kingfisher.
+
+2. HOW TO TEST
+No account or sign-in is needed.
+1. Today: the app opens on Athens, so location access is not needed. Tap the place to choose another. "Use my location" asks for location access (When In Use) and reads it once.
+2. "Follow on Lock Screen", at the end of Today, starts a Live Activity.
+3. Conditions: tap "Enter by hand", then Save, to see the calm score. "Weather forecast" is off by default; turn it on to load the forecast.
+4. Alarms: tap "Add an alarm", then Save. The app asks for notification permission the first time. To see one quickly between 14 and 28 December, choose "Every Alcyone day" and a time a minute or two ahead in the chosen place.
+5. Stories: open any story.
+6. Settings: language, privacy statement and licence.
+7. Widgets: search for Alcyone in the Home Screen or Lock Screen gallery.
+8. Apple Watch: pages for the days, conditions, next alarm and the legend.
+Alarms are local notifications, so silent mode and Focus can mute them. The Alarms page says so.
+
+3. EXTERNAL SERVICES
+MET Norway (api.met.no), a public weather service, only if the user turns on the forecast. The app sends the chosen place rounded to about a kilometre. There are no other services, no servers of ours and no third-party code. Apple frameworks: SwiftUI, CoreLocation, WidgetKit, ActivityKit, AppIntents, UserNotifications, WatchConnectivity.
+
+4. REGIONAL DIFFERENCES
+None. The app works the same in every region offered. China mainland is excluded.
+
+5. REGULATED INDUSTRY / THIRD-PARTY MATERIAL
+Not applicable. Forecast data is used under its CC BY 4.0 licence, with credit in the app. The stories are our own text.
+
+No accounts, no In-App Purchases, no paid features and no user-generated content shared with other users.

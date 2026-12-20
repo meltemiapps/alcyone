@@ -1,0 +1,131 @@
+%lld w skali Beauforta
+Dodaj alarm
+Alarm
+Alarmy
+Alarmy przychodzą jako powiadomienia. Tryb wyciszenia i Skupienie mogą je wyciszyć.
+Alcyone niczego nie zbiera.
+Dni halcjońskie
+Alcyone to wolne oprogramowanie. Możesz go używać, badać je, udostępniać i zmieniać na warunkach GNU General Public License w wersji 3 lub nowszej.
+Alkione wciąż czeka. Trzymaj się z dala od odsłoniętych brzegów i otwartej wody.
+Dzień halcjoński
+Alarm w godzinach ciszy czeka na ich koniec.
+Co najmniej 60% czystego nieba
+Nad morzem wiatr liczy się w ocenie bardziej.
+Spokojny dzień w prognozie
+Ocena spokoju
+Anuluj
+Sprawdź teraz tę aplikację
+Sprawdź dzisiejsze warunki
+Wybierz miejsce
+Zamknij
+Prawie, ale czegoś jeszcze brakuje. Wybierz osłonięte, słoneczne miejsce.
+Warunki
+Kraj lub miejsce
+Odlicza dni do dni halcjońskich i w ich trakcie.
+Dane z MET Norway, CC BY 4.0
+Dzień %lld z %lld
+Dni wcześniej: %lld
+Pozostało dni: %lld
+Usuń alarm
+Wpisz ręcznie
+Wpisz dzisiejsze warunki na iPhone.
+Wpisz, co widzisz na dworze, albo włącz prognozę. Ocena jest obliczana na tym urządzeniu.
+Każdy dzień halcjoński
+Pierwszy dzień halcjoński
+Śledź na ekranie blokady
+Od
+Licencja GPLv3 w zestawie
+Haptyka
+Tutaj daty wynikają z legendy i Słońca, a nie z miejscowego klimatu.
+Najwyższa
+Najwyższa co najmniej %@, najniższa co najmniej %@
+Jak spokojnie jest dzisiaj?
+Jak blisko dzisiejszemu dniowi do dnia halcjońskiego.
+Gdy brakuje języka urządzenia
+W Atenach takie spokojne, łagodne dni zdarzają się około 13 razy w ciągu zimy, między 15 grudnia a 15 lutego.
+Zimorodek
+Język
+Ostatni dzień halcjoński
+Niech zimorodek powie ci, kiedy zaczynają się dni halcjońskie.
+Licencja: GPLv3
+Słaby wiatr, czyste niebo i łagodne powietrze. Dobry dzień na wybrzeże lub spacer.
+Lokalizacja jest wyłączona dla tej aplikacji. Włącz ją w aplikacji Ustawienia albo wybierz miejsce poniżej.
+Najniższa
+Prawie spokojnie
+Wymaga prognozy. Plan odnawia się przy każdym otwarciu aplikacji.
+Następny alarm
+Bez kont, bez reklam, bez analityki i bez śledzenia. Miejsce, alarmy i notatki zostają na twoich urządzeniach.
+Nie znaleziono znanego kodu śledzącego
+Na północ od Aten aplikacja obniża progi temperatury wraz z szerokością geograficzną. To nasz własny szacunek.
+Powiadomienia są wyłączone, więc alarmy nie mogą dzwonić.
+Na początku wyłączone. Po włączeniu urządzenie pyta bezpośrednio MET Norway, wysyłając miejsce zaokrąglone do około kilometra. MET Norway widzi też twój adres IP, jak każda strona internetowa.
+Otwórz Ustawienia
+Miejsce
+Ciśnienie
+Prywatność
+Manifest prywatności deklaruje brak śledzenia i brak zbieranych danych
+Godziny ciszy
+Odczytywana raz, zaokrąglana do około kilometra i przechowywana na tym urządzeniu.
+Usuń z ekranu blokady
+Jak w urządzeniu
+Jak w aplikacji
+Zapisz
+Ustaw alarmy na iPhone.
+Ustawienia
+Cisza
+Niebo
+Dźwięk
+Źródła
+Opowieści
+Dźwięk systemowy
+Podaje daty najbliższych dni halcjońskich w twoim miejscu.
+Temperatura
+Ten okres właśnie trwa.
+Nadchodzą dni halcjońskie
+Trwają dni halcjońskie
+Aplikacja korzysta z internetu tylko wtedy, gdy włączysz prognozę. Pyta wtedy bezpośrednio MET Norway.
+Prognoza nie dotarła.
+Legenda należy do mórz greckich. Spokojne zimowe dni bywają też na innych wybrzeżach Morza Śródziemnego, ale nie w stałych terminach.
+Progi pochodzą z badania z 2025 roku obejmującego 54 zimy w Atenach.
+Godzina
+Dzisiaj
+Dzisiejsze warunki
+Tradycja liczy siedem dni przed przesileniem i siedem po nim.
+Spróbuj ponownie
+Niespokojnie
+Do
+Użyj mojej lokalizacji
+Ciepło
+Fale
+Prognoza pogody
+Co liczy się jako dzień halcjoński
+Kiedy
+Kiedy są dni halcjońskie?
+Wiatr
+Wiatr do 2 w skali Beauforta
+Przesilenie zimowe
+Nie udało się zapisać zmian.
+Nie znaleziono twojej lokalizacji. Wybierz miejsce poniżej.
+---
+Alkione i Keyks
+Alkione, córka Eola, strażnika wiatrów, kochała Keyksa, króla Trachis. Popłynął zapytać wyrocznię o radę, a burza zatopiła jego statek.
+Sen pokazał jej jego śmierć. Pobiegła na brzeg, zobaczyła go w falach i rzuciła się ku niemu. Bogowie ulitowali się i zamienili oboje w zimorodki.
+Czternaście spokojnych dni
+Poeta Symonides, a później Arystoteles pisali, że morze uspokaja się na siedem dni przed przesileniem zimowym i siedem po nim, gdy zimorodek się gnieździ.
+Owidiusz podał powód: Eol wstrzymuje wiatry, aby gniazdo córki mogło bezpiecznie unosić się na wodzie. Do dziś „dni halcjońskie” oznaczają czas pokoju.
+Co mówi pogoda
+Zimą nad Grecją czasem rozsiada się wyż. Wiatr cichnie, niebo się przejaśnia, a popołudnia stają się łagodne, często na jeden do trzech dni.
+W latach 1970–2024 Ateny miały około 13 takich dni w ciągu zimy. Niektóre zimy przyniosły ich znacznie mniej, a najwięcej miał styczeń. Nie mają stałej daty.
+Zimorodek
+Zimorodek zwyczajny, Alcedo atthis, ma około 17 centymetrów długości. Wypatruje z niskiej gałęzi, a potem nurkuje po małe ryby.
+Naprawdę gniazduje wiosną, w norze w brzegu rzeki, a nie na zimowym morzu. W chłodnych miesiącach wiele ptaków przenosi się do ujść rzek i na osłonięte wybrzeża.
+Alkione na niebie
+Alkione to także najjaśniejsza gwiazda Plejad, gromady w Byku. Nosi imię innej Alkione, córki Atlasa.
+W dni halcjońskie Plejady stoją wysoko na wieczornym niebie Europy. Widać je bez teleskopu, nawet z wielu miast.
+Dokąd się wybrać
+Wybierz zatokę od południa, port albo stary teatr osłonięty od północnego wiatru. W Grecji pomyśl o Attyce, Argolidzie, południowej Krecie i Rodos.
+Zimorodków szukaj wcześnie rano przy cichych ujściach rzek, lagunach i kanałach. Zachowaj odległość, stój nieruchomo i nigdy nie zbliżaj się do gniazda.
+Dobre nawyki
+Przed podróżą sprawdź oficjalną prognozę. Spokojny ranek może po południu zmienić się w wietrzny dzień, a morze pozostaje zimne, nawet gdy Słońce grzeje.
+Weź ciepłe ubranie i wodę i wróć przed wczesnym zachodem słońca. Nie pływaj i nie żegluj w pojedynkę, a brzeg zostaw takim, jakim go zastałeś.
+Alcyone odczytuje twoje położenie raz, aby wybrać najbliższe miejsce. Jest ono zaokrąglane do około kilometra i zostaje na tym urządzeniu, chyba że włączysz prognozę.

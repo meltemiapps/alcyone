@@ -1,0 +1,131 @@
+%lld Beaufort
+Lägg till ett larm
+Larm
+Larm
+Larm kommer som notiser. Ljudlöst läge och Fokus kan tysta dem.
+Alcyone samlar inte in något.
+Halkyoniska dagar
+Alcyone är fri programvara. Du får använda, studera, dela och ändra den enligt GNU General Public License, version 3 eller senare.
+Alkyone väntar ännu. Håll dig borta från utsatta stränder och öppet vatten.
+En halkyonisk dag
+Ett larm under tysta timmar väntar tills de är över.
+Minst 60 % öppen himmel
+Vid havet räknas vinden mer i poängen.
+Lugn dag i prognosen
+Lugnpoäng
+Avbryt
+Kontrollera appen nu
+Se dagens förhållanden
+Välj en plats
+Stäng
+Nästan, men något saknas ännu. Välj en skyddad, solig plats.
+Förhållanden
+Land eller plats
+Räknar dagarna till och genom de halkyoniska dagarna.
+Data från MET Norway, CC BY 4.0
+Dag %lld av %lld
+Dagar före: %lld
+Dagar kvar: %lld
+Radera larm
+Ange för hand
+Ange dagens förhållanden på din iPhone.
+Ange vad du ser utomhus eller slå på prognosen. Poängen räknas ut på den här enheten.
+Varje halkyonisk dag
+Första halkyoniska dagen
+Följ på låsskärmen
+Från
+GPLv3-licens ingår
+Haptik
+Här följer datumen legenden och solen, inte det lokala klimatet.
+Högsta
+Högsta minst %@, lägsta minst %@
+Hur lugnt är det i dag?
+Hur nära en halkyonisk dag det är i dag.
+Om enhetens språk saknas
+I Aten kommer sådana lugna, milda dagar ungefär 13 gånger per vinter, mellan 15 december och 15 februari.
+Kungsfiskare
+Språk
+Sista halkyoniska dagen
+Låt kungsfiskaren berätta när de halkyoniska dagarna börjar.
+Licens: GPLv3
+Svag vind, öppen himmel och mild luft. En bra dag för kusten eller en promenad.
+Platstjänster är avstängda för appen. Slå på dem i appen Inställningar eller välj en plats nedan.
+Lägsta
+Nästan lugnt
+Behöver prognosen. Planen förnyas varje gång du öppnar appen.
+Nästa larm
+Inga konton, ingen reklam, ingen analys och ingen spårning. Din plats, dina larm och anteckningar stannar på dina enheter.
+Ingen känd spårningskod hittades
+Norr om Aten sänker appen temperaturgränserna med latituden. Det är vår egen uppskattning.
+Notiser är avstängda, så larm kan inte ringa.
+Avstängt från början. När det är på frågar enheten MET Norway direkt och skickar platsen avrundad till ungefär en kilometer. MET Norway ser också din IP-adress, som alla webbplatser.
+Öppna Inställningar
+Plats
+Lufttryck
+Integritet
+Integritetsmanifestet anger ingen spårning och inga insamlade data
+Tysta timmar
+Läses en gång, avrundas till ungefär en kilometer och sparas på den här enheten.
+Ta bort från låsskärmen
+Samma som enheten
+Samma som appen
+Spara
+Ställ in larm på din iPhone.
+Inställningar
+Tyst
+Himmel
+Ljud
+Källor
+Berättelser
+Systemljud
+Berättar datumen för nästa halkyoniska dagar på din plats.
+Temperatur
+Den säsongen pågår nu.
+De halkyoniska dagarna närmar sig
+De halkyoniska dagarna är här
+Appen använder internet bara om du slår på prognosen. Då frågar den MET Norway direkt.
+Prognosen kom inte fram.
+Legenden hör till de grekiska haven. Lugna vinterdagar besöker även andra Medelhavskuster, men inte på fasta datum.
+Gränserna kommer från en studie från 2025 av 54 vintrar i Aten.
+Tid
+I dag
+Dagens förhållanden
+Traditionen räknar sju dagar före solståndet och sju efter.
+Försök igen
+Ostadigt
+Till
+Använd min plats
+Värme
+Vågor
+Väderprognos
+Vad som räknas som en halkyonisk dag
+När
+När är de halkyoniska dagarna?
+Vind
+Vind upp till 2 Beaufort
+Vintersolstånd
+Dina ändringar kunde inte sparas.
+Din plats hittades inte. Välj en plats nedan.
+---
+Alkyone och Keyx
+Alkyone, dotter till Aiolos, vindarnas väktare, älskade Keyx, kung av Trachis. Han seglade ut för att fråga ett orakel, och en storm sänkte hans skepp.
+En dröm visade henne hans död. Hon sprang till stranden, fann honom i vågorna och kastade sig mot honom. Gudarna förbarmade sig och gjorde dem båda till kungsfiskare.
+Fjorton lugna dagar
+Diktaren Simonides och senare Aristoteles skrev att havet lugnar sig sju dagar före vintersolståndet och sju dagar efter, medan kungsfiskaren ruvar.
+Ovidius gav skälet: Aiolos håller tillbaka vindarna så att dotterns bo kan flyta tryggt. Än i dag talar man om ”halkyoniska dagar” som en tid av fred.
+Vad vädret säger
+På vintern lägger sig ibland ett högtryck över Grekland. Vinden mojnar, himlen klarnar och eftermiddagarna blir milda, ofta i en till tre dagar.
+Mellan 1970 och 2024 hade Aten ungefär 13 sådana dagar per vinter. Vissa vintrar gav långt färre, och januari hade flest. De följer inget fast datum.
+Kungsfiskaren
+Kungsfiskaren, Alcedo atthis, är ungefär 17 centimeter lång. Den spanar från en låg gren och dyker sedan efter små fiskar.
+I verkligheten häckar den på våren, i en tunnel i en flodbank, inte på vinterhavet. Under de kalla månaderna söker sig många till flodmynningar och skyddade kuster.
+Alkyone på himlen
+Alkyone är också den ljusaste stjärnan i Plejaderna, en stjärnhop i Oxen. Den är uppkallad efter en annan Alkyone, dotter till Atlas.
+Under de halkyoniska dagarna står Plejaderna högt på kvällshimlen över Europa. De syns utan teleskop, även från många städer.
+Vart du kan åka
+Välj en vik mot söder, en hamn eller en gammal teater i lä för nordanvinden. I Grekland kan du tänka på Attika, Argolis, södra Kreta och Rhodos.
+För att se kungsfiskare, prova lugna flodmynningar, laguner och kanaler tidigt på morgonen. Håll avstånd, var stilla och gå aldrig nära ett bo.
+Goda vanor
+Läs den officiella prognosen innan du reser. En lugn morgon kan bli blåsig på eftermiddagen, och havet är kallt även när solen värmer.
+Ta med varma kläder och vatten och vänd hem före den tidiga solnedgången. Bada eller segla inte ensam och lämna stranden som du fann den.
+Alcyone läser din position en gång för att välja närmaste plats. Den avrundas till ungefär en kilometer och stannar på den här enheten om du inte slår på prognosen.

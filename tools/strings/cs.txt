@@ -1,0 +1,131 @@
+%lld Beaufort
+Přidat budík
+Budík
+Budíky
+Budíky přicházejí jako oznámení. Tichý režim a Soustředění je mohou ztlumit.
+Alcyone nic neshromažďuje.
+Halkyonské dny
+Alcyone je svobodný software. Můžete jej používat, zkoumat, sdílet a měnit podle GNU General Public License, verze 3 nebo novější.
+Alkyona ještě čeká. Vyhněte se nechráněným břehům a otevřené vodě.
+Halkyonský den
+Budík v době klidu počká, až skončí.
+Alespoň 60 % jasné oblohy
+U moře se vítr ve skóre počítá víc.
+Klidný den v předpovědi
+Skóre klidu
+Zrušit
+Zkontrolovat tuto aplikaci
+Podívat se na dnešní podmínky
+Vyberte místo
+Zavřít
+Skoro, ale něco ještě chybí. Vyberte si chráněné, slunné místo.
+Podmínky
+Země nebo místo
+Odpočítává dny do halkyonských dnů a během nich.
+Data od MET Norway, CC BY 4.0
+Den %lld z %lld
+Dní předem: %lld
+Zbývá dní: %lld
+Smazat budík
+Zadat ručně
+Zadejte dnešní podmínky na svém iPhone.
+Zadejte, co vidíte venku, nebo zapněte předpověď. Skóre se počítá v tomto zařízení.
+Každý halkyonský den
+První halkyonský den
+Sledovat na zamčené obrazovce
+Od
+Licence GPLv3 je přiložena
+Haptika
+Zde se data řídí pověstí a Sluncem, ne místním podnebím.
+Nejvyšší
+Nejvyšší alespoň %@, nejnižší alespoň %@
+Jak klidno je dnes?
+Jak blízko má dnešek k halkyonskému dni.
+Když chybí jazyk zařízení
+V Athénách přicházejí takové klidné, mírné dny asi 13krát za zimu, mezi 15. prosincem a 15. únorem.
+Ledňáček
+Jazyk
+Poslední halkyonský den
+Ať vám ledňáček řekne, kdy začínají halkyonské dny.
+Licence: GPLv3
+Slabý vítr, jasná obloha a mírný vzduch. Dobrý den na pobřeží nebo na procházku.
+Poloha je pro tuto aplikaci vypnutá. Zapněte ji v aplikaci Nastavení nebo vyberte místo níže.
+Nejnižší
+Skoro klid
+Potřebuje předpověď. Plán se obnoví při každém otevření aplikace.
+Další budík
+Žádné účty, žádné reklamy, žádná analytika a žádné sledování. Místo, budíky a poznámky zůstávají ve vašich zařízeních.
+Nenalezen žádný známý sledovací kód
+Severně od Athén aplikace snižuje teplotní meze podle zeměpisné šířky. Je to náš vlastní odhad.
+Oznámení jsou vypnutá, takže budíky nemohou zvonit.
+Zpočátku vypnuto. Po zapnutí se zařízení ptá přímo MET Norway a posílá místo zaokrouhlené asi na kilometr. MET Norway vidí i vaši IP adresu, jako každý web.
+Otevřít Nastavení
+Místo
+Tlak
+Soukromí
+Manifest soukromí uvádí žádné sledování a žádná shromážděná data
+Doba klidu
+Přečte se jednou, zaokrouhlí se asi na kilometr a zůstane v tomto zařízení.
+Odebrat ze zamčené obrazovky
+Stejně jako zařízení
+Stejně jako aplikace
+Uložit
+Nastavte budíky na svém iPhone.
+Nastavení
+Ticho
+Obloha
+Zvuk
+Zdroje
+Příběhy
+Systémový zvuk
+Řekne vám data příštích halkyonských dnů ve vašem místě.
+Teplota
+Toto období právě trvá.
+Halkyonské dny se blíží
+Halkyonské dny jsou tady
+Aplikace používá internet, jen když zapnete předpověď. Pak se ptá přímo MET Norway.
+Předpověď nedorazila.
+Pověst patří řeckým mořím. Klidné zimní dny přicházejí i na jiná středomořská pobřeží, ale ne v pevná data.
+Meze pocházejí ze studie z roku 2025 o 54 zimách v Athénách.
+Čas
+Dnes
+Dnešní podmínky
+Tradice počítá sedm dní před slunovratem a sedm po něm.
+Zkusit znovu
+Proměnlivo
+Do
+Použít moji polohu
+Teplo
+Vlny
+Předpověď počasí
+Co se počítá jako halkyonský den
+Kdy
+Kdy jsou halkyonské dny?
+Vítr
+Vítr do 2 Beaufort
+Zimní slunovrat
+Změny se nepodařilo uložit.
+Vaše poloha nebyla nalezena. Vyberte místo níže.
+---
+Alkyona a Kéyx
+Alkyona, dcera Aiola, strážce větrů, milovala Kéyka, krále Tráchidy. Vyplul, aby se poradil s věštírnou, a bouře potopila jeho loď.
+Sen jí ukázal jeho smrt. Běžela na břeh, našla ho ve vlnách a vrhla se k němu. Bohové se slitovali a proměnili oba v ledňáčky.
+Čtrnáct klidných dní
+Básník Simónidés a později Aristotelés psali, že se moře utiší sedm dní před zimním slunovratem a sedm dní po něm, zatímco ledňáček hnízdí.
+Ovidius uvedl důvod: Aiolos zadržuje své větry, aby hnízdo jeho dcery mohlo bezpečně plout. Dodnes se „halkyonské dny“ říká době míru.
+Co říká počasí
+V zimě se nad Řeckem někdy usadí tlaková výše. Vítr ustane, obloha se vyjasní a odpoledne jsou mírná, často na jeden až tři dny.
+V letech 1970 až 2024 měly Athény asi 13 takových dní za zimu. Některé zimy jich přinesly mnohem méně a nejvíc jich měl leden. Nemají pevné datum.
+Ledňáček
+Ledňáček říční, Alcedo atthis, měří asi 17 centimetrů. Číhá na nízké větvi a pak se vrhá za malými rybami.
+Ve skutečnosti hnízdí na jaře v noře v říčním břehu, ne na zimním moři. V chladných měsících se mnozí stěhují k ústím řek a na chráněná pobřeží.
+Alkyona na obloze
+Alkyona je také nejjasnější hvězda Plejád, hvězdokupy v Býku. Nese jméno jiné Alkyony, dcery Atlantovy.
+Během halkyonských dnů stojí Plejády vysoko na večerní obloze nad Evropou. Jsou vidět bez dalekohledu, i z mnoha měst.
+Kam se vydat
+Vyberte si zátoku obrácenou k jihu, přístav nebo staré divadlo chráněné před severním větrem. V Řecku myslete na Attiku, Argolidu, jižní Krétu a Rhodos.
+Za ledňáčky se vydejte brzy ráno k tichým ústím řek, lagunám a kanálům. Držte se zpátky, stůjte klidně a nikdy se nepřibližujte k hnízdu.
+Dobré zvyky
+Před cestou se podívejte na oficiální předpověď. Klidné ráno se odpoledne může změnit ve větrný den a moře zůstává studené, i když Slunce hřeje.
+Vezměte si teplé oblečení a vodu a vraťte se před časným západem slunce. Nekoupejte se ani se neplavte lodí sami a břeh nechte tak, jak jste ho našli.
+Alcyone přečte vaši polohu jednou, aby vybrala nejbližší místo. Zaokrouhlí ji asi na kilometr a nechá v tomto zařízení, pokud nezapnete předpověď.

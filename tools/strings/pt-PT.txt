@@ -1,0 +1,131 @@
+%lld Beaufort
+Adicionar um alarme
+Alarme
+Alarmes
+Os alarmes chegam como notificações. O modo Silêncio e os modos de concentração podem silenciá-los.
+A Alcyone não recolhe nada.
+Dias de alcíone
+A Alcyone é software livre. Pode usá-la, estudá-la, partilhá-la e alterá-la segundo a GNU General Public License, versão 3 ou posterior.
+Alcíone ainda espera. Afaste-se das costas expostas e do mar aberto.
+Um dia de alcíone
+Um alarme dentro das horas de silêncio espera até que terminem.
+Pelo menos 60% de céu aberto
+Junto ao mar, o vento conta mais na pontuação.
+Dia calmo na previsão
+Índice de calma
+Cancelar
+Verificar esta app agora
+Ver as condições de hoje
+Escolher um lugar
+Fechar
+Quase, mas ainda falta algo. Escolha um sítio abrigado e soalheiro.
+Condições
+País ou lugar
+Conta os dias até aos dias de alcíone e durante eles.
+Dados de MET Norway, CC BY 4.0
+Dia %lld de %lld
+Dias antes: %lld
+Dias que faltam: %lld
+Apagar alarme
+Introduzir à mão
+Introduza as condições de hoje no seu iPhone.
+Introduza o que vê lá fora ou ative a previsão. A pontuação é calculada neste dispositivo.
+Cada dia de alcíone
+Primeiro dia de alcíone
+Seguir no ecrã bloqueado
+Das
+Licença GPLv3 incluída
+Resposta tátil
+Aqui as datas seguem a lenda e o Sol, não o clima local.
+Máxima
+Máxima de pelo menos %@, mínima de pelo menos %@
+Que calma há hoje?
+Quão perto está hoje de um dia de alcíone.
+Se faltar a língua do dispositivo
+Em Atenas, dias calmos e amenos como estes surgem cerca de 13 vezes por inverno, entre 15 de dezembro e 15 de fevereiro.
+Guarda-rios
+Língua
+Último dia de alcíone
+Deixe o guarda-rios dizer-lhe quando começam os dias de alcíone.
+Licença: GPLv3
+Vento fraco, céu aberto e ar ameno. Um bom dia para a costa ou um passeio.
+A localização está desligada para esta app. Pode ligá-la na app Definições ou escolher um lugar abaixo.
+Mínima
+Quase calmo
+Precisa da previsão. O plano é renovado sempre que abre a app.
+Próximo alarme
+Sem contas, sem anúncios, sem análises e sem rastreio. O seu lugar, alarmes e notas ficam nos seus dispositivos.
+Nenhum código de rastreio conhecido encontrado
+A norte de Atenas, a app baixa os limites de temperatura com a latitude. É uma estimativa nossa.
+As notificações estão desligadas, por isso os alarmes não podem tocar.
+Desligado de início. Quando ligado, este dispositivo pergunta diretamente ao MET Norway, enviando o lugar arredondado a cerca de um quilómetro. O MET Norway também vê o seu endereço IP, como qualquer site.
+Abrir Definições
+Lugar
+Pressão
+Privacidade
+O manifesto de privacidade declara nenhum rastreio e nenhuns dados recolhidos
+Horas de silêncio
+Lida uma vez, arredondada a cerca de um quilómetro e guardada neste dispositivo.
+Remover do ecrã bloqueado
+Igual ao dispositivo
+Igual à app
+Guardar
+Defina alarmes no seu iPhone.
+Definições
+Silencioso
+Céu
+Som
+Fontes
+Histórias
+Som do sistema
+Diz-lhe as datas dos próximos dias de alcíone no seu lugar.
+Temperatura
+Essa época está aberta agora.
+Os dias de alcíone estão a chegar
+Chegaram os dias de alcíone
+A app só usa a internet se ativar a previsão. Nesse caso, pergunta diretamente ao MET Norway.
+A previsão não chegou.
+A lenda pertence aos mares gregos. Dias calmos de inverno também visitam outras costas mediterrânicas, mas não em datas fixas.
+Os limites vêm de um estudo de 2025 sobre 54 invernos em Atenas.
+Hora
+Hoje
+Condições de hoje
+A tradição conta sete dias antes do solstício e sete depois.
+Tentar de novo
+Instável
+Até às
+Usar a minha localização
+Calor
+Ondas
+Previsão do tempo
+O que conta como dia de alcíone
+Quando
+Quando são os dias de alcíone?
+Vento
+Vento até 2 Beaufort
+Solstício de inverno
+Não foi possível guardar as alterações.
+A sua localização não foi encontrada. Escolha um lugar abaixo.
+---
+Alcíone e Ceíce
+Alcíone, filha de Éolo, guardião dos ventos, amava Ceíce, rei de Tráquis. Ele partiu por mar para consultar um oráculo e uma tempestade afundou o seu navio.
+Um sonho mostrou-lhe a morte dele. Correu para a praia, encontrou-o nas ondas e lançou-se na sua direção. Os deuses tiveram pena e fizeram de ambos guarda-rios.
+Catorze dias de calma
+O poeta Simónides e depois Aristóteles escreveram que o mar acalma sete dias antes do solstício de inverno e sete dias depois, enquanto a alcíone faz ninho.
+Ovídio deu a razão: Éolo retém os ventos para que o ninho da filha flutue em segurança. Ainda se fala de «dias de alcíone» como um tempo de paz.
+O que diz o tempo
+No inverno, as altas pressões instalam-se por vezes sobre a Grécia. O vento cai, o céu abre e as tardes ficam amenas, muitas vezes durante um a três dias.
+Entre 1970 e 2024, Atenas teve cerca de 13 dias assim por inverno. Alguns invernos trouxeram muito menos e janeiro teve o maior número. Não seguem data fixa.
+O guarda-rios
+O guarda-rios comum, Alcedo atthis, mede cerca de 17 centímetros. Vigia de um ramo baixo e mergulha para apanhar peixes pequenos.
+Na verdade nidifica na primavera, num túnel na margem de um rio, não no mar de inverno. Nos meses frios, muitos vão para estuários e costas abrigadas.
+Alcíone no céu
+Alcíone é também a estrela mais brilhante das Plêiades, um enxame no Touro. Recebeu o nome de outra Alcíone, filha de Atlas.
+Durante os dias de alcíone, as Plêiades estão altas no céu da noite na Europa. Veem-se sem telescópio, mesmo a partir de muitas cidades.
+Aonde ir
+Escolha uma baía virada a sul, um porto ou um teatro antigo abrigado do vento norte. Na Grécia, pense na Ática, na Argólida, no sul de Creta e em Rodes.
+Para ver guarda-rios, experimente estuários calmos, lagoas e canais de manhã cedo. Mantenha a distância, fique quieto e nunca se aproxime de um ninho.
+Bons hábitos
+Consulte a previsão oficial antes de viajar. Uma manhã calma pode ficar ventosa à tarde, e o mar continua frio mesmo quando o Sol aquece.
+Leve um agasalho e água, e regresse antes do pôr do sol, que chega cedo. Não nade nem navegue sozinho e deixe a costa como a encontrou.
+A Alcyone lê a sua posição uma vez para escolher o lugar mais próximo. É arredondada a cerca de um quilómetro e fica neste dispositivo, a menos que ative a previsão.

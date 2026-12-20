@@ -1,0 +1,131 @@
+%lld bofora
+Dodaj alarm
+Alarm
+Alarmi
+Alarmi stižu kao obavijesti. Tihi način rada i Fokus mogu ih utišati.
+Alcyone ne prikuplja ništa.
+Alkionski dani
+Alcyone je slobodan softver. Smijete ga koristiti, proučavati, dijeliti i mijenjati prema GNU General Public License, verzija 3 ili novija.
+Alkiona još čeka. Klonite se izloženih obala i otvorenog mora.
+Alkionski dan
+Alarm unutar tihih sati čeka da završe.
+Barem 60 % vedrog neba
+Uz more vjetar više vrijedi u ocjeni.
+Miran dan u prognozi
+Ocjena mira
+Odustani
+Provjeri sada ovu aplikaciju
+Pogledaj današnje uvjete
+Odaberite mjesto
+Zatvori
+Gotovo, ali još nešto nedostaje. Odaberite zaklonjeno, sunčano mjesto.
+Uvjeti
+Država ili mjesto
+Odbrojava dane do alkionskih dana i tijekom njih.
+Podaci: MET Norway, CC BY 4.0
+Dan %lld od %lld
+Dana prije: %lld
+Preostalo dana: %lld
+Izbriši alarm
+Unesi ručno
+Unesite današnje uvjete na svojem iPhone uređaju.
+Unesite što vidite vani ili uključite prognozu. Ocjena se računa na ovom uređaju.
+Svaki alkionski dan
+Prvi alkionski dan
+Prati na zaključanom zaslonu
+Od
+Licenca GPLv3 je priložena
+Haptika
+Ovdje datumi slijede legendu i Sunce, a ne lokalnu klimu.
+Najviša
+Najviša barem %@, najniža barem %@
+Koliko je danas mirno?
+Koliko je današnji dan blizu alkionskom danu.
+Ako nedostaje jezik uređaja
+U Ateni ovakvi mirni, blagi dani dolaze oko 13 puta u zimi, između 15. prosinca i 15. veljače.
+Vodomar
+Jezik
+Posljednji alkionski dan
+Neka vam vodomar kaže kad počinju alkionski dani.
+Licenca: GPLv3
+Slab vjetar, vedro nebo i blag zrak. Dobar dan za obalu ili šetnju.
+Lokacija je isključena za ovu aplikaciju. Uključite je u aplikaciji Postavke ili odaberite mjesto u nastavku.
+Najniža
+Gotovo mirno
+Treba prognozu. Plan se obnavlja svaki put kad otvorite aplikaciju.
+Sljedeći alarm
+Bez računa, bez oglasa, bez analitike i bez praćenja. Vaše mjesto, alarmi i bilješke ostaju na vašim uređajima.
+Nije pronađen poznati kôd za praćenje
+Sjeverno od Atene aplikacija snižava granice temperature prema geografskoj širini. To je naša vlastita procjena.
+Obavijesti su isključene pa alarmi ne mogu zvoniti.
+Isprva isključeno. Kad je uključeno, uređaj izravno pita MET Norway i šalje mjesto zaokruženo na otprilike kilometar. MET Norway vidi i vašu IP adresu, kao svako web-mjesto.
+Otvori Postavke
+Mjesto
+Tlak
+Privatnost
+Manifest privatnosti navodi da nema praćenja ni prikupljenih podataka
+Tihi sati
+Čita se jednom, zaokružuje na otprilike kilometar i ostaje na ovom uređaju.
+Ukloni sa zaključanog zaslona
+Kao uređaj
+Kao aplikacija
+Spremi
+Postavite alarme na svojem iPhone uređaju.
+Postavke
+Bez zvuka
+Nebo
+Zvuk
+Izvori
+Priče
+Zvuk sustava
+Govori vam datume sljedećih alkionskih dana u vašem mjestu.
+Temperatura
+To razdoblje upravo traje.
+Alkionski dani dolaze
+Stigli su alkionski dani
+Aplikacija koristi internet samo ako uključite prognozu. Tada izravno pita MET Norway.
+Prognoza nije stigla.
+Legenda pripada grčkim morima. Mirni zimski dani posjećuju i druge obale Sredozemlja, ali ne na stalne datume.
+Granice potječu iz istraživanja iz 2025. o 54 zime u Ateni.
+Vrijeme
+Danas
+Današnji uvjeti
+Predaja broji sedam dana prije solsticija i sedam poslije.
+Pokušaj ponovno
+Nestalno
+Do
+Koristi moju lokaciju
+Toplina
+Valovi
+Vremenska prognoza
+Što se računa kao alkionski dan
+Kada
+Kada su alkionski dani?
+Vjetar
+Vjetar do 2 bofora
+Zimski solsticij
+Vaše promjene nisu spremljene.
+Vaša lokacija nije pronađena. Odaberite mjesto u nastavku.
+---
+Alkiona i Keik
+Alkiona, kći Eola, čuvara vjetrova, voljela je Keika, kralja Trahine. Otplovio je pitati proročište za savjet, a oluja mu je potopila brod.
+San joj je pokazao njegovu smrt. Otrčala je na obalu, našla ga u valovima i bacila se prema njemu. Bogovi su se sažalili i oboje pretvorili u vodomare.
+Četrnaest mirnih dana
+Pjesnik Simonid, a poslije i Aristotel, pisali su da se more smiri sedam dana prije zimskog solsticija i sedam dana poslije, dok se vodomar gnijezdi.
+Ovidije je dao razlog: Eol zadržava vjetrove da gnijezdo njegove kćeri može sigurno plutati. I danas se „alkionskim danima” zove doba mira.
+Što kaže vrijeme
+Zimi se visoki tlak katkad smjesti nad Grčkom. Vjetar oslabi, nebo se razvedri, a poslijepodneva postanu blaga, često na jedan do tri dana.
+Od 1970. do 2024. Atena je imala oko 13 takvih dana u zimi. Neke su ih zime donijele mnogo manje, a najviše ih je imao siječanj. Nemaju stalan datum.
+Vodomar
+Obični vodomar, Alcedo atthis, dug je oko 17 centimetara. Vreba s niske grane, a zatim roni po male ribe.
+Zapravo se gnijezdi u proljeće, u tunelu u riječnoj obali, a ne na zimskom moru. U hladnim mjesecima mnogi odlaze na ušća rijeka i zaklonjene obale.
+Alkiona na nebu
+Alkiona je i najsjajnija zvijezda Plejada, skupa u Biku. Ime je dobila po drugoj Alkioni, Atlasovoj kćeri.
+Tijekom alkionskih dana Plejade stoje visoko na večernjem nebu nad Europom. Vide se bez teleskopa, čak i iz mnogih gradova.
+Kamo poći
+Odaberite uvalu okrenutu jugu, luku ili staro kazalište zaklonjeno od sjevernog vjetra. U Grčkoj mislite na Atiku, Argolidu, južnu Kretu i Rod.
+Vodomare potražite rano ujutro na tihim ušćima, lagunama i kanalima. Držite se podalje, budite mirni i nikad ne prilazite gnijezdu.
+Dobre navike
+Prije puta pogledajte službenu prognozu. Mirno jutro može poslijepodne postati vjetrovito, a more ostaje hladno i kad Sunce grije.
+Ponesite toplu odjeću i vodu i vratite se prije ranog zalaska sunca. Ne plivajte i ne plovite sami, a obalu ostavite kakvu ste je našli.
+Alcyone jednom čita vaš položaj kako bi odabrala najbliže mjesto. Zaokružuje se na otprilike kilometar i ostaje na ovom uređaju, osim ako uključite prognozu.

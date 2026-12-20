@@ -1,0 +1,882 @@
+[
+ {
+  "id": "athens",
+  "name": "Athens",
+  "greekName": "Αθήνα",
+  "country": "GR",
+  "latitude": 37.97,
+  "longitude": 23.72,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "thessaloniki",
+  "name": "Thessaloniki",
+  "greekName": "Θεσσαλονίκη",
+  "country": "GR",
+  "latitude": 40.63,
+  "longitude": 22.94,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "patras",
+  "name": "Patras",
+  "greekName": "Πάτρα",
+  "country": "GR",
+  "latitude": 38.25,
+  "longitude": 21.73,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "heraklion",
+  "name": "Heraklion",
+  "greekName": "Ηράκλειο",
+  "country": "GR",
+  "latitude": 35.34,
+  "longitude": 25.13,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "chania",
+  "name": "Chania",
+  "greekName": "Χανιά",
+  "country": "GR",
+  "latitude": 35.51,
+  "longitude": 24.02,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "rhodes",
+  "name": "Rhodes",
+  "greekName": "Ρόδος",
+  "country": "GR",
+  "latitude": 36.44,
+  "longitude": 28.22,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "corfu",
+  "name": "Corfu",
+  "greekName": "Κέρκυρα",
+  "country": "GR",
+  "latitude": 39.62,
+  "longitude": 19.92,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "kavala",
+  "name": "Kavala",
+  "greekName": "Καβάλα",
+  "country": "GR",
+  "latitude": 40.94,
+  "longitude": 24.41,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "volos",
+  "name": "Volos",
+  "greekName": "Βόλος",
+  "country": "GR",
+  "latitude": 39.36,
+  "longitude": 22.94,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "nafplio",
+  "name": "Nafplio",
+  "greekName": "Ναύπλιο",
+  "country": "GR",
+  "latitude": 37.57,
+  "longitude": 22.81,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "kalamata",
+  "name": "Kalamata",
+  "greekName": "Καλαμάτα",
+  "country": "GR",
+  "latitude": 37.04,
+  "longitude": 22.11,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "syros",
+  "name": "Syros",
+  "greekName": "Σύρος",
+  "country": "GR",
+  "latitude": 37.44,
+  "longitude": 24.94,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "naxos",
+  "name": "Naxos",
+  "greekName": "Νάξος",
+  "country": "GR",
+  "latitude": 37.1,
+  "longitude": 25.38,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "santorini",
+  "name": "Santorini",
+  "greekName": "Σαντορίνη",
+  "country": "GR",
+  "latitude": 36.42,
+  "longitude": 25.43,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "samos",
+  "name": "Samos",
+  "greekName": "Σάμος",
+  "country": "GR",
+  "latitude": 37.75,
+  "longitude": 26.98,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "mytilene",
+  "name": "Mytilene",
+  "greekName": "Μυτιλήνη",
+  "country": "GR",
+  "latitude": 39.11,
+  "longitude": 26.55,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "ioannina",
+  "name": "Ioannina",
+  "greekName": "Ιωάννινα",
+  "country": "GR",
+  "latitude": 39.66,
+  "longitude": 20.85,
+  "zone": "Europe/Athens",
+  "isCoastal": false
+ },
+ {
+  "id": "trachis",
+  "name": "Trachis (Lamia)",
+  "greekName": "Τραχίς (Λαμία)",
+  "country": "GR",
+  "latitude": 38.9,
+  "longitude": 22.43,
+  "zone": "Europe/Athens",
+  "isCoastal": true
+ },
+ {
+  "id": "nicosia",
+  "name": "Nicosia",
+  "greekName": "Λευκωσία",
+  "country": "CY",
+  "latitude": 35.17,
+  "longitude": 33.36,
+  "zone": "Asia/Nicosia",
+  "isCoastal": false
+ },
+ {
+  "id": "limassol",
+  "name": "Limassol",
+  "greekName": "Λεμεσός",
+  "country": "CY",
+  "latitude": 34.68,
+  "longitude": 33.04,
+  "zone": "Asia/Nicosia",
+  "isCoastal": true
+ },
+ {
+  "id": "larnaca",
+  "name": "Larnaca",
+  "greekName": "Λάρνακα",
+  "country": "CY",
+  "latitude": 34.92,
+  "longitude": 33.63,
+  "zone": "Asia/Nicosia",
+  "isCoastal": true
+ },
+ {
+  "id": "paphos",
+  "name": "Paphos",
+  "greekName": "Πάφος",
+  "country": "CY",
+  "latitude": 34.77,
+  "longitude": 32.42,
+  "zone": "Asia/Nicosia",
+  "isCoastal": true
+ },
+ {
+  "id": "tirana",
+  "name": "Tirana",
+  "greekName": "Τίρανα",
+  "country": "AL",
+  "latitude": 41.33,
+  "longitude": 19.82,
+  "zone": "Europe/Tirane",
+  "isCoastal": false
+ },
+ {
+  "id": "andorra",
+  "name": "Andorra la Vella",
+  "greekName": "Ανδόρρα λα Βέλια",
+  "country": "AD",
+  "latitude": 42.51,
+  "longitude": 1.52,
+  "zone": "Europe/Andorra",
+  "isCoastal": false
+ },
+ {
+  "id": "vienna",
+  "name": "Vienna",
+  "greekName": "Βιέννη",
+  "country": "AT",
+  "latitude": 48.21,
+  "longitude": 16.37,
+  "zone": "Europe/Vienna",
+  "isCoastal": false
+ },
+ {
+  "id": "minsk",
+  "name": "Minsk",
+  "greekName": "Μινσκ",
+  "country": "BY",
+  "latitude": 53.9,
+  "longitude": 27.57,
+  "zone": "Europe/Minsk",
+  "isCoastal": false
+ },
+ {
+  "id": "brussels",
+  "name": "Brussels",
+  "greekName": "Βρυξέλλες",
+  "country": "BE",
+  "latitude": 50.85,
+  "longitude": 4.35,
+  "zone": "Europe/Brussels",
+  "isCoastal": false
+ },
+ {
+  "id": "sarajevo",
+  "name": "Sarajevo",
+  "greekName": "Σαράγεβο",
+  "country": "BA",
+  "latitude": 43.86,
+  "longitude": 18.41,
+  "zone": "Europe/Sarajevo",
+  "isCoastal": false
+ },
+ {
+  "id": "sofia",
+  "name": "Sofia",
+  "greekName": "Σόφια",
+  "country": "BG",
+  "latitude": 42.7,
+  "longitude": 23.32,
+  "zone": "Europe/Sofia",
+  "isCoastal": false
+ },
+ {
+  "id": "varna",
+  "name": "Varna",
+  "greekName": "Βάρνα",
+  "country": "BG",
+  "latitude": 43.21,
+  "longitude": 27.91,
+  "zone": "Europe/Sofia",
+  "isCoastal": true
+ },
+ {
+  "id": "zagreb",
+  "name": "Zagreb",
+  "greekName": "Ζάγκρεμπ",
+  "country": "HR",
+  "latitude": 45.81,
+  "longitude": 15.98,
+  "zone": "Europe/Zagreb",
+  "isCoastal": false
+ },
+ {
+  "id": "split",
+  "name": "Split",
+  "greekName": "Σπλιτ",
+  "country": "HR",
+  "latitude": 43.51,
+  "longitude": 16.44,
+  "zone": "Europe/Zagreb",
+  "isCoastal": true
+ },
+ {
+  "id": "prague",
+  "name": "Prague",
+  "greekName": "Πράγα",
+  "country": "CZ",
+  "latitude": 50.08,
+  "longitude": 14.44,
+  "zone": "Europe/Prague",
+  "isCoastal": false
+ },
+ {
+  "id": "copenhagen",
+  "name": "Copenhagen",
+  "greekName": "Κοπεγχάγη",
+  "country": "DK",
+  "latitude": 55.68,
+  "longitude": 12.57,
+  "zone": "Europe/Copenhagen",
+  "isCoastal": true
+ },
+ {
+  "id": "tallinn",
+  "name": "Tallinn",
+  "greekName": "Ταλίν",
+  "country": "EE",
+  "latitude": 59.44,
+  "longitude": 24.75,
+  "zone": "Europe/Tallinn",
+  "isCoastal": true
+ },
+ {
+  "id": "helsinki",
+  "name": "Helsinki",
+  "greekName": "Ελσίνκι",
+  "country": "FI",
+  "latitude": 60.17,
+  "longitude": 24.94,
+  "zone": "Europe/Helsinki",
+  "isCoastal": true
+ },
+ {
+  "id": "paris",
+  "name": "Paris",
+  "greekName": "Παρίσι",
+  "country": "FR",
+  "latitude": 48.86,
+  "longitude": 2.35,
+  "zone": "Europe/Paris",
+  "isCoastal": false
+ },
+ {
+  "id": "nice",
+  "name": "Nice",
+  "greekName": "Νίκαια",
+  "country": "FR",
+  "latitude": 43.7,
+  "longitude": 7.27,
+  "zone": "Europe/Paris",
+  "isCoastal": true
+ },
+ {
+  "id": "marseille",
+  "name": "Marseille",
+  "greekName": "Μασσαλία",
+  "country": "FR",
+  "latitude": 43.3,
+  "longitude": 5.37,
+  "zone": "Europe/Paris",
+  "isCoastal": true
+ },
+ {
+  "id": "berlin",
+  "name": "Berlin",
+  "greekName": "Βερολίνο",
+  "country": "DE",
+  "latitude": 52.52,
+  "longitude": 13.41,
+  "zone": "Europe/Berlin",
+  "isCoastal": false
+ },
+ {
+  "id": "hamburg",
+  "name": "Hamburg",
+  "greekName": "Αμβούργο",
+  "country": "DE",
+  "latitude": 53.55,
+  "longitude": 9.99,
+  "zone": "Europe/Berlin",
+  "isCoastal": false
+ },
+ {
+  "id": "budapest",
+  "name": "Budapest",
+  "greekName": "Βουδαπέστη",
+  "country": "HU",
+  "latitude": 47.5,
+  "longitude": 19.04,
+  "zone": "Europe/Budapest",
+  "isCoastal": false
+ },
+ {
+  "id": "reykjavik",
+  "name": "Reykjavik",
+  "greekName": "Ρέικιαβικ",
+  "country": "IS",
+  "latitude": 64.15,
+  "longitude": -21.94,
+  "zone": "Atlantic/Reykjavik",
+  "isCoastal": true
+ },
+ {
+  "id": "dublin",
+  "name": "Dublin",
+  "greekName": "Δουβλίνο",
+  "country": "IE",
+  "latitude": 53.35,
+  "longitude": -6.26,
+  "zone": "Europe/Dublin",
+  "isCoastal": true
+ },
+ {
+  "id": "rome",
+  "name": "Rome",
+  "greekName": "Ρώμη",
+  "country": "IT",
+  "latitude": 41.9,
+  "longitude": 12.5,
+  "zone": "Europe/Rome",
+  "isCoastal": false
+ },
+ {
+  "id": "naples",
+  "name": "Naples",
+  "greekName": "Νάπολη",
+  "country": "IT",
+  "latitude": 40.85,
+  "longitude": 14.27,
+  "zone": "Europe/Rome",
+  "isCoastal": true
+ },
+ {
+  "id": "syracuse",
+  "name": "Syracuse",
+  "greekName": "Συρακούσες",
+  "country": "IT",
+  "latitude": 37.08,
+  "longitude": 15.29,
+  "zone": "Europe/Rome",
+  "isCoastal": true
+ },
+ {
+  "id": "venice",
+  "name": "Venice",
+  "greekName": "Βενετία",
+  "country": "IT",
+  "latitude": 45.44,
+  "longitude": 12.33,
+  "zone": "Europe/Rome",
+  "isCoastal": true
+ },
+ {
+  "id": "pristina",
+  "name": "Pristina",
+  "greekName": "Πρίστινα",
+  "country": "XK",
+  "latitude": 42.66,
+  "longitude": 21.17,
+  "zone": "Europe/Belgrade",
+  "isCoastal": false
+ },
+ {
+  "id": "riga",
+  "name": "Riga",
+  "greekName": "Ρίγα",
+  "country": "LV",
+  "latitude": 56.95,
+  "longitude": 24.11,
+  "zone": "Europe/Riga",
+  "isCoastal": true
+ },
+ {
+  "id": "vaduz",
+  "name": "Vaduz",
+  "greekName": "Βαντούζ",
+  "country": "LI",
+  "latitude": 47.14,
+  "longitude": 9.52,
+  "zone": "Europe/Vaduz",
+  "isCoastal": false
+ },
+ {
+  "id": "vilnius",
+  "name": "Vilnius",
+  "greekName": "Βίλνιους",
+  "country": "LT",
+  "latitude": 54.69,
+  "longitude": 25.28,
+  "zone": "Europe/Vilnius",
+  "isCoastal": false
+ },
+ {
+  "id": "luxembourg",
+  "name": "Luxembourg",
+  "greekName": "Λουξεμβούργο",
+  "country": "LU",
+  "latitude": 49.61,
+  "longitude": 6.13,
+  "zone": "Europe/Luxembourg",
+  "isCoastal": false
+ },
+ {
+  "id": "valletta",
+  "name": "Valletta",
+  "greekName": "Βαλέτα",
+  "country": "MT",
+  "latitude": 35.9,
+  "longitude": 14.51,
+  "zone": "Europe/Malta",
+  "isCoastal": true
+ },
+ {
+  "id": "chisinau",
+  "name": "Chisinau",
+  "greekName": "Κισινάου",
+  "country": "MD",
+  "latitude": 47.01,
+  "longitude": 28.86,
+  "zone": "Europe/Chisinau",
+  "isCoastal": false
+ },
+ {
+  "id": "monaco",
+  "name": "Monaco",
+  "greekName": "Μονακό",
+  "country": "MC",
+  "latitude": 43.74,
+  "longitude": 7.42,
+  "zone": "Europe/Monaco",
+  "isCoastal": true
+ },
+ {
+  "id": "podgorica",
+  "name": "Podgorica",
+  "greekName": "Ποντγκόριτσα",
+  "country": "ME",
+  "latitude": 42.44,
+  "longitude": 19.26,
+  "zone": "Europe/Podgorica",
+  "isCoastal": false
+ },
+ {
+  "id": "kotor",
+  "name": "Kotor",
+  "greekName": "Κότορ",
+  "country": "ME",
+  "latitude": 42.42,
+  "longitude": 18.77,
+  "zone": "Europe/Podgorica",
+  "isCoastal": true
+ },
+ {
+  "id": "amsterdam",
+  "name": "Amsterdam",
+  "greekName": "Άμστερνταμ",
+  "country": "NL",
+  "latitude": 52.37,
+  "longitude": 4.9,
+  "zone": "Europe/Amsterdam",
+  "isCoastal": true
+ },
+ {
+  "id": "skopje",
+  "name": "Skopje",
+  "greekName": "Σκόπια",
+  "country": "MK",
+  "latitude": 42.0,
+  "longitude": 21.43,
+  "zone": "Europe/Skopje",
+  "isCoastal": false
+ },
+ {
+  "id": "oslo",
+  "name": "Oslo",
+  "greekName": "Όσλο",
+  "country": "NO",
+  "latitude": 59.91,
+  "longitude": 10.75,
+  "zone": "Europe/Oslo",
+  "isCoastal": true
+ },
+ {
+  "id": "bergen",
+  "name": "Bergen",
+  "greekName": "Μπέργκεν",
+  "country": "NO",
+  "latitude": 60.39,
+  "longitude": 5.32,
+  "zone": "Europe/Oslo",
+  "isCoastal": true
+ },
+ {
+  "id": "warsaw",
+  "name": "Warsaw",
+  "greekName": "Βαρσοβία",
+  "country": "PL",
+  "latitude": 52.23,
+  "longitude": 21.01,
+  "zone": "Europe/Warsaw",
+  "isCoastal": false
+ },
+ {
+  "id": "gdansk",
+  "name": "Gdańsk",
+  "greekName": "Γκντανσκ",
+  "country": "PL",
+  "latitude": 54.35,
+  "longitude": 18.65,
+  "zone": "Europe/Warsaw",
+  "isCoastal": true
+ },
+ {
+  "id": "lisbon",
+  "name": "Lisbon",
+  "greekName": "Λισαβόνα",
+  "country": "PT",
+  "latitude": 38.72,
+  "longitude": -9.14,
+  "zone": "Europe/Lisbon",
+  "isCoastal": true
+ },
+ {
+  "id": "faro",
+  "name": "Faro",
+  "greekName": "Φάρο",
+  "country": "PT",
+  "latitude": 37.02,
+  "longitude": -7.93,
+  "zone": "Europe/Lisbon",
+  "isCoastal": true
+ },
+ {
+  "id": "bucharest",
+  "name": "Bucharest",
+  "greekName": "Βουκουρέστι",
+  "country": "RO",
+  "latitude": 44.43,
+  "longitude": 26.1,
+  "zone": "Europe/Bucharest",
+  "isCoastal": false
+ },
+ {
+  "id": "constanta",
+  "name": "Constanța",
+  "greekName": "Κωνστάντζα",
+  "country": "RO",
+  "latitude": 44.18,
+  "longitude": 28.63,
+  "zone": "Europe/Bucharest",
+  "isCoastal": true
+ },
+ {
+  "id": "moscow",
+  "name": "Moscow",
+  "greekName": "Μόσχα",
+  "country": "RU",
+  "latitude": 55.76,
+  "longitude": 37.62,
+  "zone": "Europe/Moscow",
+  "isCoastal": false
+ },
+ {
+  "id": "sanmarino",
+  "name": "San Marino",
+  "greekName": "Άγιος Μαρίνος",
+  "country": "SM",
+  "latitude": 43.94,
+  "longitude": 12.46,
+  "zone": "Europe/San_Marino",
+  "isCoastal": false
+ },
+ {
+  "id": "belgrade",
+  "name": "Belgrade",
+  "greekName": "Βελιγράδι",
+  "country": "RS",
+  "latitude": 44.79,
+  "longitude": 20.45,
+  "zone": "Europe/Belgrade",
+  "isCoastal": false
+ },
+ {
+  "id": "bratislava",
+  "name": "Bratislava",
+  "greekName": "Μπρατισλάβα",
+  "country": "SK",
+  "latitude": 48.15,
+  "longitude": 17.11,
+  "zone": "Europe/Bratislava",
+  "isCoastal": false
+ },
+ {
+  "id": "ljubljana",
+  "name": "Ljubljana",
+  "greekName": "Λιουμπλιάνα",
+  "country": "SI",
+  "latitude": 46.06,
+  "longitude": 14.51,
+  "zone": "Europe/Ljubljana",
+  "isCoastal": false
+ },
+ {
+  "id": "piran",
+  "name": "Piran",
+  "greekName": "Πιράν",
+  "country": "SI",
+  "latitude": 45.53,
+  "longitude": 13.57,
+  "zone": "Europe/Ljubljana",
+  "isCoastal": true
+ },
+ {
+  "id": "madrid",
+  "name": "Madrid",
+  "greekName": "Μαδρίτη",
+  "country": "ES",
+  "latitude": 40.42,
+  "longitude": -3.7,
+  "zone": "Europe/Madrid",
+  "isCoastal": false
+ },
+ {
+  "id": "barcelona",
+  "name": "Barcelona",
+  "greekName": "Βαρκελώνη",
+  "country": "ES",
+  "latitude": 41.39,
+  "longitude": 2.17,
+  "zone": "Europe/Madrid",
+  "isCoastal": true
+ },
+ {
+  "id": "palma",
+  "name": "Palma",
+  "greekName": "Πάλμα",
+  "country": "ES",
+  "latitude": 39.57,
+  "longitude": 2.65,
+  "zone": "Europe/Madrid",
+  "isCoastal": true
+ },
+ {
+  "id": "stockholm",
+  "name": "Stockholm",
+  "greekName": "Στοκχόλμη",
+  "country": "SE",
+  "latitude": 59.33,
+  "longitude": 18.07,
+  "zone": "Europe/Stockholm",
+  "isCoastal": true
+ },
+ {
+  "id": "gothenburg",
+  "name": "Gothenburg",
+  "greekName": "Γκέτεμποργκ",
+  "country": "SE",
+  "latitude": 57.71,
+  "longitude": 11.97,
+  "zone": "Europe/Stockholm",
+  "isCoastal": true
+ },
+ {
+  "id": "bern",
+  "name": "Bern",
+  "greekName": "Βέρνη",
+  "country": "CH",
+  "latitude": 46.95,
+  "longitude": 7.45,
+  "zone": "Europe/Zurich",
+  "isCoastal": false
+ },
+ {
+  "id": "istanbul",
+  "name": "Istanbul",
+  "greekName": "Κωνσταντινούπολη",
+  "country": "TR",
+  "latitude": 41.01,
+  "longitude": 28.98,
+  "zone": "Europe/Istanbul",
+  "isCoastal": true
+ },
+ {
+  "id": "izmir",
+  "name": "Izmir",
+  "greekName": "Σμύρνη",
+  "country": "TR",
+  "latitude": 38.42,
+  "longitude": 27.14,
+  "zone": "Europe/Istanbul",
+  "isCoastal": true
+ },
+ {
+  "id": "kyiv",
+  "name": "Kyiv",
+  "greekName": "Κίεβο",
+  "country": "UA",
+  "latitude": 50.45,
+  "longitude": 30.52,
+  "zone": "Europe/Kyiv",
+  "isCoastal": false
+ },
+ {
+  "id": "odesa",
+  "name": "Odesa",
+  "greekName": "Οδησσός",
+  "country": "UA",
+  "latitude": 46.48,
+  "longitude": 30.73,
+  "zone": "Europe/Kyiv",
+  "isCoastal": true
+ },
+ {
+  "id": "london",
+  "name": "London",
+  "greekName": "Λονδίνο",
+  "country": "GB",
+  "latitude": 51.51,
+  "longitude": -0.13,
+  "zone": "Europe/London",
+  "isCoastal": false
+ },
+ {
+  "id": "falmouth",
+  "name": "Falmouth",
+  "greekName": "Φάλμουθ",
+  "country": "GB",
+  "latitude": 50.15,
+  "longitude": -5.07,
+  "zone": "Europe/London",
+  "isCoastal": true
+ },
+ {
+  "id": "edinburgh",
+  "name": "Edinburgh",
+  "greekName": "Εδιμβούργο",
+  "country": "GB",
+  "latitude": 55.95,
+  "longitude": -3.19,
+  "zone": "Europe/London",
+  "isCoastal": true
+ },
+ {
+  "id": "vatican",
+  "name": "Vatican City",
+  "greekName": "Πόλη του Βατικανού",
+  "country": "VA",
+  "latitude": 41.9,
+  "longitude": 12.45,
+  "zone": "Europe/Vatican",
+  "isCoastal": false
+ }
+]

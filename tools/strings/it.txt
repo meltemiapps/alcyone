@@ -1,0 +1,131 @@
+%lld Beaufort
+Aggiungi una sveglia
+Sveglia
+Sveglie
+Le sveglie arrivano come notifiche. La modalità silenziosa e le full immersion possono silenziarle.
+Alcyone non raccoglie nulla.
+Giorni dell’alcione
+Alcyone è software libero. Puoi usarlo, studiarlo, condividerlo e modificarlo secondo la GNU General Public License, versione 3 o successiva.
+Alcione aspetta ancora. Sta’ lontano dalle coste esposte e dal mare aperto.
+Un giorno dell’alcione
+Una sveglia nelle ore di silenzio aspetta che finiscano.
+Almeno 60% di cielo aperto
+Vicino al mare il vento pesa di più nel punteggio.
+Giorno calmo nelle previsioni
+Indice di calma
+Annulla
+Controlla ora questa app
+Controlla le condizioni di oggi
+Scegli un luogo
+Chiudi
+Quasi, ma manca ancora qualcosa. Scegli un posto riparato e soleggiato.
+Condizioni
+Paese o luogo
+Conta i giorni che mancano ai giorni dell’alcione e quelli che passano.
+Dati di MET Norway, CC BY 4.0
+Giorno %lld di %lld
+Giorni prima: %lld
+Giorni mancanti: %lld
+Elimina sveglia
+Inserisci a mano
+Inserisci le condizioni di oggi sul tuo iPhone.
+Inserisci quello che vedi fuori o attiva le previsioni. Il punteggio è calcolato su questo dispositivo.
+Ogni giorno dell’alcione
+Primo giorno dell’alcione
+Segui nella schermata di blocco
+Dalle
+Licenza GPLv3 inclusa
+Feedback aptico
+Qui le date seguono la leggenda e il Sole, non il clima locale.
+Massima
+Massima almeno %@, minima almeno %@
+Quanta calma c’è oggi?
+Quanto oggi somiglia a un giorno dell’alcione.
+Se manca la lingua del dispositivo
+Ad Atene giorni calmi e miti come questi arrivano circa 13 volte per inverno, tra il 15 dicembre e il 15 febbraio.
+Martin pescatore
+Lingua
+Ultimo giorno dell’alcione
+Lascia che il martin pescatore ti dica quando iniziano i giorni dell’alcione.
+Licenza: GPLv3
+Vento leggero, cielo aperto e aria mite. Una buona giornata per la costa o una passeggiata.
+La posizione è disattivata per questa app. Puoi attivarla nell’app Impostazioni o scegliere un luogo qui sotto.
+Minima
+Quasi calmo
+Richiede le previsioni. Il piano si rinnova ogni volta che apri l’app.
+Prossima sveglia
+Nessun account, nessuna pubblicità, nessuna analisi e nessun tracciamento. Luogo, sveglie e note restano sui tuoi dispositivi.
+Nessun codice di tracciamento noto trovato
+A nord di Atene l’app abbassa le soglie di temperatura con la latitudine. È una nostra stima.
+Le notifiche sono disattivate, quindi le sveglie non possono suonare.
+All’inizio è disattivato. Se lo attivi, questo dispositivo interroga direttamente MET Norway inviando il luogo arrotondato a circa un chilometro. MET Norway vede anche il tuo indirizzo IP, come ogni sito web.
+Apri Impostazioni
+Luogo
+Pressione
+Privacy
+Il manifesto della privacy dichiara nessun tracciamento e nessun dato raccolto
+Ore di silenzio
+Letta una volta, arrotondata a circa un chilometro e conservata su questo dispositivo.
+Rimuovi dalla schermata di blocco
+Come il dispositivo
+Come l’app
+Salva
+Imposta le sveglie sul tuo iPhone.
+Impostazioni
+Silenzioso
+Cielo
+Suono
+Fonti
+Storie
+Suono di sistema
+Ti dice le date dei prossimi giorni dell’alcione nel tuo luogo.
+Temperatura
+Quella stagione è aperta ora.
+Arrivano i giorni dell’alcione
+Sono arrivati i giorni dell’alcione
+L’app usa internet solo se attivi le previsioni. In quel caso interroga direttamente MET Norway.
+Le previsioni non sono arrivate.
+La leggenda appartiene ai mari greci. Giorni invernali calmi visitano anche altre coste del Mediterraneo, ma senza date fisse.
+Le soglie vengono da uno studio del 2025 su 54 inverni ad Atene.
+Ora
+Oggi
+Condizioni di oggi
+La tradizione conta sette giorni prima del solstizio e sette dopo.
+Riprova
+Instabile
+Alle
+Usa la mia posizione
+Mitezza
+Onde
+Previsioni del tempo
+Che cosa conta come giorno dell’alcione
+Quando
+Quando sono i giorni dell’alcione?
+Vento
+Vento fino a 2 Beaufort
+Solstizio d’inverno
+Non è stato possibile salvare le modifiche.
+La tua posizione non è stata trovata. Scegli un luogo qui sotto.
+---
+Alcione e Ceice
+Alcione, figlia di Eolo, custode dei venti, amava Ceice, re di Trachis. Lui salpò per consultare un oracolo e una tempesta affondò la sua nave.
+Un sogno le mostrò la sua morte. Corse alla riva, lo trovò tra le onde e si gettò verso di lui. Gli dèi ebbero pietà e fecero di entrambi due martin pescatori.
+Quattordici giorni di calma
+Il poeta Simonide e poi Aristotele scrissero che il mare si calma sette giorni prima del solstizio d’inverno e sette dopo, mentre l’alcione nidifica.
+Ovidio ne diede la ragione: Eolo trattiene i venti perché il nido della figlia galleggi sicuro. Ancora oggi i «giorni dell’alcione» indicano un tempo di pace.
+Che cosa dice il meteo
+D’inverno l’alta pressione si stabilisce a volte sulla Grecia. Il vento cala, il cielo si apre e i pomeriggi diventano miti, spesso per uno o tre giorni.
+Tra il 1970 e il 2024 Atene ha avuto circa 13 giorni così per inverno. Alcuni inverni ne hanno portati molti meno e gennaio ne ha avuti di più. Non seguono una data fissa.
+Il martin pescatore
+Il martin pescatore comune, Alcedo atthis, è lungo circa 17 centimetri. Osserva da un ramo basso, poi si tuffa per catturare piccoli pesci.
+In realtà nidifica in primavera, in un tunnel nella riva di un fiume, non sul mare d’inverno. Nei mesi freddi molti si spostano verso foci e coste riparate.
+Alcione nel cielo
+Alcione è anche la stella più luminosa delle Pleiadi, un ammasso nel Toro. Prende il nome da un’altra Alcione, figlia di Atlante.
+Nei giorni dell’alcione le Pleiadi stanno alte nel cielo serale d’Europa. Si vedono senza telescopio, anche da molte città.
+Dove andare
+Scegli una baia rivolta a sud, un porto o un teatro antico al riparo dal vento del nord. In Grecia pensa all’Attica, all’Argolide, al sud di Creta e a Rodi.
+Per i martin pescatori prova la mattina presto foci tranquille, lagune e canali. Mantieni la distanza, resta fermo e non avvicinarti mai a un nido.
+Buone abitudini
+Controlla le previsioni ufficiali prima di partire. Una mattina calma può diventare ventosa nel pomeriggio, e il mare resta freddo anche quando il Sole scalda.
+Porta un indumento caldo e acqua, e torna prima del tramonto, che arriva presto. Non nuotare e non navigare da solo, e lascia la riva come l’hai trovata.
+Alcyone legge la tua posizione una volta per scegliere il luogo più vicino. Viene arrotondata a circa un chilometro e resta su questo dispositivo, a meno che tu non attivi le previsioni.

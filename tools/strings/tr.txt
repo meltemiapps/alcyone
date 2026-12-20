@@ -1,0 +1,131 @@
+%lld bofor
+Alarm ekle
+Alarm
+Alarmlar
+Alarmlar bildirim olarak gelir. Sessiz mod ve Odak onların sesini kapatabilir.
+Alcyone hiçbir şey toplamaz.
+Alkyone günleri
+Alcyone özgür yazılımdır. GNU General Public License sürüm 3 veya sonrası uyarınca kullanabilir, inceleyebilir, paylaşabilir ve değiştirebilirsiniz.
+Alkyone hâlâ bekliyor. Açık kıyılardan ve açık denizden uzak durun.
+Alkyone günü
+Sessiz saatlere denk gelen alarm, bu saatlerin bitmesini bekler.
+En az %60 açık gökyüzü
+Deniz kıyısında rüzgâr puanda daha ağır basar.
+Tahminde sakin gün
+Sakinlik puanı
+Vazgeç
+Bu uygulamayı şimdi denetle
+Bugünün koşullarına bak
+Bir yer seçin
+Kapat
+Neredeyse oldu ama hâlâ bir şey eksik. Korunaklı ve güneşli bir yer seçin.
+Koşullar
+Ülke veya yer
+Alkyone günlerine kadar ve bu günler boyunca gün sayar.
+Veriler: MET Norway, CC BY 4.0
+Gün %lld / %lld
+Kaç gün önce: %lld
+Kalan gün: %lld
+Alarmı sil
+Elle gir
+Bugünün koşullarını iPhone aygıtınızda girin.
+Dışarıda gördüğünüzü girin veya tahmini açın. Puan bu aygıtta hesaplanır.
+Her Alkyone günü
+İlk Alkyone günü
+Kilitli ekranda izle
+Başlangıç
+GPLv3 lisansı ekli
+Dokunuş
+Burada tarihler yerel iklimi değil, efsaneyi ve Güneş'i izler.
+En yüksek
+En yüksek en az %@, en düşük en az %@
+Bugün ne kadar sakin?
+Bugünün bir Alkyone gününe ne kadar yakın olduğu.
+Aygıtın dili yoksa
+Atina'da böyle sakin ve ılık günler bir kışta yaklaşık 13 kez, 15 Aralık ile 15 Şubat arasında görülür.
+Yalıçapkını
+Dil
+Son Alkyone günü
+Alkyone günlerinin ne zaman başladığını yalıçapkını size söylesin.
+Lisans: GPLv3
+Hafif rüzgâr, açık gökyüzü ve ılık hava. Kıyı ya da yürüyüş için iyi bir gün.
+Bu uygulama için konum kapalı. Ayarlar'dan açın veya aşağıdan bir yer seçin.
+En düşük
+Neredeyse sakin
+Tahmin gerekir. Plan, uygulamayı her açışınızda yenilenir.
+Sonraki alarm
+Hesap yok, reklam yok, analiz yok, izleme yok. Yeriniz, alarmlarınız ve notlarınız aygıtlarınızda kalır.
+Bilinen bir izleme kodu bulunmadı
+Atina'nın kuzeyinde uygulama sıcaklık sınırlarını enleme göre düşürür. Bu bizim kendi tahminimizdir.
+Bildirimler kapalı olduğundan alarmlar çalamaz.
+Başlangıçta kapalıdır. Açıkken bu aygıt doğrudan MET Norway'e sorar ve yeri yaklaşık bir kilometreye yuvarlayarak gönderir. MET Norway, her web sitesi gibi IP adresinizi de görür.
+Ayarları Aç
+Yer
+Basınç
+Gizlilik
+Gizlilik bildirimi izleme olmadığını ve veri toplanmadığını belirtir
+Sessiz saatler
+Bir kez okunur, yaklaşık bir kilometreye yuvarlanır ve bu aygıtta tutulur.
+Kilitli ekrandan kaldır
+Aygıtla aynı
+Uygulamayla aynı
+Kaydet
+Alarmları iPhone aygıtınızda kurun.
+Ayarlar
+Sessiz
+Gökyüzü
+Ses
+Kaynaklar
+Öyküler
+Sistem sesi
+Bulunduğunuz yer için sonraki Alkyone günlerinin tarihlerini söyler.
+Sıcaklık
+O dönem şu anda sürüyor.
+Alkyone günleri yaklaşıyor
+Alkyone günleri geldi
+Uygulama interneti yalnızca tahmini açarsanız kullanır. O zaman doğrudan MET Norway'e sorar.
+Tahmin ulaşmadı.
+Efsane Yunan denizlerine aittir. Sakin kış günleri başka Akdeniz kıyılarında da olur, ama belirli tarihlerde değil.
+Sınırlar, Atina'daki 54 kışı inceleyen 2025 tarihli bir çalışmadan alınmıştır.
+Saat
+Bugün
+Bugünün koşulları
+Gelenek, gündönümünden önce yedi, sonra yedi gün sayar.
+Yeniden dene
+Kararsız
+Bitiş
+Konumumu kullan
+Ilıklık
+Dalgalar
+Hava tahmini
+Alkyone günü ne demektir
+Ne zaman
+Alkyone günleri ne zaman?
+Rüzgâr
+Rüzgâr en çok 2 bofor
+Kış gündönümü
+Değişiklikleriniz kaydedilemedi.
+Konumunuz bulunamadı. Aşağıdan bir yer seçin.
+---
+Alkyone ve Keyks
+Rüzgârların bekçisi Aiolos'un kızı Alkyone, Trakhis kralı Keyks'i severdi. Keyks bir kâhine danışmak için denize açıldı ve bir fırtına gemisini batırdı.
+Bir düş, Alkyone'ye onun ölümünü gösterdi. Kıyıya koştu, onu dalgaların arasında buldu ve ona doğru atıldı. Tanrılar acıdı ve ikisini de yalıçapkınına dönüştürdü.
+On dört sakin gün
+Ozan Simonides ve daha sonra Aristoteles, yalıçapkını yuvadayken denizin kış gündönümünden önce yedi, sonra yedi gün durulduğunu yazdı.
+Nedenini Ovidius anlattı: Aiolos, kızının yuvası güvenle yüzebilsin diye rüzgârlarını tutar. Bugün de “Alkyone günleri” barış zamanı demektir.
+Hava ne söylüyor
+Kışın yüksek basınç bazen Yunanistan'ın üzerine yerleşir. Rüzgâr düşer, gökyüzü açılır ve öğleden sonraları ılır, çoğu kez bir ile üç gün boyunca.
+1970 ile 2024 arasında Atina'da bir kışta yaklaşık 13 böyle gün yaşandı. Kimi kışlar çok daha azını getirdi, en çoğu ocak ayındaydı. Belirli bir tarihleri yoktur.
+Yalıçapkını
+Yalıçapkını, Alcedo atthis, yaklaşık 17 santimetre uzunluğundadır. Alçak bir daldan gözler, sonra küçük balıklar için suya dalar.
+Aslında kış denizinde değil, ilkbaharda bir ırmak kıyısındaki tünelde yuvalar. Soğuk aylarda birçoğu ırmak ağızlarına ve korunaklı kıyılara geçer.
+Gökyüzünde Alkyone
+Alkyone aynı zamanda Boğa'daki Ülker kümesinin en parlak yıldızıdır. Adını başka bir Alkyone'den, Atlas'ın bir kızından alır.
+Alkyone günlerinde Ülker, Avrupa'nın akşam göğünde yüksekte durur. Teleskopsuz, birçok kentten bile görülür.
+Nereye gitmeli
+Güneye bakan bir koy, bir liman ya da kuzey rüzgârından korunan eski bir tiyatro seçin. Yunanistan'da Attika, Argolis, Güney Girit ve Rodos'u düşünün.
+Yalıçapkını için sabah erken saatte sessiz ırmak ağızlarını, lagünleri ve kanalları deneyin. Uzak durun, kıpırdamayın ve yuvaya asla yaklaşmayın.
+İyi alışkanlıklar
+Yola çıkmadan önce resmî tahmine bakın. Sakin bir sabah öğleden sonra rüzgârlı olabilir ve Güneş ısıtsa bile deniz soğuk kalır.
+Yanınıza sıcak tutan bir giysi ve su alın, erken gün batımından önce dönün. Tek başınıza yüzmeyin veya yelken açmayın ve kıyıyı bulduğunuz gibi bırakın.
+Alcyone en yakın yeri seçmek için konumunuzu bir kez okur. Konum yaklaşık bir kilometreye yuvarlanır ve tahmini açmadığınız sürece bu aygıtta kalır.

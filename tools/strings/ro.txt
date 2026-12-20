@@ -1,0 +1,131 @@
+%lld pe scara Beaufort
+Adaugă o alarmă
+Alarmă
+Alarme
+Alarmele sosesc ca notificări. Modul Silențios și Concentrare le pot opri sunetul.
+Alcyone nu colectează nimic.
+Zilele alcionice
+Alcyone este software liber. Îl puteți folosi, studia, distribui și modifica conform GNU General Public License, versiunea 3 sau mai nouă.
+Alcyone încă așteaptă. Feriți-vă de țărmurile expuse și de largul mării.
+O zi alcionică
+O alarmă din orele de liniște așteaptă până se încheie.
+Cel puțin 60% cer deschis
+La mare, vântul cântărește mai mult în scor.
+Zi calmă în prognoză
+Scor de calm
+Anulează
+Verifică aplicația acum
+Vezi condițiile de azi
+Alegeți un loc
+Închide
+Aproape, dar încă lipsește ceva. Alegeți un loc adăpostit și însorit.
+Condiții
+Țară sau loc
+Numără zilele până la zilele alcionice și pe parcursul lor.
+Date de la MET Norway, CC BY 4.0
+Ziua %lld din %lld
+Zile înainte: %lld
+Zile rămase: %lld
+Șterge alarma
+Introdu manual
+Introduceți condițiile de azi pe iPhone.
+Introduceți ce vedeți afară sau porniți prognoza. Scorul este calculat pe acest dispozitiv.
+Fiecare zi alcionică
+Prima zi alcionică
+Urmărește pe ecranul blocat
+De la
+Licența GPLv3 este inclusă
+Feedback haptic
+Aici datele urmează legenda și Soarele, nu clima locală.
+Maxima
+Maxima de cel puțin %@, minima de cel puțin %@
+Cât de calm este azi?
+Cât de aproape este ziua de azi de o zi alcionică.
+Dacă lipsește limba dispozitivului
+La Atena, astfel de zile calme și blânde vin de vreo 13 ori pe iarnă, între 15 decembrie și 15 februarie.
+Pescăraș
+Limbă
+Ultima zi alcionică
+Lăsați pescărașul să vă spună când încep zilele alcionice.
+Licență: GPLv3
+Vânt slab, cer deschis și aer blând. O zi bună pentru țărm sau pentru o plimbare.
+Localizarea este oprită pentru această aplicație. O puteți porni în aplicația Configurări sau puteți alege un loc mai jos.
+Minima
+Aproape calm
+Are nevoie de prognoză. Planul se reînnoiește de fiecare dată când deschideți aplicația.
+Următoarea alarmă
+Fără conturi, fără reclame, fără analize și fără urmărire. Locul, alarmele și notele rămân pe dispozitivele dumneavoastră.
+Nu s-a găsit niciun cod de urmărire cunoscut
+La nord de Atena, aplicația coboară pragurile de temperatură în funcție de latitudine. Este estimarea noastră.
+Notificările sunt oprite, deci alarmele nu pot suna.
+Oprită la început. Când este pornită, acest dispozitiv întreabă direct MET Norway și trimite locul rotunjit la aproximativ un kilometru. MET Norway vede și adresa IP, ca orice site web.
+Deschide Configurări
+Loc
+Presiune
+Confidențialitate
+Manifestul de confidențialitate declară că nu există urmărire și nici date colectate
+Ore de liniște
+Citită o singură dată, rotunjită la aproximativ un kilometru și păstrată pe acest dispozitiv.
+Elimină de pe ecranul blocat
+Ca dispozitivul
+Ca aplicația
+Salvează
+Setați alarmele pe iPhone.
+Configurări
+Silențios
+Cer
+Sunet
+Surse
+Povești
+Sunet de sistem
+Vă spune datele următoarelor zile alcionice în locul dumneavoastră.
+Temperatură
+Acel sezon este în curs acum.
+Se apropie zilele alcionice
+Au sosit zilele alcionice
+Aplicația folosește internetul doar dacă porniți prognoza. Atunci întreabă direct MET Norway.
+Prognoza nu a sosit.
+Legenda aparține mărilor grecești. Zile calme de iarnă apar și pe alte țărmuri mediteraneene, dar nu la date fixe.
+Pragurile provin dintr-un studiu din 2025 despre 54 de ierni la Atena.
+Ora
+Azi
+Condițiile de azi
+Tradiția numără șapte zile înainte de solstițiu și șapte după.
+Încearcă din nou
+Instabil
+Până la
+Folosește localizarea mea
+Căldură
+Valuri
+Prognoza meteo
+Ce înseamnă o zi alcionică
+Când
+Când sunt zilele alcionice?
+Vânt
+Vânt de cel mult 2 pe scara Beaufort
+Solstițiul de iarnă
+Modificările nu au putut fi salvate.
+Localizarea nu a fost găsită. Alegeți un loc mai jos.
+---
+Alcyone și Ceix
+Alcyone, fiica lui Eol, păzitorul vânturilor, îl iubea pe Ceix, regele din Trahis. El a pornit pe mare să întrebe un oracol, iar o furtună i-a scufundat corabia.
+Un vis i-a arătat moartea lui. A alergat la țărm, l-a găsit în valuri și s-a aruncat spre el. Zeii s-au îndurat și i-au prefăcut pe amândoi în pescărași.
+Paisprezece zile calme
+Poetul Simonide și mai târziu Aristotel au scris că marea se liniștește șapte zile înainte de solstițiul de iarnă și șapte zile după, cât timp pescărașul cuibărește.
+Ovidiu a dat explicația: Eol își ține vânturile în frâu pentru ca cuibul fiicei sale să plutească în siguranță. Și azi „zilele alcionice” înseamnă un timp de pace.
+Ce spune vremea
+Iarna, presiunea ridicată se așază uneori peste Grecia. Vântul scade, cerul se limpezește, iar după-amiezile devin blânde, adesea timp de una până la trei zile.
+Între 1970 și 2024, Atena a avut vreo 13 astfel de zile pe iarnă. Unele ierni au adus mult mai puține, iar ianuarie a avut cele mai multe. Nu au o dată fixă.
+Pescărașul
+Pescărașul albastru, Alcedo atthis, are vreo 17 centimetri lungime. Pândește de pe o creangă joasă, apoi plonjează după pești mici.
+De fapt cuibărește primăvara, într-un tunel în malul unui râu, nu pe marea de iarnă. În lunile reci, multe păsări se mută la gurile râurilor și pe țărmuri adăpostite.
+Alcyone pe cer
+Alcyone este și cea mai strălucitoare stea din Pleiade, un roi din Taur. Poartă numele altei Alcyone, o fiică a lui Atlas.
+În zilele alcionice, Pleiadele stau sus pe cerul de seară al Europei. Se văd fără telescop, chiar și din multe orașe.
+Unde să mergeți
+Alegeți un golf orientat spre sud, un port sau un teatru antic ferit de vântul de nord. În Grecia, gândiți-vă la Attica, Argolida, sudul Cretei și Rodos.
+Pentru pescărași, încercați dimineața devreme gurile liniștite ale râurilor, lagunele și canalele. Păstrați distanța, stați nemișcați și nu vă apropiați niciodată de un cuib.
+Obiceiuri bune
+Consultați prognoza oficială înainte de drum. O dimineață calmă poate deveni vântoasă după-amiaza, iar marea rămâne rece chiar și când Soarele încălzește.
+Luați o haină călduroasă și apă și întoarceți-vă înainte de apusul timpuriu. Nu înotați și nu navigați singuri și lăsați țărmul așa cum l-ați găsit.
+Alcyone vă citește poziția o singură dată pentru a alege cel mai apropiat loc. Este rotunjită la aproximativ un kilometru și rămâne pe acest dispozitiv, dacă nu porniți prognoza.
