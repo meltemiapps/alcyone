@@ -125,10 +125,13 @@ final class FlowTests: XCTestCase {
         for s in sections { go(s); shot("large-\(s)") }
     }
 
-    func testSampleContentInGreek() {
-        launch("el", more: ["-demo"])
-        for s in sections { go(s); shot("demo-\(s)") }
-        go("alarms"); see(id("next-alarm")); see(id("alarm-solstice"))
-        go("stories"); tap("story-bird"); sleep(1); shot("demo-story")
+    /// Sample weather and alarms, in both main languages. scripts/store-shots.sh uses these pictures for the App Store.
+    func testSampleContentInGreekAndEnglish() {
+        for l in ["el", "en"] {
+            launch(l, more: ["-demo"])
+            for s in sections { go(s); sleep(1); shot("\(l)-\(s)") }
+            go("alarms"); see(id("next-alarm")); see(id("alarm-solstice"))
+            go("stories"); tap("story-bird"); sleep(1); shot("\(l)-story")
+        }
     }
 }
