@@ -1,0 +1,165 @@
+{
+ "sections": [
+  {
+   "id": "about",
+   "title": "Las Siete Hermanas",
+   "paragraphs": [
+    "Las Pléyades, Messier 45, son un cúmulo joven de más de mil estrellas, a unos 444 años luz, en Tauro. Se formaron juntas hace unos 100 millones de años, mucho después de la aparición de los dinosaurios.",
+    "Alcíone, η Tauri, es la más brillante. Es una gigante caliente, blanca azulada, con compañeras más débiles. A su alrededor brillan Atlas, Electra, Maya, Mérope, Taygeta, Pléyone, Celeno y Astérope.",
+    "La neblina azul no es un resto del nacimiento de las estrellas. El cúmulo atraviesa una nube de polvo que no tiene nada que ver con él, y el polvo refleja la luz azul de las estrellas más brillantes."
+   ]
+  },
+  {
+   "id": "find",
+   "title": "Cómo encontrarlas",
+   "paragraphs": [
+    "Busca el Cinturón de Orión, las tres estrellas en fila. Desde el hemisferio norte, sigue su línea hacia arriba y a la derecha hasta la anaranjada Aldebarán, en la V de las Híades. Avanza unos dos tercios más de esa distancia y llegarás a un pequeño cazo de estrellas, como de niebla: las Pléyades.",
+    "El cúmulo mide unos 2°, cuatro veces la Luna llena. Un puño con el brazo extendido cubre unos 10°."
+   ]
+  },
+  {
+   "id": "when",
+   "title": "Cuándo mirar",
+   "paragraphs": [
+    "Desde Europa salen por el noreste en las noches de otoño, están altas en el sur hacia medianoche a finales de noviembre y se ponen por el oeste en las noches de primavera. Durante los días de Alcíone están en lo más alto hacia las 22:00.",
+    "Desde mediados de abril hasta principios de junio se pierden en el resplandor del Sol. Vuelven antes del alba en junio. Los campesinos de la antigua Grecia esperaban esa vuelta matinal.",
+    "Se ven desde casi toda la Tierra, desde el Ártico hasta unos 66° sur."
+   ]
+  },
+  {
+   "id": "eye",
+   "title": "A simple vista y con prismáticos",
+   "paragraphs": [
+    "Casi todo el mundo ve seis o siete estrellas. En una noche oscura y limpia, con buena vista, puedes contar una docena. Mira un poco hacia un lado del cúmulo: el borde de la vista es más sensible a la luz débil.",
+    "Los prismáticos, 7×50 o 10×50, dan la mejor vista de todas. Muestran docenas de estrellas blancas azuladas en un solo campo. Un telescopio a pocos aumentos muestra más estrellas, pero rara vez el cúmulo entero. El débil brillo alrededor de Mérope necesita cielo oscuro y ópticas limpias."
+   ]
+  },
+  {
+   "id": "gear",
+   "title": "Qué llevar",
+   "paragraphs": [
+    "Un móvil en un trípode, en modo noche, capta el cúmulo en 10 a 30 segundos. Usa el teleobjetivo si lo tiene.",
+    "Con una cámara, un objetivo de 135 a 300 mm encuadra el cúmulo entre las estrellas de Tauro. Un pequeño refractor de 400 a 600 mm, f/5 a f/6, llena el encuadre con el cúmulo y su polvo azul.",
+    "Para más de unos segundos necesitas una montura con seguimiento: un star tracker para objetivos, una montura ecuatorial para telescopios, alineada con el polo. Lleva calentador antirrocío, baterías de repuesto, ropa de abrigo y una linterna roja."
+   ]
+  },
+  {
+   "id": "settings",
+   "title": "Ajustes de la cámara",
+   "paragraphs": [
+    "Dispara en RAW. Enfoca a mano en la vista en directo, ampliando sobre Alcíone, o con una máscara de Bahtinov. Pon ISO 800 a 1600 en la mayoría de las cámaras. Abre el diafragma del todo, o ciérralo un paso si las estrellas brillantes se ven hinchadas.",
+    "Sin seguimiento, mantén cada toma por debajo de 500 dividido entre la focal por el factor de recorte: unos 10 segundos a 50 mm en formato completo. Luego haz muchas tomas y apílalas.",
+    "Con seguimiento, haz tomas de 60 a 180 segundos. De dos a cuatro horas en total sacan la nebulosa; ocho o más muestran el polvo alrededor del cúmulo. Toma también darks, flats y bias, y haz dithering entre tomas.",
+    "Basta una cámara normal, sin modificar: la nebulosa refleja luz azul de estrellas, no brilla en el rojo del hidrógeno. Los filtros de banda estrecha no ayudan, y los filtros contra la contaminación lumínica pueden apagar el azul."
+   ]
+  },
+  {
+   "id": "sky",
+   "title": "Cielo y condiciones",
+   "paragraphs": [
+    "La oscuridad es lo que más cuenta. Aléjate de las luces de la ciudad, si puedes a un lugar oscuro de clase Bortle 1 a 4. Fotografía cuando la Luna se haya puesto: el planificador de arriba muestra las horas.",
+    "Espera a que el cúmulo esté al menos a 30° de altura, donde hay menos aire entre tú y las estrellas. Para este polvo débil, la transparencia, un cielo limpio y seco, cuenta más que la estabilidad del aire.",
+    "El tiempo tranquilo y de altas presiones de los días de Alcíone trae a menudo noches quietas, despejadas y muy transparentes. Vigila el rocío y la escarcha en el objetivo después de medianoche."
+   ]
+  },
+  {
+   "id": "processing",
+   "title": "Procesado",
+   "paragraphs": [
+    "Apila las tomas con Siril, que es gratuito y de código abierto, o con DeepSkyStacker. Quita el degradado que deja el brillo del cielo y luego calibra el color.",
+    "Estira el histograma con suavidad para que crezcan los halos azules sin quemar Alcíone ni las demás estrellas brillantes. Una ligera reducción de estrellas evita que el cúmulo parezca abarrotado."
+   ]
+  },
+  {
+   "id": "moon",
+   "title": "La Luna entre las hermanas",
+   "paragraphs": [
+    "De 2023 a 2029 la Luna pasa por delante de las Pléyades cada mes, en algún lugar de la Tierra. Ver cómo las estrellas se apagan tras su borde oscuro es un espectáculo con prismáticos y un buen tema a 300 a 600 mm con tomas cortas.",
+    "La lista de abajo muestra los próximos pasos cercanos, vistos desde tu lugar."
+   ]
+  },
+  {
+   "id": "myth",
+   "title": "Las hijas de Atlas",
+   "paragraphs": [
+    "En el mito griego las Pléyades eran las siete hijas del titán Atlas y de la oceánide Pléyone. El cazador Orión las persiguió durante años, hasta que Zeus las convirtió en palomas y luego en estrellas. Orión todavía las sigue por el cielo.",
+    "Esta Alcíone es una de las Pléyades, amada por Poseidón. No es la hija de Eolo que se convirtió en martín pescador, aunque las dos comparten el nombre.",
+    "¿Por qué vemos seis estrellas y no siete? Un relato dice que Mérope se esconde avergonzada, porque solo ella se casó con un mortal, Sísifo. Otro dice que Electra se cubrió la cara cuando cayó Troya."
+   ]
+  },
+  {
+   "id": "history",
+   "title": "A lo largo de la historia",
+   "paragraphs": [
+    "El disco celeste de Nebra, enterrado en Alemania hace unos 3600 años, muestra un grupo apretado de siete puntos de oro. Se suele leer como las Pléyades, y es una de las imágenes del cielo más antiguas que se conocen.",
+    "Hesíodo decía a los campesinos que empezaran la siega cuando las Pléyades salen al alba y que araran cuando se ponen. Homero las puso en el escudo de Aquiles, y Ulises las miraba mientras gobernaba su balsa hacia casa.",
+    "Galileo dibujó 36 de sus estrellas en 1610 con su primer telescopio. Charles Messier las añadió a su catálogo en 1769. En 1846 Johann Mädler pensó que Alcíone podía ser el centro de la Vía Láctea, y no lo es.",
+    "En Japón el cúmulo se llama Subaru. Para los maoríes de Nueva Zelanda su salida a mediados de su invierno, Matariki, abre el año nuevo."
+   ]
+  }
+ ],
+ "stars": {
+  "Alcyone": "La más brillante del cúmulo, una gigante caliente a unos 444 años luz, con compañeras más débiles muy cerca.",
+  "Atlas": "El padre de las hermanas, al este de Alcíone y junto a Pléyone. Es una estrella doble muy cerrada, que solo se separa con instrumentos especiales.",
+  "Electra": "Se dice que es la Pléyade perdida, que se cubrió la cara cuando cayó Troya. A su alrededor hay polvo débil.",
+  "Maia": "La hermana mayor y madre de Hermes. La nebulosa de Maya, NGC 1432, es el polvo que la rodea.",
+  "Merope": "La ilumina el jirón de polvo más brillante, la nebulosa de Mérope, NGC 1435, que descubrió Wilhelm Tempel en 1859. Junto a la estrella está IC 349, que descubrió E. E. Barnard en 1890.",
+  "Taygeta": "Dio su nombre al monte Taigeto, sobre Esparta. Una estrella doble cerrada.",
+  "Pleione": "La madre de las hermanas. Una estrella que gira tan deprisa que lanza anillos de gas, por eso su brillo cambia con los años.",
+  "Celaeno": "Una de las hermanas más débiles, en el borde occidental del cúmulo.",
+  "Asterope": "También llamada Estérope. Con prismáticos forma pareja con 22 Tauri, su débil vecina."
+ },
+ "story": [
+  {
+   "image": "story-2-departure",
+   "title": "El rey se marcha",
+   "text": "Ceix, rey de Traquis, inquieto por malos presagios, decidió cruzar el mar hasta el oráculo de Apolo en Claros. Su esposa Alcíone, hija de Eolo, el guardián de los vientos, le suplicó que se quedara. Sabía lo furiosos que podían ser los vientos de su padre. Él prometió volver antes de que la Luna estuviera llena dos veces."
+  },
+  {
+   "image": "story-1-wilson",
+   "title": "La tormenta",
+   "text": "Aquella noche el mar se levantó. Olas negras rompían sobre la cubierta, y los relámpagos mostraban el miedo de los marineros. Alcíone, en la orilla, miró las velas hasta que desaparecieron."
+  },
+  {
+   "image": "story-4-wreck",
+   "title": "El naufragio",
+   "text": "El mástil se rompió y el barco se hundió. Mientras se ahogaba, Ceix llamaba a Alcíone por su nombre y pedía a las olas que llevaran su cuerpo hasta ella, para que pudiera enterrarlo."
+  },
+  {
+   "image": "story-3-juno",
+   "title": "Las plegarias",
+   "text": "Alcíone no sabía nada. Cada día quemaba incienso a Juno y rezaba por el regreso de su marido. Juno no soportaba plegarias por un hombre ya muerto, y envió a su mensajera Iris a la cueva del Sueño."
+  },
+  {
+   "image": "story-5-morpheus",
+   "title": "El sueño",
+   "text": "El Sueño envió a su hijo Morfeo, que puede tomar cualquier forma humana. Llegó al lecho de Alcíone con la figura de Ceix, pálido y chorreando agua de mar, y le dijo que había muerto en la tormenta."
+  },
+  {
+   "image": "story-7-shore",
+   "title": "La orilla",
+   "text": "Al alba Alcíone corrió a la orilla, al lugar donde lo había visto por última vez. Algo flotaba sobre las olas. Al acercarse lo reconoció: era el cuerpo de Ceix."
+  },
+  {
+   "image": "story-8-metamorphosis",
+   "title": "Alas",
+   "text": "Saltó al rompeolas, y al saltar voló con alas nuevas, llorando como un pájaro. Llegó hasta él y lo cubrió con sus alas. Los dioses se apiadaron y los convirtieron a los dos en martines pescadores."
+  },
+  {
+   "image": "kingfisher",
+   "title": "Los días de Alcíone",
+   "text": "Su amor siguió vivo. Cada invierno, durante siete días, el alción se posa en su nido sobre el mar en calma. Su padre Eolo retiene los vientos para protegerla. Son los días de Alcíone, los días del alción, alrededor del solsticio de invierno."
+  }
+ ],
+ "names": {
+  "Alcyone": "Alcíone",
+  "Atlas": "Atlas",
+  "Electra": "Electra",
+  "Maia": "Maya",
+  "Merope": "Mérope",
+  "Taygeta": "Taygeta",
+  "Pleione": "Pléyone",
+  "Celaeno": "Celeno",
+  "Asterope": "Astérope"
+ }
+}

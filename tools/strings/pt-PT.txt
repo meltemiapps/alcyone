@@ -106,6 +106,62 @@ Vento até 2 Beaufort
 Solstício de inverno
 Não foi possível guardar as alterações.
 A sua localização não foi encontrada. Escolha um lugar abaixo.
+%@ iluminada, a %@ de Alcíone
+%@ iluminada, abaixo do horizonte
+%@ a %@
+%lld mm
+%lld de %lld
+Uma noite esplêndida: escura, sem Lua e com as irmãs no alto.
+Uma boa noite para as Plêiades.
+Segundo Ovídio, Metamorfoses, livro 11
+Alcíone e Ceix
+Melhor para fotografias
+Melhor para fotografias: %@
+Enquadramento da câmara
+Céu escuro
+Campo de %@ × %@. Sem seguimento, até %@ s por exposição.
+Encontre, observe e fotografe as Sete Irmãs
+Como encontrar as Plêiades
+Do Cinturão de Orion até Aldebarã e depois até às irmãs.
+Formato completo
+Híades
+Magnitude %@
+Lua
+A Lua perto das Plêiades
+Nomes
+Noite seguinte
+Não há horas escuras sem Lua
+Nenhum
+Norte em cima, leste à esquerda, como no céu. Belisque para ampliar.
+Não visível daqui
+Cinturão de Orion
+Telemóvel
+Imagens e dados
+Noite anterior
+Nasce
+Sensor
+Põe-se
+Mapa estelar
+Mapa estelar das Plêiades
+Toque numa estrela para ler sobre ela.
+A Lua ilumina o céu. Bom para os olhos, difícil para a poeira ténue.
+As Plêiades
+As Plêiades estão demasiado perto do Sol para serem vistas.
+As Plêiades nunca nascem aqui.
+As Plêiades esta noite
+As nove estrelas
+Esta noite o céu não fica totalmente escuro.
+A história em imagens
+Esta noite
+Visível daqui
+leste
+norte
+nordeste
+noroeste
+sul
+sudeste
+sudoeste
+oeste
 ---
 Alcíone e Ceíce
 Alcíone, filha de Éolo, guardião dos ventos, amava Ceíce, rei de Tráquis. Ele partiu por mar para consultar um oráculo e uma tempestade afundou o seu navio.

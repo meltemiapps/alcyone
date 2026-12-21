@@ -106,6 +106,62 @@ Vent jusqu’à 2 Beaufort
 Solstice d’hiver
 Vos modifications n’ont pas pu être enregistrées.
 Votre position est introuvable. Choisissez un lieu ci-dessous.
+éclairée à %@, à %@ d’Alcyone
+éclairée à %@, sous l’horizon
+de %@ à %@
+%lld mm
+%lld sur %lld
+Une belle nuit : sombre, sans Lune et les sœurs haut dans le ciel.
+Une bonne nuit pour les Pléiades.
+D’après Ovide, Métamorphoses, livre 11
+Alcyone et Céyx
+Idéal pour les photos
+Idéal pour les photos : %@
+Cadre de l’appareil
+Ciel noir
+Champ de %@ × %@. Sans suivi, jusqu’à %@ s par pose.
+Trouver, observer et photographier les Sept Sœurs
+Trouver les Pléiades
+De la ceinture d’Orion à Aldebaran, puis jusqu’aux sœurs.
+Plein format
+Hyades
+Magnitude %@
+Lune
+La Lune près des Pléiades
+Noms
+Nuit suivante
+Aucune heure sombre sans Lune
+Aucun
+Nord en haut, est à gauche, comme dans le ciel. Pincez pour zoomer.
+Invisible d’ici
+Ceinture d’Orion
+Téléphone
+Images et données
+Nuit précédente
+Lever
+Capteur
+Coucher
+Carte du ciel
+Carte du ciel des Pléiades
+Touchez une étoile pour en savoir plus.
+La Lune éclaire le ciel. Bien pour l’œil, difficile pour la faible poussière.
+Les Pléiades
+Les Pléiades sont trop près du Soleil pour être vues.
+Les Pléiades ne se lèvent jamais ici.
+Les Pléiades cette nuit
+Les neuf étoiles
+Le ciel ne devient pas tout à fait noir cette nuit.
+L’histoire en images
+Cette nuit
+Visible d’ici
+est
+nord
+nord-est
+nord-ouest
+sud
+sud-est
+sud-ouest
+ouest
 ---
 Alcyone et Céyx
 Alcyone, fille d’Éole, gardien des vents, aimait Céyx, roi de Trachis. Il prit la mer pour consulter un oracle, et une tempête coula son navire.

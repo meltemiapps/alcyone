@@ -20,6 +20,12 @@ Needs iOS 18, iPadOS 18 or watchOS 11. Liquid Glass appears from version 26; old
 - The easing of temperatures north of Athens, and the weights of pressure and of wind by the sea, are this app's own estimates.
 - Forecast: MET Norway, CC BY 4.0.
 
+## The Pleiades and the story in pictures
+
+Stories opens two illustrated sections. **The Pleiades** has tonight's planner (dark sky, highest point, rise and set, the best hours for photos with the Moon down), a star chart of 131 real stars from Hipparcos and Tycho-2 with Alcyone at the centre and a camera frame for any lens, a finder chart from Orion's Belt, the nine named stars, an astrophotography guide, the Moon's passes over the cluster, the myth and the history. **Alcyone and Ceyx** tells the story in eight paintings. Today shows a short "Pleiades tonight" card.
+
+The sky is worked out on the device from Meeus (`AlcyoneCore/Sky.swift`, `Pleiades.swift`), tested against his worked examples. The texts are in `AlcyoneCore/Sources/AlcyoneCore/Resources/Pleiades/<language>.json`: the guide is in English, Greek and Spanish, other languages show it in English. Picture credits are in [CREDITS.md](CREDITS.md).
+
 ## Layout
 
 | Folder | What it holds |

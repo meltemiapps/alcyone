@@ -106,6 +106,62 @@ Vėjas iki 2 balų pagal Bofortą
 Žiemos saulėgrįža
 Pakeitimų išsaugoti nepavyko.
 Jūsų vieta nerasta. Pasirinkite vietą žemiau.
+apšviesta %@, %@ nuo Alkionės
+apšviesta %@, po horizontu
+%@–%@
+%lld mm
+%lld iš %lld
+Puiki naktis: tamsu, Mėnulis nusileidęs, o seserys aukštai.
+Gera naktis Sietynui.
+Pagal Ovidijų, Metamorfozės, 11 knyga
+Alkionė ir Kėiksas
+Geriausia fotografuoti
+Geriausia fotografuoti: %@
+Kameros kadras
+Tamsus dangus
+Laukas %@ × %@. Be sekimo iki %@ s kadrui.
+Raskite, stebėkite ir fotografuokite Septynias seseris
+Kaip rasti Sietyną
+Nuo Oriono juostos iki Aldebarano, o paskui iki seserų.
+Pilnas kadras
+Hiados
+Ryškis %@
+Mėnulis
+Mėnulis prie Sietyno
+Pavadinimai
+Kita naktis
+Nėra tamsių valandų be Mėnulio
+Nėra
+Šiaurė viršuje, rytai kairėje, kaip danguje. Suspauskite, kad priartintumėte.
+Iš čia nematyti
+Oriono juosta
+Telefonas
+Vaizdai ir duomenys
+Ankstesnė naktis
+Teka
+Jutiklis
+Leidžiasi
+Žvaigždėlapis
+Sietyno žvaigždėlapis
+Palieskite žvaigždę, kad apie ją paskaitytumėte.
+Mėnulis apšviečia dangų. Gerai akiai, sunku blankioms dulkėms.
+Sietynas
+Sietynas per arti Saulės, kad būtų matomas.
+Sietynas čia niekada neteka.
+Sietynas šiąnakt
+Devynios žvaigždės
+Šiąnakt dangus visiškai neaptems.
+Istorija paveikslais
+Šiąnakt
+Matyti iš čia
+rytai
+šiaurė
+šiaurės rytai
+šiaurės vakarai
+pietūs
+pietryčiai
+pietvakariai
+vakarai
 ---
 Alkionė ir Keikas
 Alkionė, vėjų sargo Eolo duktė, mylėjo Keiką, Trachinės karalių. Jis išplaukė pasitarti su orakulu, o audra nuskandino jo laivą.

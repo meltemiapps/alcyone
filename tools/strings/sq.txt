@@ -106,6 +106,62 @@ Erë deri në 2 në shkallën Beaufort
 Solstici i dimrit
 Ndryshimet nuk u ruajtën dot.
 Vendndodhja juaj nuk u gjet. Zgjidhni një vend më poshtë.
+%@ e ndriçuar, %@ nga Alkiona
+%@ e ndriçuar, nën horizont
+%@ – %@
+%lld mm
+%lld nga %lld
+Natë e mrekullueshme: errësirë, Hëna ka perënduar dhe motrat janë lart.
+Natë e mirë për Plejadat.
+Sipas Ovidit, Metamorfozat, libri 11
+Alkiona dhe Keiksi
+Më mirë për foto
+Më mirë për foto: %@
+Kuadri i kamerës
+Qiell i errët
+Fushë %@ × %@. Pa ndjekje, deri në %@ s për kuadër.
+Gjeni, shikoni dhe fotografoni Shtatë Motrat
+Si t’i gjeni Plejadat
+Nga Brezi i Orionit te Aldebarani, pastaj deri te motrat.
+Format i plotë
+Hiadat
+Madhësia %@
+Hëna
+Hëna pranë Plejadave
+Emrat
+Nata tjetër
+Asnjë orë e errët pa Hënë
+Asnjë
+Veriu lart, lindja majtas, si në qiell. Bashkoni gishtat për zmadhim.
+Nuk duket nga këtu
+Brezi i Orionit
+Telefon
+Imazhe dhe të dhëna
+Nata e mëparshme
+Lind
+Sensori
+Perëndon
+Hartë yjore
+Harta yjore e Plejadave
+Prekni një yll për të lexuar për të.
+Hëna ndriçon qiellin. Mirë për syrin, e vështirë për pluhurin e zbehtë.
+Plejadat
+Plejadat janë shumë afër Diellit për t’u parë.
+Plejadat nuk lindin kurrë këtu.
+Plejadat sonte
+Nëntë yjet
+Sonte qielli nuk errësohet plotësisht.
+Historia në figura
+Sonte
+Duket nga këtu
+lindje
+veri
+verilindje
+veriperëndim
+jug
+juglindje
+jugperëndim
+perëndim
 ---
 Alkiona dhe Keiksi
 Alkiona, bija e Eolit, rojtarit të erërave, e donte Keiksin, mbretin e Trakisit. Ai lundroi për të pyetur një orakull dhe një stuhi ia fundosi anijen.

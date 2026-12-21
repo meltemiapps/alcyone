@@ -106,6 +106,62 @@ Vent de fins a 2 Beaufort
 Solstici d’hivern
 No s’han pogut desar els canvis.
 No s’ha trobat la vostra ubicació. Trieu un lloc a sota.
+%@ il·luminada, a %@ d’Alcíone
+%@ il·luminada, sota l’horitzó
+de %@ a %@
+%lld mm
+%lld de %lld
+Una nit esplèndida: fosca, sense Lluna i amb les germanes ben altes.
+Una bona nit per a les Plèiades.
+Segons Ovidi, Metamorfosis, llibre 11
+Alcíone i Ceix
+Millor per a fotos
+Millor per a fotos: %@
+Enquadrament de la càmera
+Cel fosc
+Camp de %@ × %@. Sense seguiment, fins a %@ s per presa.
+Troba, observa i fotografia les Set Germanes
+Com trobar les Plèiades
+Del Cinturó d’Orió a Aldebaran, i després fins a les germanes.
+Format complet
+Híades
+Magnitud %@
+Lluna
+La Lluna a prop de les Plèiades
+Noms
+Nit següent
+No hi ha hores fosques sense Lluna
+Cap
+Nord a dalt, est a l’esquerra, com al cel. Pessiga per ampliar.
+No visible des d’aquí
+Cinturó d’Orió
+Mòbil
+Imatges i dades
+Nit anterior
+Surt
+Sensor
+Es pon
+Carta estel·lar
+Carta estel·lar de les Plèiades
+Toca un estel per llegir-ne més.
+La Lluna il·lumina el cel. Bé per a l’ull, difícil per a la pols feble.
+Les Plèiades
+Les Plèiades són massa a prop del Sol per veure-les.
+Les Plèiades no surten mai aquí.
+Les Plèiades aquesta nit
+Els nou estels
+Aquesta nit el cel no arriba a ser del tot fosc.
+La història en imatges
+Aquesta nit
+Visible des d’aquí
+est
+nord
+nord-est
+nord-oest
+sud
+sud-est
+sud-oest
+oest
 ---
 Alcíone i Ceix
 Alcíone, filla d’Èol, guardià dels vents, estimava Ceix, rei de Traquis. Ell es va fer a la mar per consultar un oracle i una tempesta va enfonsar el seu vaixell.

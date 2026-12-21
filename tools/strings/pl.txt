@@ -106,6 +106,62 @@ Wiatr do 2 w skali Beauforta
 Przesilenie zimowe
 Nie udało się zapisać zmian.
 Nie znaleziono twojej lokalizacji. Wybierz miejsce poniżej.
+oświetlone w %@, %@ od Alkione
+oświetlone w %@, pod horyzontem
+%@–%@
+%lld mm
+%lld z %lld
+Wspaniała noc: ciemno, Księżyc zaszedł, a siostry stoją wysoko.
+Dobra noc na Plejady.
+Według Owidiusza, Metamorfozy, księga 11
+Alkione i Keyks
+Najlepiej do zdjęć
+Najlepiej do zdjęć: %@
+Kadr aparatu
+Ciemne niebo
+Pole %@ × %@. Bez prowadzenia do %@ s na klatkę.
+Znajdź, obserwuj i fotografuj Siedem Sióstr
+Jak znaleźć Plejady
+Od Pasa Oriona do Aldebarana, a potem dalej do sióstr.
+Pełna klatka
+Hiady
+Jasność %@
+Księżyc
+Księżyc przy Plejadach
+Nazwy
+Następna noc
+Brak ciemnych godzin bez Księżyca
+Brak
+Północ u góry, wschód po lewej, jak na niebie. Zsuń palce, aby powiększyć.
+Niewidoczne stąd
+Pas Oriona
+Telefon
+Obrazy i dane
+Poprzednia noc
+Wschód
+Matryca
+Zachód
+Mapa nieba
+Mapa nieba Plejad
+Stuknij gwiazdę, aby o niej przeczytać.
+Księżyc rozjaśnia niebo. Dobrze dla oka, trudno dla słabego pyłu.
+Plejady
+Plejady są zbyt blisko Słońca, by je zobaczyć.
+Plejady nigdy tu nie wschodzą.
+Plejady tej nocy
+Dziewięć gwiazd
+Tej nocy niebo nie robi się całkiem ciemne.
+Opowieść w obrazach
+Tej nocy
+Widoczne stąd
+wschód
+północ
+północny wschód
+północny zachód
+południe
+południowy wschód
+południowy zachód
+zachód
 ---
 Alkione i Keyks
 Alkione, córka Eola, strażnika wiatrów, kochała Keyksa, króla Trachis. Popłynął zapytać wyrocznię o radę, a burza zatopiła jego statek.

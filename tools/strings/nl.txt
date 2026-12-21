@@ -106,6 +106,62 @@ Wind tot 2 Beaufort
 Winterzonnewende
 Je wijzigingen konden niet worden bewaard.
 Je locatie is niet gevonden. Kies hieronder een plaats.
+%@ verlicht, %@ van Alcyone
+%@ verlicht, onder de horizon
+%@ tot %@
+%lld mm
+%lld van %lld
+Een prachtige nacht: donker, de maan onder en de zusters hoog.
+Een goede nacht voor de Pleiaden.
+Naar Ovidius, Metamorfosen, boek 11
+Alcyone en Ceyx
+Het best voor foto’s
+Het best voor foto’s: %@
+Beeldkader
+Donkere hemel
+Beeldveld %@ × %@. Zonder volgen tot %@ s per opname.
+Vind, bekijk en fotografeer de Zeven Zusters
+De Pleiaden vinden
+Van de Gordel van Orion naar Aldebaran en dan door naar de zusters.
+Full frame
+Hyaden
+Magnitude %@
+Maan
+De maan bij de Pleiaden
+Namen
+Volgende nacht
+Geen donkere uren zonder maan
+Geen
+Noorden boven, oosten links, zoals aan de hemel. Knijp om te zoomen.
+Niet zichtbaar van hier
+Gordel van Orion
+Telefoon
+Beelden en gegevens
+Vorige nacht
+Opkomst
+Sensor
+Ondergang
+Sterrenkaart
+Sterrenkaart van de Pleiaden
+Tik op een ster om erover te lezen.
+De maan verlicht de hemel. Goed voor het oog, lastig voor het zwakke stof.
+De Pleiaden
+De Pleiaden staan te dicht bij de zon om te zien.
+De Pleiaden komen hier nooit op.
+De Pleiaden vannacht
+De negen sterren
+De hemel wordt vannacht niet helemaal donker.
+Het verhaal in beelden
+Vannacht
+Zichtbaar van hier
+oosten
+noorden
+noordoosten
+noordwesten
+zuiden
+zuidoosten
+zuidwesten
+westen
 ---
 Alcyone en Ceyx
 Alcyone, dochter van Aeolus, de bewaker van de winden, hield van Ceyx, koning van Trachis. Hij voer uit om een orakel te raadplegen en een storm bracht zijn schip tot zinken.

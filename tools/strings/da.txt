@@ -106,6 +106,62 @@ Vind op til 2 Beaufort
 Vintersolhverv
 Dine ændringer kunne ikke gemmes.
 Din lokalitet blev ikke fundet. Vælg et sted nedenfor.
+%@ oplyst, %@ fra Alkyone
+%@ oplyst, under horisonten
+%@ til %@
+%lld mm
+%lld af %lld
+En dejlig nat: mørkt, Månen nede og søstrene højt.
+En god nat for Plejaderne.
+Efter Ovid, Metamorfoser, bog 11
+Alkyone og Keyx
+Bedst til fotos
+Bedst til fotos: %@
+Kameraudsnit
+Mørk himmel
+Felt %@ × %@. Uden følgning op til %@ s pr. billede.
+Find, se og fotografér De Syv Søstre
+Sådan finder du Plejaderne
+Fra Orions bælte til Aldebaran og videre til søstrene.
+Fuldformat
+Hyaderne
+Størrelsesklasse %@
+Månen
+Månen ved Plejaderne
+Navne
+Næste nat
+Ingen mørke timer uden Måne
+Ingen
+Nord op, øst til venstre, som på himlen. Knib for at zoome.
+Ikke synlig herfra
+Orions bælte
+Telefon
+Billeder og data
+Forrige nat
+Står op
+Sensor
+Går ned
+Stjernekort
+Stjernekort over Plejaderne
+Tryk på en stjerne for at læse om den.
+Månen lyser himlen op. Fint for øjet, svært for det svage støv.
+Plejaderne
+Plejaderne er for tæt på Solen til at kunne ses.
+Plejaderne står aldrig op her.
+Plejaderne i nat
+De ni stjerner
+Himlen bliver ikke helt mørk i nat.
+Historien i billeder
+I nat
+Synlig herfra
+øst
+nord
+nordøst
+nordvest
+syd
+sydøst
+sydvest
+vest
 ---
 Alkyone og Keyx
 Alkyone, datter af Aiolos, vindenes vogter, elskede Keyx, konge af Trachis. Han sejlede ud for at spørge et orakel, og en storm sænkede hans skib.

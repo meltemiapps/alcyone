@@ -106,6 +106,62 @@ Vânt de cel mult 2 pe scara Beaufort
 Solstițiul de iarnă
 Modificările nu au putut fi salvate.
 Localizarea nu a fost găsită. Alegeți un loc mai jos.
+luminată %@, la %@ de Alcyone
+luminată %@, sub orizont
+%@ – %@
+%lld mm
+%lld din %lld
+O noapte minunată: întuneric, Luna apusă și surorile sus.
+O noapte bună pentru Pleiade.
+După Ovidiu, Metamorfoze, cartea 11
+Alcyone și Ceyx
+Cel mai bun pentru fotografii
+Cel mai bun pentru fotografii: %@
+Cadrul camerei
+Cer întunecat
+Câmp %@ × %@. Fără urmărire, până la %@ s pe cadru.
+Găsește, privește și fotografiază cele Șapte Surori
+Cum găsești Pleiadele
+De la Centura lui Orion la Aldebaran, apoi mai departe la surori.
+Cadru complet
+Hiadele
+Magnitudine %@
+Luna
+Luna lângă Pleiade
+Nume
+Noaptea următoare
+Nicio oră întunecată fără Lună
+Niciunul
+Nordul sus, estul la stânga, ca pe cer. Ciupește pentru mărire.
+Nu se vede de aici
+Centura lui Orion
+Telefon
+Imagini și date
+Noaptea anterioară
+Răsare
+Senzor
+Apune
+Hartă stelară
+Harta stelară a Pleiadelor
+Atinge o stea ca să citești despre ea.
+Luna luminează cerul. Bine pentru ochi, greu pentru praful slab.
+Pleiadele
+Pleiadele sunt prea aproape de Soare ca să se vadă.
+Pleiadele nu răsar niciodată aici.
+Pleiadele în noaptea asta
+Cele nouă stele
+Cerul nu se întunecă de tot în noaptea asta.
+Povestea în imagini
+În noaptea asta
+Se vede de aici
+est
+nord
+nord-est
+nord-vest
+sud
+sud-est
+sud-vest
+vest
 ---
 Alcyone și Ceix
 Alcyone, fiica lui Eol, păzitorul vânturilor, îl iubea pe Ceix, regele din Trahis. El a pornit pe mare să întrebe un oracol, iar o furtună i-a scufundat corabia.

@@ -106,6 +106,62 @@ Wind up to 2 Beaufort
 Winter solstice
 Your changes could not be saved.
 Your location was not found. Pick a place below.
+%@ lit, %@ from Alcyone
+%@ lit, below the horizon
+%@ to %@
+%lld mm
+%lld of %lld
+A fine night: dark, the Moon down and the sisters high.
+A good night for the Pleiades.
+After Ovid, Metamorphoses, book 11
+Alcyone and Ceyx
+Best for photos
+Best for photos: %@
+Camera frame
+Dark sky
+Field %@ × %@. Without tracking, up to %@ s a frame.
+Find, watch and photograph the Seven Sisters
+Finding the Pleiades
+From Orion’s Belt to Aldebaran, then on to the sisters.
+Full frame
+Hyades
+Magnitude %@
+Moon
+Moon near the Pleiades
+Names
+Next night
+No dark hours without the Moon
+None
+North up, east to the left, as in the sky. Pinch to zoom.
+Not visible from here
+Orion’s Belt
+Phone
+Pictures and data
+Previous night
+Rises
+Sensor
+Sets
+Star chart
+Star chart of the Pleiades
+Tap a star to read about it.
+The Moon brightens the sky. Fine for the eye, hard for the faint dust.
+The Pleiades
+The Pleiades are too close to the Sun to be seen.
+The Pleiades never rise here.
+The Pleiades tonight
+The nine stars
+The sky does not get fully dark tonight.
+The story in pictures
+Tonight
+Visible from here
+east
+north
+north-east
+north-west
+south
+south-east
+south-west
+west
 ---
 Alcyone and Ceyx
 Alcyone, daughter of Aeolus, keeper of the winds, loved Ceyx, king of Trachis. He sailed to ask an oracle for advice, and a storm sank his ship.

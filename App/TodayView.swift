@@ -35,6 +35,7 @@ struct TodayView: View {
                 } else {
                     Button { go(.conditions) } label: { Label(L("Check today’s conditions"), systemImage: "wind") }.buttonStyle(GlassButtonStyle())
                 }
+                pleiades(place, now)
                 if activity.isAvailable {
                     Button { activity.toggle(window: window, status: status, place: Texts.place(place)) } label: {
                         Label(activity.isRunning ? L("Remove from Lock Screen") : L("Follow on Lock Screen"), systemImage: "lock.iphone")
@@ -44,6 +45,26 @@ struct TodayView: View {
             }
         }
         .sheet(isPresented: $choosesPlace) { PlacePicker() }
+    }
+
+    private func pleiades(_ place: Place, _ now: Date) -> some View {
+        let n = PleiadesNight(evening: now.addingTimeInterval(now.isLateNight(in: place.timeZone) ? -86400 : 0), place: place)
+        return NavigationLink { PleiadesView() } label: {
+            HStack(spacing: 14) {
+                Image(systemName: SkyTexts.symbol(n.verdict)).font(.title2).foregroundStyle(Color.sunGold).frame(width: 36)
+                VStack(alignment: .leading, spacing: 3) {
+                    Text(L("The Pleiades tonight")).font(.headline)
+                    Text(SkyTexts.verdict(n.verdict)).font(.subheadline).foregroundStyle(Color.soft).multilineTextAlignment(.leading)
+                    if n.verdict != .hidden, let b = n.best ?? n.usable {
+                        Text(L("Best for photos: \(SkyTexts.span(b, place.timeZone))")).font(.subheadline.weight(.semibold)).foregroundStyle(Color.foam)
+                    }
+                }
+                .frame(maxWidth: .infinity, alignment: .leading)
+                Image(systemName: "chevron.forward").foregroundStyle(Color.soft)
+            }
+            .glassCard()
+        }
+        .buttonStyle(.plain).accessibilityIdentifier("pleiades-tonight")
     }
 
     private func hero(_ status: HalcyonStatus, _ window: HalcyonWindow) -> some View {

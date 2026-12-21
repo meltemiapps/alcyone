@@ -106,6 +106,62 @@ Vindur í mesta lagi 2 vindstig
 Vetrarsólstöður
 Ekki tókst að vista breytingarnar.
 Staðsetning þín fannst ekki. Veldu stað hér fyrir neðan.
+%@ upplýst, %@ frá Alkýone
+%@ upplýst, undir sjóndeildarhring
+%@ til %@
+%lld mm
+%lld af %lld
+Frábær nótt: dimmt, tunglið sest og systurnar hátt á lofti.
+Góð nótt fyrir Sjöstirnið.
+Eftir Óvidíus, Myndbreytingar, bók 11
+Alkýone og Keyx
+Best til myndatöku
+Best til myndatöku: %@
+Myndrammi
+Dimmur himinn
+Svið %@ × %@. Án eltingar allt að %@ s á mynd.
+Finndu, skoðaðu og myndaðu systurnar sjö
+Svona finnur þú Sjöstirnið
+Frá Fjósakonunum að Aldebaran og áfram að systrunum.
+Full stærð
+Regnstirnið
+Birtustig %@
+Tunglið
+Tunglið nálægt Sjöstirninu
+Nöfn
+Næsta nótt
+Engar dimmar stundir án tungls
+Ekkert
+Norður upp, austur til vinstri, eins og á himninum. Klíptu til að stækka.
+Sést ekki héðan
+Fjósakonurnar
+Sími
+Myndir og gögn
+Fyrri nótt
+Kemur upp
+Myndflaga
+Sest
+Stjörnukort
+Stjörnukort af Sjöstirninu
+Ýttu á stjörnu til að lesa um hana.
+Tunglið lýsir upp himininn. Gott fyrir augað, erfitt fyrir dauft rykið.
+Sjöstirnið
+Sjöstirnið er of nálægt sólinni til að sjást.
+Sjöstirnið kemur aldrei upp hér.
+Sjöstirnið í nótt
+Stjörnurnar níu
+Himinninn verður ekki alveg dimmur í nótt.
+Sagan í myndum
+Í nótt
+Sést héðan
+austur
+norður
+norðaustur
+norðvestur
+suður
+suðaustur
+suðvestur
+vestur
 ---
 Alkýóna og Keyx
 Alkýóna, dóttir Eólosar sem gætti vindanna, unni Keyx, konungi í Trakis. Hann sigldi til að leita ráða hjá véfrétt og stormur sökkti skipi hans.

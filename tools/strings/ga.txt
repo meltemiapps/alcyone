@@ -106,6 +106,62 @@ Gaoth 2 ar a mhéad ar scála Beaufort
 Grianstad an gheimhridh
 Níorbh fhéidir d'athruithe a shábháil.
 Níor aimsíodh do shuíomh. Roghnaigh áit thíos.
+%@ soilsithe, %@ ó Alcyone
+%@ soilsithe, faoi bhun na spéire
+%@ go %@
+%lld mm
+%lld as %lld
+Oíche bhreá: dorcha, an Ghealach thíos agus na deirfiúracha go hard.
+Oíche mhaith don Tréidín.
+De réir Óivid, Metamorphoses, leabhar 11
+Alcyone agus Ceyx
+Is fearr do ghrianghraif
+Is fearr do ghrianghraif: %@
+Fráma an cheamara
+Spéir dhorcha
+Réimse %@ × %@. Gan rianú, suas le %@ s an pictiúr.
+Aimsigh, féach ar agus grianghrafaigh na Seacht nDeirfiúracha
+Conas an Tréidín a aimsiú
+Ó Chrios Óiríon go Aldebaran, ansin ar aghaidh go dtí na deirfiúracha.
+Fráma iomlán
+Na Hiadaí
+Méid %@
+An Ghealach
+An Ghealach in aice leis an Tréidín
+Ainmneacha
+An oíche seo chugainn
+Níl uair dhorcha ar bith gan Ghealach
+Dada
+Tuaisceart thuas, oirthear ar clé, mar atá sa spéir. Fáisc chun súmáil.
+Ní féidir é a fheiceáil as seo
+Crios Óiríon
+Fón
+Pictiúir agus sonraí
+An oíche roimhe
+Éiríonn
+Braiteoir
+Luíonn
+Cairt réaltaí
+Cairt réaltaí an Tréidín
+Tapáil réalta le léamh fúithi.
+Soilsíonn an Ghealach an spéir. Go maith don tsúil, deacair don deannach lag.
+An Tréidín
+Tá an Tréidín ró-ghar don Ghrian le feiceáil.
+Ní éiríonn an Tréidín riamh anseo.
+An Tréidín anocht
+Na naoi réalta
+Ní éiríonn an spéir go hiomlán dorcha anocht.
+An scéal i bpictiúir
+Anocht
+Le feiceáil as seo
+oirthear
+tuaisceart
+oirthuaisceart
+iarthuaisceart
+deisceart
+oirdheisceart
+iardheisceart
+iarthar
 ---
 Alcyone agus Ceyx
 Bhí Alcyone, iníon Aeolus, coimeádaí na ngaoth, i ngrá le Ceyx, rí Trachis. Sheol sé chun comhairle a lorg ó oracal, agus chuir stoirm a long go tóin poill.

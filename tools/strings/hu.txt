@@ -106,6 +106,62 @@ Legfeljebb 2 Beaufort erősségű szél
 Téli napforduló
 A módosításokat nem sikerült menteni.
 Nem található a helyzete. Válasszon helyet lent.
+%@ megvilágítva, %@ Alküonétól
+%@ megvilágítva, a horizont alatt
+%@–%@
+%lld mm
+%lld / %lld
+Csodás éjszaka: sötét, a Hold lenyugodott, a nővérek magasan.
+Jó éjszaka a Fiastyúkhoz.
+Ovidius nyomán, Átváltozások, 11. könyv
+Alküoné és Kéüx
+Legjobb fotózáshoz
+Legjobb fotózáshoz: %@
+Kamera képkivágása
+Sötét ég
+Látómező %@ × %@. Követés nélkül legfeljebb %@ s felvételenként.
+Találd meg, figyeld és fotózd a Hét nővért
+Így találod meg a Fiastyúkot
+Az Orion övétől az Aldebaranig, onnan tovább a nővérekig.
+Teljes képkocka
+Hüadok
+Fényesség %@
+Hold
+A Hold a Fiastyúk mellett
+Nevek
+Következő éjszaka
+Nincs sötét óra Hold nélkül
+Nincs
+Észak fent, kelet balra, ahogy az égen. Csippentve nagyíthatsz.
+Innen nem látszik
+Orion öve
+Telefon
+Képek és adatok
+Előző éjszaka
+Kel
+Érzékelő
+Nyugszik
+Csillagtérkép
+A Fiastyúk csillagtérképe
+Koppints egy csillagra, hogy olvass róla.
+A Hold kivilágítja az eget. Jó a szemnek, nehéz a halvány pornak.
+A Fiastyúk
+A Fiastyúk túl közel van a Naphoz, hogy látszódjon.
+A Fiastyúk itt sosem kel fel.
+A Fiastyúk ma éjjel
+A kilenc csillag
+Ma éjjel nem lesz teljesen sötét az ég.
+A történet képekben
+Ma éjjel
+Innen látszik
+kelet
+észak
+északkelet
+északnyugat
+dél
+délkelet
+délnyugat
+nyugat
 ---
 Alküoné és Kéüx
 Alküoné, a szelek őrének, Aiolosznak a lánya, szerette Kéüxöt, Trakhisz királyát. A férfi tengerre szállt, hogy jóslatot kérjen, és egy vihar elsüllyesztette a hajóját.

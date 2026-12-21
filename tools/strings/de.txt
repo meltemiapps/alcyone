@@ -106,6 +106,62 @@ Wind bis 2 Beaufort
 Wintersonnenwende
 Ihre Änderungen konnten nicht gesichert werden.
 Ihr Standort wurde nicht gefunden. Wählen Sie unten einen Ort.
+%@ beleuchtet, %@ von Alkyone
+%@ beleuchtet, unter dem Horizont
+%@ bis %@
+%lld mm
+%lld von %lld
+Eine herrliche Nacht: dunkel, der Mond untergegangen und die Schwestern hoch.
+Eine gute Nacht für die Plejaden.
+Nach Ovid, Metamorphosen, Buch 11
+Alkyone und Keyx
+Am besten für Fotos
+Am besten für Fotos: %@
+Kamerabildfeld
+Dunkler Himmel
+Bildfeld %@ × %@. Ohne Nachführung bis %@ s pro Aufnahme.
+Die Sieben Schwestern finden, beobachten und fotografieren
+So finden Sie die Plejaden
+Vom Oriongürtel zu Aldebaran und weiter zu den Schwestern.
+Vollformat
+Hyaden
+Helligkeit %@
+Mond
+Der Mond bei den Plejaden
+Namen
+Nächste Nacht
+Keine dunklen Stunden ohne Mond
+Keins
+Norden oben, Osten links, wie am Himmel. Zum Zoomen auseinanderziehen.
+Von hier nicht sichtbar
+Oriongürtel
+Smartphone
+Bilder und Daten
+Vorige Nacht
+Aufgang
+Sensor
+Untergang
+Sternkarte
+Sternkarte der Plejaden
+Tippen Sie auf einen Stern, um mehr zu lesen.
+Der Mond erhellt den Himmel. Gut fürs Auge, schwer für den schwachen Staub.
+Die Plejaden
+Die Plejaden stehen zu nah an der Sonne, um sichtbar zu sein.
+Die Plejaden gehen hier nie auf.
+Die Plejaden heute Nacht
+Die neun Sterne
+Der Himmel wird heute Nacht nicht ganz dunkel.
+Die Geschichte in Bildern
+Heute Nacht
+Von hier sichtbar
+Osten
+Norden
+Nordosten
+Nordwesten
+Süden
+Südosten
+Südwesten
+Westen
 ---
 Alkyone und Keyx
 Alkyone, Tochter des Aiolos, des Hüters der Winde, liebte Keyx, den König von Trachis. Er segelte los, um ein Orakel zu befragen, und ein Sturm versenkte sein Schiff.

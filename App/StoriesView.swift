@@ -12,6 +12,14 @@ extension Article.Topic {
 struct StoriesView: View {
     var body: some View {
         Page(title: L("Stories")) {
+            NavigationLink { AlcyoneStoryView() } label: {
+                feature("story-8-metamorphosis", L("Alcyone and Ceyx"), L("The story in pictures"))
+            }
+            .buttonStyle(.plain).accessibilityIdentifier("open-story-pictures")
+            NavigationLink { PleiadesView() } label: {
+                feature("pleiades-noirlab", L("The Pleiades"), L("Find, watch and photograph the Seven Sisters"))
+            }
+            .buttonStyle(.plain).accessibilityIdentifier("open-pleiades")
             ForEach(Library.articles(language: Lang.shared.code)) { a in
                 NavigationLink {
                     Page(title: a.title) {
@@ -45,6 +53,24 @@ struct StoriesView: View {
             .glassCard()
         }
     }
+    private func feature(_ image: String, _ title: String, _ subtitle: String) -> some View {
+        ZStack(alignment: .bottomLeading) {
+            Color.clear.frame(maxWidth: .infinity).frame(height: 170)
+                .overlay { Image(image).resizable().scaledToFill().allowsHitTesting(false) }
+                .clipped()
+            LinearGradient(colors: [.clear, Color.abyss.opacity(0.9)], startPoint: .center, endPoint: .bottom)
+            VStack(alignment: .leading, spacing: 2) {
+                Text(title).font(.system(.title2, design: .serif).weight(.semibold))
+                Text(subtitle).font(.subheadline).foregroundStyle(Color.soft)
+            }
+            .padding(16)
+        }
+        .clipShape(.rect(cornerRadius: 24, style: .continuous))
+        .contentShape(.rect(cornerRadius: 24, style: .continuous))
+        .overlay { RoundedRectangle(cornerRadius: 24, style: .continuous).strokeBorder(Aegean.rim, lineWidth: 0.8) }
+        .accessibilityElement(children: .combine)
+    }
+
     static let sources = [("Ovid, Metamorphoses, book 11", "https://en.wikipedia.org/wiki/Alcyone_and_Ceyx"),
                           ("Aristotle, History of Animals, book 5", "https://www.loebclassics.com/view/aristotle-history_animals/1965/pb_LCL438.119.xml"),
                           ("Simonides, fragment on the halcyon days", "https://www.loebclassics.com/abstract/simonides-fragments/1991/pb_LCL476.373.xml"),

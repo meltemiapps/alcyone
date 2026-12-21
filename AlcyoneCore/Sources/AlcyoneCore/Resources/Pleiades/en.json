@@ -1,0 +1,154 @@
+{
+ "sections": [
+  {
+   "id": "about",
+   "title": "The Seven Sisters",
+   "paragraphs": [
+    "The Pleiades, Messier 45, are a young cluster of more than a thousand stars about 444 light-years away in Taurus. They formed together roughly 100 million years ago, long after the dinosaurs had appeared.",
+    "Alcyone, η Tauri, is the brightest. It is a hot blue-white giant with fainter companions. Around it shine Atlas, Electra, Maia, Merope, Taygeta, Pleione, Celaeno and Asterope.",
+    "The blue haze is not left over from the stars' birth. The cluster is drifting through an unrelated cloud of dust, and the dust reflects the blue light of the brightest stars."
+   ]
+  },
+  {
+   "id": "find",
+   "title": "How to find them",
+   "paragraphs": [
+    "Find Orion's Belt, the three stars in a row. Seen from the north, follow its line up and to the right to orange Aldebaran in the V of the Hyades. Go on about two thirds as far again and you reach a small, misty dipper of stars: the Pleiades.",
+    "The cluster is about 2° across, four times the width of the full Moon. A fist at arm's length covers about 10°."
+   ]
+  },
+  {
+   "id": "when",
+   "title": "When to look",
+   "paragraphs": [
+    "From Europe they rise in the north-east on autumn evenings, stand high in the south around midnight in late November and sink in the west on spring evenings. During the Alcyone days they are highest at about 22:00.",
+    "From mid April to early June they are lost in the glare of the Sun. They return before dawn in June. Ancient Greek farmers watched for that morning return.",
+    "They can be seen from almost everywhere on Earth, from the Arctic to about 66° south."
+   ]
+  },
+  {
+   "id": "eye",
+   "title": "With eyes and binoculars",
+   "paragraphs": [
+    "Most people see six or seven stars. On a dark, clear night with sharp eyes you may count a dozen. Look slightly to one side of the cluster: the edge of your vision is more sensitive to faint light.",
+    "Binoculars, 7×50 or 10×50, give the finest view of all. They show dozens of blue-white stars in one field. A telescope at low power shows more stars but rarely the whole cluster at once. The faint glow around Merope needs a dark sky and clean optics."
+   ]
+  },
+  {
+   "id": "gear",
+   "title": "What to bring",
+   "paragraphs": [
+    "A phone on a tripod in night mode can catch the cluster in 10 to 30 seconds. Use the telephoto lens if it has one.",
+    "With a camera, a 135 to 300 mm lens frames the cluster in the stars of Taurus. A small refractor of 400 to 600 mm, f/5 to f/6, fills the frame with the cluster and its blue dust.",
+    "Beyond a few seconds you need a tracking mount: a star tracker for lenses, an equatorial mount for telescopes, polar aligned. Bring a dew heater, spare batteries, warm clothes and a red torch."
+   ]
+  },
+  {
+   "id": "settings",
+   "title": "Camera settings",
+   "paragraphs": [
+    "Shoot RAW. Focus by hand in live view, magnified on Alcyone, or with a Bahtinov mask. Set ISO 800 to 1600 on most cameras. Open the lens fully, or close it one stop if the bright stars look bloated.",
+    "Without tracking, keep each frame shorter than 500 divided by the focal length, times the crop factor: about 10 seconds at 50 mm on full frame. Then take many frames and stack them.",
+    "With tracking, take frames of 60 to 180 seconds. Two to four hours in total bring out the nebula; eight or more show the dust around the cluster. Also take darks, flats and bias frames, and dither between frames.",
+    "An ordinary, unmodified camera is fine: the nebula reflects blue starlight, it does not glow in hydrogen red. Narrowband filters will not help, and light pollution filters can dim the blue."
+   ]
+  },
+  {
+   "id": "sky",
+   "title": "Sky and conditions",
+   "paragraphs": [
+    "Darkness matters most. Get away from town lights, to a dark-sky site of Bortle 1 to 4 if you can. Shoot when the Moon is down: the planner above shows the hours.",
+    "Wait until the cluster is at least 30° up, where there is less air between you and the stars. Transparency, a clear and dry sky, matters more than steady seeing for this faint dust.",
+    "The calm, high-pressure weather of the Alcyone days often brings still, clear and very transparent nights. Watch for dew and frost on the lens after midnight."
+   ]
+  },
+  {
+   "id": "processing",
+   "title": "Processing",
+   "paragraphs": [
+    "Stack the frames with Siril, which is free and open source, or with DeepSkyStacker. Remove the gradient left by sky glow, then calibrate the colour.",
+    "Stretch gently so that the blue halos grow without burning out Alcyone and the other bright stars. A little star reduction keeps the cluster from looking crowded."
+   ]
+  },
+  {
+   "id": "moon",
+   "title": "The Moon among the sisters",
+   "paragraphs": [
+    "From 2023 to 2029 the Moon passes in front of the Pleiades every month, somewhere on Earth. Watching stars wink out behind its dark edge is a fine sight in binoculars, and a good subject at 300 to 600 mm with short exposures.",
+    "The list below shows the next close passes, as seen from your place."
+   ]
+  },
+  {
+   "id": "myth",
+   "title": "The daughters of Atlas",
+   "paragraphs": [
+    "In Greek myth the Pleiades were the seven daughters of the Titan Atlas and the ocean nymph Pleione. Orion the hunter pursued them for years, until Zeus changed them into doves and then into stars. Orion still follows them across the sky.",
+    "This Alcyone is a sister of the Pleiades, loved by Poseidon. She is not the daughter of Aeolus who became the kingfisher, although the two share a name.",
+    "Why do we see six stars and not seven? One story says Merope hides in shame, because she alone married a mortal, Sisyphus. Another says Electra covered her face when Troy fell."
+   ]
+  },
+  {
+   "id": "history",
+   "title": "Through history",
+   "paragraphs": [
+    "The Nebra sky disc, buried in Germany about 3,600 years ago, shows a tight group of seven gold dots. It is often read as the Pleiades, and it is one of the oldest known pictures of the sky.",
+    "Hesiod told farmers to start the harvest when the Pleiades rise at dawn and to plough when they set. Homer put them on the shield of Achilles, and Odysseus watched them as he steered home.",
+    "Galileo drew 36 of their stars in 1610 with his first telescope. Charles Messier added them to his list in 1769. In 1846 Johann Mädler thought that Alcyone might be the centre of the Milky Way, which it is not.",
+    "In Japan the cluster is Subaru. For the Māori of New Zealand its rising in midwinter, Matariki, opens the new year."
+   ]
+  }
+ ],
+ "stars": {
+  "Alcyone": "The brightest of the cluster, a hot giant about 444 light-years away, with fainter companions close by.",
+  "Atlas": "The father of the sisters, east of Alcyone and next to Pleione. It is a close double star, split only with special instruments.",
+  "Electra": "Said to be the lost Pleiad who hid her face when Troy fell. Faint dust lies around her.",
+  "Maia": "The eldest sister and mother of Hermes. The Maia Nebula, NGC 1432, is the dust around her.",
+  "Merope": "Lit by the brightest wisp of dust, the Merope Nebula, NGC 1435, found by Wilhelm Tempel in 1859. Close to the star lies IC 349, found by E. E. Barnard in 1890.",
+  "Taygeta": "Gave her name to Mount Taygetos above Sparta. A close double star.",
+  "Pleione": "The mother of the sisters. A star that spins so fast that it throws off rings of gas, so its brightness changes over the years.",
+  "Celaeno": "One of the fainter sisters, at the western edge of the cluster.",
+  "Asterope": "Also called Sterope. In binoculars a pair with 22 Tauri, its faint neighbour."
+ },
+ "story": [
+  {
+   "image": "story-2-departure",
+   "title": "The king leaves",
+   "text": "Ceyx, king of Trachis, was troubled by bad omens and decided to sail across the sea to the oracle of Apollo at Claros. His wife Alcyone, daughter of Aeolus, the keeper of the winds, begged him to stay. She knew how wild her father's winds could be. He promised to return before the Moon had been full twice."
+  },
+  {
+   "image": "story-1-wilson",
+   "title": "The storm",
+   "text": "That night the sea rose. Black waves broke over the deck, and lightning showed the sailors their fear. Alcyone stood on the shore and watched the sails until they were gone."
+  },
+  {
+   "image": "story-4-wreck",
+   "title": "The wreck",
+   "text": "The mast broke and the ship went down. As he drowned, Ceyx called Alcyone's name and asked the waves to carry his body to her, so that she could bury him."
+  },
+  {
+   "image": "story-3-juno",
+   "title": "The prayers",
+   "text": "Alcyone knew nothing of it. Every day she burned incense to Juno and prayed for her husband's safe return. Juno could not bear prayers for a man already dead, and sent her messenger Iris to the cave of Sleep."
+  },
+  {
+   "image": "story-5-morpheus",
+   "title": "The dream",
+   "text": "Sleep sent his son Morpheus, who can take any human shape. He came to Alcyone's bed in the form of Ceyx, pale and dripping with sea water, and told her that he had died in the storm."
+  },
+  {
+   "image": "story-7-shore",
+   "title": "The shore",
+   "text": "At dawn Alcyone ran to the shore, to the place where she had last seen him. Something was floating on the waves. As it came closer she knew it: the body of Ceyx."
+  },
+  {
+   "image": "story-8-metamorphosis",
+   "title": "Wings",
+   "text": "She leapt onto the breakwater, and as she leapt she flew, on new wings, crying like a grieving bird. She reached him and covered him with her wings. The gods took pity on them and changed them both into kingfishers."
+  },
+  {
+   "image": "kingfisher",
+   "title": "The Alcyone days",
+   "text": "Their love lived on. Each winter, for seven days, the halcyon sits on her nest on the calm sea. Her father Aeolus holds back the winds to keep her safe. These are the Alcyone days, the halcyon days, around the winter solstice."
+  }
+ ]
+}

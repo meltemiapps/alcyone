@@ -106,6 +106,62 @@ Tuuli enintään 2 boforia
 Talvipäivänseisaus
 Muutoksia ei voitu tallentaa.
 Sijaintiasi ei löytynyt. Valitse paikka alta.
+%@ valaistu, %@ Alkyonesta
+%@ valaistu, horisontin alla
+%@–%@
+%lld mm
+%lld/%lld
+Upea yö: pimeää, Kuu laskenut ja sisaret korkealla.
+Hyvä yö Plejadeille.
+Ovidiuksen mukaan, Muodonmuutoksia, kirja 11
+Alkyone ja Keyks
+Paras kuvaamiseen
+Paras kuvaamiseen: %@
+Kameran rajaus
+Pimeä taivas
+Kuva-ala %@ × %@. Ilman seurantaa enintään %@ s kuvaa kohti.
+Löydä, katsele ja kuvaa Seitsemän sisarta
+Näin löydät Plejadit
+Orionin vyöltä Aldebaraniin ja sieltä sisarten luo.
+Täyskenno
+Hyadit
+Magnitudi %@
+Kuu
+Kuu Plejadien lähellä
+Nimet
+Seuraava yö
+Ei pimeitä tunteja ilman Kuuta
+Ei mitään
+Pohjoinen ylhäällä, itä vasemmalla kuten taivaalla. Zoomaa nipistämällä.
+Ei näy täältä
+Orionin vyö
+Puhelin
+Kuvat ja tiedot
+Edellinen yö
+Nousee
+Kenno
+Laskee
+Tähtikartta
+Plejadien tähtikartta
+Napauta tähteä lukeaksesi siitä.
+Kuu valaisee taivaan. Hyvä silmälle, vaikea himmeälle pölylle.
+Plejadit
+Plejadit ovat liian lähellä Aurinkoa näkyäkseen.
+Plejadit eivät koskaan nouse täällä.
+Plejadit tänä yönä
+Yhdeksän tähteä
+Taivas ei tule tänä yönä täysin pimeäksi.
+Tarina kuvina
+Tänä yönä
+Näkyy täältä
+itä
+pohjoinen
+koillinen
+luode
+etelä
+kaakko
+lounas
+länsi
 ---
 Alkyone ja Keyks
 Alkyone, tuulten vartijan Aioloksen tytär, rakasti Keyksiä, Trakhiin kuningasta. Mies lähti merelle kysymään neuvoa oraakkelilta, ja myrsky upotti hänen laivansa.

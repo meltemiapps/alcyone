@@ -9,7 +9,7 @@ let package = Package(
     platforms: [.iOS(.v18), .watchOS(.v11), .macOS(.v15)],
     products: [.library(name: "AlcyoneCore", targets: ["AlcyoneCore"])],
     targets: [
-        .target(name: "AlcyoneCore", resources: [.copy("Resources/Content"), .copy("Resources/places.json")]),
+        .target(name: "AlcyoneCore", resources: [.copy("Resources/Content"), .copy("Resources/Pleiades"), .copy("Resources/places.json")]),
         .testTarget(name: "AlcyoneCoreTests", dependencies: ["AlcyoneCore"]),
     ]
 )

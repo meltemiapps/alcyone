@@ -106,6 +106,62 @@ Riħ mhux aktar minn 2 fuq l-iskala Beaufort
 Solstizju tax-xitwa
 Il-bidliet tiegħek ma setgħux jiġu ssejvjati.
 Il-post tiegħek ma nstabx. Agħżel post hawn taħt.
+%@ imdawwla, %@ minn Alcyone
+%@ imdawwla, taħt l-orizzont
+minn %@ sa %@
+%lld mm
+%lld minn %lld
+Lejl sabiħ: dlam, il-Qamar nieżel u l-aħwa fl-għoli.
+Lejl tajjeb għall-Pleijadi.
+Skont Ovidju, Metamorfożi, ktieb 11
+Alcyone u Ceyx
+L-aħjar għar-ritratti
+L-aħjar għar-ritratti: %@
+Qafas tal-kamera
+Sema mudlam
+Qasam ta’ %@ × %@. Mingħajr segwiment, sa %@ s kull ritratt.
+Sib, ara u ħu ritratti tas-Seba’ Aħwa
+Kif issib il-Pleijadi
+Miċ-Ċintorin ta’ Orjun għal Aldebaran, imbagħad sal-aħwa.
+Full frame
+Il-Jadi
+Kobor %@
+Il-Qamar
+Il-Qamar ħdejn il-Pleijadi
+Ismijiet
+Il-lejl ta’ wara
+L-ebda siegħa mudlama mingħajr il-Qamar
+Xejn
+It-tramuntana fuq, il-lvant fuq ix-xellug, bħas-sema. Oqros biex tkabbar.
+Ma jidhirx minn hawn
+Iċ-Ċintorin ta’ Orjun
+Mowbajl
+Stampi u data
+Il-lejl ta’ qabel
+Jitla’
+Senser
+Jinżel
+Mappa tal-istilel
+Mappa tal-istilel tal-Pleijadi
+Agħfas fuq kewkba biex taqra dwarha.
+Il-Qamar idawwal is-sema. Tajjeb għall-għajn, diffiċli għat-trab ħafif.
+Il-Pleijadi
+Il-Pleijadi huma qrib wisq tax-Xemx biex jidhru.
+Il-Pleijadi qatt ma jitilgħu hawn.
+Il-Pleijadi llejla
+Id-disa’ stilel
+Is-sema ma jidlamx għalkollox illejla.
+L-istorja bl-istampi
+Illejla
+Jidher minn hawn
+lvant
+tramuntana
+grigal
+majjistral
+nofsinhar
+xlokk
+lbiċ
+punent
 ---
 Alcyone u Ceyx
 Alcyone, bint Aeolus, għassies l-irjieħ, kienet tħobb lil Ceyx, re ta' Trachis. Hu salpa biex jitlob parir lil oraklu, u maltempata għerrqitlu l-bastiment.

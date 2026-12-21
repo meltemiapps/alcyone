@@ -106,6 +106,62 @@ Vind upp till 2 Beaufort
 Vintersolstånd
 Dina ändringar kunde inte sparas.
 Din plats hittades inte. Välj en plats nedan.
+%@ upplyst, %@ från Alkyone
+%@ upplyst, under horisonten
+%@ till %@
+%lld mm
+%lld av %lld
+En härlig natt: mörkt, månen nere och systrarna högt.
+En bra natt för Plejaderna.
+Efter Ovidius, Metamorfoser, bok 11
+Alkyone och Keyx
+Bäst för foton
+Bäst för foton: %@
+Kamerabild
+Mörk himmel
+Fält %@ × %@. Utan följning upp till %@ s per bild.
+Hitta, se och fotografera De sju systrarna
+Så hittar du Plejaderna
+Från Orions bälte till Aldebaran och vidare till systrarna.
+Fullformat
+Hyaderna
+Magnitud %@
+Månen
+Månen vid Plejaderna
+Namn
+Nästa natt
+Inga mörka timmar utan måne
+Ingen
+Norr uppåt, öster till vänster, som på himlen. Nyp för att zooma.
+Inte synlig härifrån
+Orions bälte
+Telefon
+Bilder och data
+Föregående natt
+Går upp
+Sensor
+Går ner
+Stjärnkarta
+Stjärnkarta över Plejaderna
+Tryck på en stjärna för att läsa om den.
+Månen lyser upp himlen. Bra för ögat, svårt för det svaga stoftet.
+Plejaderna
+Plejaderna står för nära solen för att synas.
+Plejaderna går aldrig upp här.
+Plejaderna i natt
+De nio stjärnorna
+Himlen blir inte helt mörk i natt.
+Berättelsen i bilder
+I natt
+Synlig härifrån
+öster
+norr
+nordost
+nordväst
+söder
+sydost
+sydväst
+väster
 ---
 Alkyone och Keyx
 Alkyone, dotter till Aiolos, vindarnas väktare, älskade Keyx, kung av Trachis. Han seglade ut för att fråga ett orakel, och en storm sänkte hans skepp.

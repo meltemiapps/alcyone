@@ -106,6 +106,62 @@ Tuul kuni 2 palli
 Talvine pööripäev
 Muudatusi ei saanud salvestada.
 Sinu asukohta ei leitud. Vali koht altpoolt.
+%@ valgustatud, %@ Alkyonest
+%@ valgustatud, horisondi all
+%@–%@
+%lld mm
+%lld/%lld
+Suurepärane öö: pime, Kuu loojunud ja õed kõrgel.
+Hea öö Plejaadide jaoks.
+Ovidiuse järgi, Metamorfoosid, raamat 11
+Alkyone ja Keyx
+Parim pildistamiseks
+Parim pildistamiseks: %@
+Kaamera kaader
+Pime taevas
+Vaateväli %@ × %@. Ilma jälgimiseta kuni %@ s kaadri kohta.
+Leia, vaatle ja pildista Seitset õde
+Kuidas leida Plejaade
+Orioni vööst Aldebaranini ja sealt edasi õdedeni.
+Täiskaader
+Hüaadid
+Tähesuurus %@
+Kuu
+Kuu Plejaadide juures
+Nimed
+Järgmine öö
+Pole ühtki pimedat tundi ilma Kuuta
+Puudub
+Põhi üleval, ida vasakul nagu taevas. Suurendamiseks liiguta sõrmi lahku.
+Siit ei paista
+Orioni vöö
+Telefon
+Pildid ja andmed
+Eelmine öö
+Tõuseb
+Sensor
+Loojub
+Tähekaart
+Plejaadide tähekaart
+Puuduta tähte, et selle kohta lugeda.
+Kuu valgustab taevast. Hea silmale, raske nõrga tolmu jaoks.
+Plejaadid
+Plejaadid on nägemiseks Päikesele liiga lähedal.
+Plejaadid ei tõuse siin kunagi.
+Plejaadid täna öösel
+Üheksa tähte
+Taevas ei lähe täna öösel päris pimedaks.
+Lugu piltides
+Täna öösel
+Paistab siit
+ida
+põhi
+kirre
+loe
+lõuna
+kagu
+edel
+lääs
 ---
 Alkyone ja Keyx
 Alkyone, tuulte valvuri Aiolose tütar, armastas Keyxi, Trachise kuningat. Mees purjetas oraaklilt nõu küsima ja torm uputas tema laeva.

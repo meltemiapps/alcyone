@@ -106,6 +106,62 @@ Vējš līdz 2 ballēm pēc Boforta
 Ziemas saulgrieži
 Izmaiņas neizdevās saglabāt.
 Jūsu atrašanās vieta netika atrasta. Izvēlieties vietu zemāk.
+apgaismoti %@, %@ no Alkiones
+apgaismoti %@, zem horizonta
+%@–%@
+%lld mm
+%lld no %lld
+Brīnišķīga nakts: tumšs, Mēness norietējis un māsas augstu.
+Laba nakts Plejādēm.
+Pēc Ovīdija, Metamorfozes, 11. grāmata
+Alkione un Keiks
+Labākais laiks foto
+Labākais laiks foto: %@
+Kameras kadrs
+Tumšas debesis
+Lauks %@ × %@. Bez sekošanas līdz %@ s kadrā.
+Atrodiet, vērojiet un fotografējiet Septiņas māsas
+Kā atrast Plejādes
+No Oriona jostas līdz Aldebarānam un tālāk līdz māsām.
+Pilns kadrs
+Hiādes
+Zvaigžņlielums %@
+Mēness
+Mēness pie Plejādēm
+Nosaukumi
+Nākamā nakts
+Nav tumšu stundu bez Mēness
+Nav
+Ziemeļi augšā, austrumi pa kreisi, kā debesīs. Savelciet pirkstus, lai tuvinātu.
+No šejienes nav redzams
+Oriona josta
+Tālrunis
+Attēli un dati
+Iepriekšējā nakts
+Lec
+Sensors
+Riet
+Zvaigžņu karte
+Plejāžu zvaigžņu karte
+Pieskarieties zvaigznei, lai lasītu par to.
+Mēness izgaismo debesis. Labi acij, grūti vājajiem putekļiem.
+Plejādes
+Plejādes ir pārāk tuvu Saulei, lai tās redzētu.
+Plejādes šeit nekad nelec.
+Plejādes šonakt
+Deviņas zvaigznes
+Šonakt debesis pilnīgi neietumšosies.
+Stāsts attēlos
+Šonakt
+Redzams no šejienes
+austrumi
+ziemeļi
+ziemeļaustrumi
+ziemeļrietumi
+dienvidi
+dienvidaustrumi
+dienvidrietumi
+rietumi
 ---
 Alkione un Keīks
 Alkione, vēju sarga Aiola meita, mīlēja Keīku, Trahīnas valdnieku. Viņš izbrauca jūrā lūgt padomu orākulam, un vētra nogremdēja viņa kuģi.

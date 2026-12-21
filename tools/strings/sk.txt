@@ -106,6 +106,62 @@ Vietor do 2 Beaufort
 Zimný slnovrat
 Zmeny sa nepodarilo uložiť.
 Vaša poloha sa nenašla. Vyberte miesto nižšie.
+osvetlené z %@, %@ od Alkyony
+osvetlené z %@, pod obzorom
+%@ – %@
+%lld mm
+%lld z %lld
+Nádherná noc: tma, Mesiac zapadol a sestry stoja vysoko.
+Dobrá noc pre Plejády.
+Podľa Ovídia, Premeny, kniha 11
+Alkyoné a Kéyx
+Najlepšie na fotky
+Najlepšie na fotky: %@
+Záber fotoaparátu
+Tmavá obloha
+Pole %@ × %@. Bez pointácie až %@ s na snímku.
+Nájdite, pozorujte a fotografujte Sedem sestier
+Ako nájsť Plejády
+Od Orionovho pásu k Aldebaranu a ďalej k sestrám.
+Plný formát
+Hyády
+Magnitúda %@
+Mesiac
+Mesiac pri Plejádach
+Mená
+Ďalšia noc
+Žiadne tmavé hodiny bez Mesiaca
+Žiadny
+Sever hore, východ vľavo, ako na oblohe. Roztiahnutím prstov priblížite.
+Odtiaľto nie je vidieť
+Orionov pás
+Telefón
+Obrázky a údaje
+Predchádzajúca noc
+Vychádza
+Snímač
+Zapadá
+Hviezdna mapa
+Hviezdna mapa Plejád
+Ťuknite na hviezdu a prečítajte si o nej.
+Mesiac presvetľuje oblohu. Dobré pre oko, ťažké pre slabý prach.
+Plejády
+Plejády sú príliš blízko Slnka, aby boli vidieť.
+Plejády tu nikdy nevychádzajú.
+Plejády dnes v noci
+Deväť hviezd
+Obloha dnes v noci úplne nestmavne.
+Príbeh v obrazoch
+Dnes v noci
+Odtiaľto vidieť
+východ
+sever
+severovýchod
+severozápad
+juh
+juhovýchod
+juhozápad
+západ
 ---
 Alkyona a Kéyx
 Alkyona, dcéra Aiola, strážcu vetrov, milovala Kéyka, kráľa Trachidy. Vyplával, aby sa poradil s veštiarňou, a búrka potopila jeho loď.

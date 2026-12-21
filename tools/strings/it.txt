@@ -106,6 +106,62 @@ Vento fino a 2 Beaufort
 Solstizio d’inverno
 Non è stato possibile salvare le modifiche.
 La tua posizione non è stata trovata. Scegli un luogo qui sotto.
+illuminata al %@, a %@ da Alcione
+illuminata al %@, sotto l’orizzonte
+dalle %@ alle %@
+%lld mm
+%lld di %lld
+Una notte splendida: buio, Luna tramontata e le sorelle alte.
+Una buona notte per le Pleiadi.
+Da Ovidio, Metamorfosi, libro 11
+Alcione e Ceice
+Ideale per le foto
+Ideale per le foto: %@
+Inquadratura
+Cielo buio
+Campo %@ × %@. Senza inseguimento, fino a %@ s per scatto.
+Trova, osserva e fotografa le Sette Sorelle
+Come trovare le Pleiadi
+Dalla Cintura di Orione ad Aldebaran, poi fino alle sorelle.
+Pieno formato
+Iadi
+Magnitudine %@
+Luna
+La Luna vicino alle Pleiadi
+Nomi
+Notte successiva
+Nessuna ora buia senza Luna
+Nessuno
+Nord in alto, est a sinistra, come nel cielo. Pizzica per ingrandire.
+Non visibile da qui
+Cintura di Orione
+Telefono
+Immagini e dati
+Notte precedente
+Sorge
+Sensore
+Tramonta
+Mappa stellare
+Mappa stellare delle Pleiadi
+Tocca una stella per leggere di lei.
+La Luna rischiara il cielo. Bene per l’occhio, difficile per la polvere debole.
+Le Pleiadi
+Le Pleiadi sono troppo vicine al Sole per essere viste.
+Le Pleiadi qui non sorgono mai.
+Le Pleiadi stanotte
+Le nove stelle
+Stanotte il cielo non diventa del tutto buio.
+La storia per immagini
+Stanotte
+Visibile da qui
+est
+nord
+nord-est
+nord-ovest
+sud
+sud-est
+sud-ovest
+ovest
 ---
 Alcione e Ceice
 Alcione, figlia di Eolo, custode dei venti, amava Ceice, re di Trachis. Lui salpò per consultare un oracolo e una tempesta affondò la sua nave.

@@ -106,6 +106,62 @@ Vjetar do 2 bofora
 Zimski solsticij
 Vaše promjene nisu spremljene.
 Vaša lokacija nije pronađena. Odaberite mjesto u nastavku.
+osvijetljeno %@, %@ od Alkione
+osvijetljeno %@, ispod obzora
+%@ – %@
+%lld mm
+%lld od %lld
+Divna noć: mrak, Mjesec je zašao, a sestre su visoko.
+Dobra noć za Plejade.
+Prema Ovidiju, Metamorfoze, knjiga 11
+Alkiona i Keiks
+Najbolje za fotografije
+Najbolje za fotografije: %@
+Kadar fotoaparata
+Tamno nebo
+Polje %@ × %@. Bez praćenja do %@ s po snimci.
+Pronađite, promatrajte i fotografirajte Sedam sestara
+Kako pronaći Plejade
+Od Orionova pojasa do Aldebarana, a zatim dalje do sestara.
+Puni format
+Hijade
+Magnituda %@
+Mjesec
+Mjesec uz Plejade
+Imena
+Sljedeća noć
+Nema tamnih sati bez Mjeseca
+Ništa
+Sjever gore, istok lijevo, kao na nebu. Raširite prste za uvećanje.
+Ne vidi se odavde
+Orionov pojas
+Mobitel
+Slike i podaci
+Prethodna noć
+Izlazi
+Senzor
+Zalazi
+Zvjezdana karta
+Zvjezdana karta Plejada
+Dodirnite zvijezdu da pročitate o njoj.
+Mjesec osvjetljava nebo. Dobro za oko, teško za slabu prašinu.
+Plejade
+Plejade su preblizu Suncu da bi se vidjele.
+Plejade ovdje nikad ne izlaze.
+Plejade večeras
+Devet zvijezda
+Nebo večeras neće posve potamnjeti.
+Priča u slikama
+Večeras
+Vidi se odavde
+istok
+sjever
+sjeveroistok
+sjeverozapad
+jug
+jugoistok
+jugozapad
+zapad
 ---
 Alkiona i Keik
 Alkiona, kći Eola, čuvara vjetrova, voljela je Keika, kralja Trahine. Otplovio je pitati proročište za savjet, a oluja mu je potopila brod.

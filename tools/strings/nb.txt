@@ -106,6 +106,62 @@ Vind opptil 2 Beaufort
 Vintersolverv
 Endringene dine kunne ikke lagres.
 Posisjonen din ble ikke funnet. Velg et sted nedenfor.
+%@ opplyst, %@ fra Alkyone
+%@ opplyst, under horisonten
+%@ til %@
+%lld mm
+%lld av %lld
+En flott natt: mørkt, månen nede og søstrene høyt.
+En god natt for Pleiadene.
+Etter Ovid, Metamorfoser, bok 11
+Alkyone og Keyx
+Best for bilder
+Best for bilder: %@
+Kamerautsnitt
+Mørk himmel
+Felt %@ × %@. Uten følging opptil %@ s per bilde.
+Finn, se og fotografer De sju søstre
+Slik finner du Pleiadene
+Fra Orions belte til Aldebaran og videre til søstrene.
+Fullformat
+Hyadene
+Størrelsesklasse %@
+Månen
+Månen ved Pleiadene
+Navn
+Neste natt
+Ingen mørke timer uten måne
+Ingen
+Nord opp, øst til venstre, som på himmelen. Knip for å zoome.
+Ikke synlig herfra
+Orions belte
+Telefon
+Bilder og data
+Forrige natt
+Står opp
+Sensor
+Går ned
+Stjernekart
+Stjernekart over Pleiadene
+Trykk på en stjerne for å lese om den.
+Månen lyser opp himmelen. Fint for øyet, vanskelig for det svake støvet.
+Pleiadene
+Pleiadene er for nær solen til å kunne ses.
+Pleiadene står aldri opp her.
+Pleiadene i natt
+De ni stjernene
+Himmelen blir ikke helt mørk i natt.
+Historien i bilder
+I natt
+Synlig herfra
+øst
+nord
+nordøst
+nordvest
+sør
+sørøst
+sørvest
+vest
 ---
 Alkyone og Keyx
 Alkyone, datter av Aiolos, vindenes vokter, elsket Keyx, konge av Trakhis. Han seilte ut for å spørre et orakel, og en storm senket skipet hans.

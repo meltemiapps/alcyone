@@ -106,6 +106,62 @@ Rüzgâr en çok 2 bofor
 Kış gündönümü
 Değişiklikleriniz kaydedilemedi.
 Konumunuz bulunamadı. Aşağıdan bir yer seçin.
+%@ aydınlık, Alkyone’den %@
+%@ aydınlık, ufkun altında
+%@–%@
+%lld mm
+%lld / %lld
+Harika bir gece: karanlık, Ay batmış ve kız kardeşler yüksekte.
+Ülker için iyi bir gece.
+Ovidius’a göre, Dönüşümler, 11. kitap
+Alkyone ile Keyks
+Fotoğraf için en iyisi
+Fotoğraf için en iyisi: %@
+Kamera kadrajı
+Karanlık gökyüzü
+Alan %@ × %@. Takipsiz, kare başına en fazla %@ sn.
+Yedi Kız Kardeşi bulun, izleyin ve fotoğraflayın
+Ülker nasıl bulunur
+Orion’un Kemeri’nden Aldebaran’a, oradan da kız kardeşlere.
+Tam kare
+Hyadlar
+Parlaklık %@
+Ay
+Ay Ülker’in yanında
+Adlar
+Sonraki gece
+Ay’sız karanlık saat yok
+Yok
+Kuzey yukarıda, doğu solda, gökyüzündeki gibi. Yakınlaştırmak için kıstırın.
+Buradan görünmez
+Orion’un Kemeri
+Telefon
+Görseller ve veriler
+Önceki gece
+Doğuş
+Sensör
+Batış
+Yıldız haritası
+Ülker yıldız haritası
+Okumak için bir yıldıza dokunun.
+Ay gökyüzünü aydınlatıyor. Göz için iyi, sönük toz için zor.
+Ülker
+Ülker görünmek için Güneş’e çok yakın.
+Ülker burada hiç doğmaz.
+Bu gece Ülker
+Dokuz yıldız
+Bu gece gökyüzü tam kararmıyor.
+Resimlerle hikâye
+Bu gece
+Buradan görünür
+doğu
+kuzey
+kuzeydoğu
+kuzeybatı
+güney
+güneydoğu
+güneybatı
+batı
 ---
 Alkyone ve Keyks
 Rüzgârların bekçisi Aiolos'un kızı Alkyone, Trakhis kralı Keyks'i severdi. Keyks bir kâhine danışmak için denize açıldı ve bir fırtına gemisini batırdı.

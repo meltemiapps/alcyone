@@ -106,6 +106,62 @@ Veter do 2 beauforta
 Zimski solsticij
 Sprememb ni bilo mogoče shraniti.
 Vaše lokacije ni bilo mogoče najti. Izberite kraj spodaj.
+osvetljeno %@, %@ od Alkione
+osvetljeno %@, pod obzorjem
+%@–%@
+%lld mm
+%lld od %lld
+Čudovita noč: temno, Luna je zašla in sestre so visoko.
+Dobra noč za Plejade.
+Po Ovidiju, Metamorfoze, knjiga 11
+Alkiona in Keiks
+Najboljše za fotografije
+Najboljše za fotografije: %@
+Okvir fotoaparata
+Temno nebo
+Polje %@ × %@. Brez sledenja do %@ s na posnetek.
+Poiščite, opazujte in fotografirajte Sedem sester
+Kako najti Plejade
+Od Orionovega pasu do Aldebarana in naprej do sester.
+Polni format
+Hijade
+Magnituda %@
+Luna
+Luna ob Plejadah
+Imena
+Naslednja noč
+Ni temnih ur brez Lune
+Brez
+Sever zgoraj, vzhod levo, kot na nebu. Razprite prsta za povečavo.
+Od tod ni vidno
+Orionov pas
+Telefon
+Slike in podatki
+Prejšnja noč
+Vzide
+Tipalo
+Zaide
+Zvezdna karta
+Zvezdna karta Plejad
+Tapnite zvezdo, da preberete o njej.
+Luna osvetljuje nebo. Dobro za oko, težko za šibki prah.
+Plejade
+Plejade so preblizu Sonca, da bi jih videli.
+Plejade tukaj nikoli ne vzidejo.
+Plejade nocoj
+Devet zvezd
+Nebo nocoj ne postane povsem temno.
+Zgodba v slikah
+Nocoj
+Vidno od tod
+vzhod
+sever
+severovzhod
+severozahod
+jug
+jugovzhod
+jugozahod
+zahod
 ---
 Alkiona in Keiks
 Alkiona, hči Eola, varuha vetrov, je ljubila Keiksa, kralja Trahine. Odplul je vprašat preročišče za nasvet in nevihta je potopila njegovo ladjo.
