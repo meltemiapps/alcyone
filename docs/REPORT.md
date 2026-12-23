@@ -46,3 +46,6 @@ The next upload needs a higher build number:
 ```
 BUMP=1 bash scripts/ship-testflight.sh
 ```
+
+## Submitted to App Review (2026-12-23)
+Version 1.0.0 (build 2) was submitted at about 02:40 UTC and is "Waiting for Review". It has an 80-second screen recording made on Evangelos's iPhone, and the App Privacy answer "Data Not Collected" is published. The app will be released automatically once it is approved.

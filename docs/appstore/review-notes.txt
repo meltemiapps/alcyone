@@ -1,5 +1,5 @@
 SCREEN RECORDING
-To be attached before submission: recorded on a physical iPhone with this build, starting from launch.
+Attached: an 80-second recording made on a physical iPhone running the latest iOS with this build (1.0.0, build 2), starting from launch on the Home Screen.
 
 1. PURPOSE AND AUDIENCE
 Alcyone is a free, open-source (GNU GPLv3) app about the halcyon days, the calm days around the winter solstice in Greek legend. It is for people who like Greek mythology, birds and winter walks by the sea. It shows the dates for a chosen place, scores how calm today is, sets reminders, and tells the legend, its history and the facts about the kingfisher. It also has a guide to the Pleiades star cluster, whose brightest star is Alcyone, with a planner for tonight and a star chart worked out on the device.
