@@ -1,5 +1,9 @@
 # Αλκυόνη • Alcyone
 
+<a href="https://apps.apple.com/app/id6849876372"><img src="https://tools.applemarketingtools.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="40"></a>
+
+Website: [meltemiapps.co.uk/alcyone](https://meltemiapps.co.uk/alcyone/)
+
 [![Licence: GPL v3+](https://img.shields.io/badge/licence-GPLv3%2B-0A3D66.svg)](LICENSE)
 
 The halcyon days for iPhone, iPad and Apple Watch: the legend of Alcyone, the kingfisher, and alarms for the calm days around the winter solstice. It collects nothing ([PRIVACY.md](PRIVACY.md)).
